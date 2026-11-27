@@ -1,0 +1,123 @@
+{
+  "id": "capitulo_17",
+  "number": 17,
+  "title": "Conversas difíceis e limites profissionais",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo concreto desenvolvido",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Marina, enfermeira fictícia, oferece oficina educativa para cuidadores familiares adultos. Uma pessoa pede avaliação clínica individual por mensagem e desconto. Marina acolhe a preocupação, explica o escopo da oficina, não improvisa resposta clínica e orienta procurar atendimento habilitado."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Em qual conversa você costuma dizer “sim” para evitar desconforto e depois se ressentir?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que limite, se comunicado antes da venda, tornaria sua relação mais segura para os dois lados?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Identifiquei emoções antes de responder."
+        },
+        {
+          "id": "c2",
+          "text": "Escutei sem fazer promessas indevidas."
+        },
+        {
+          "id": "c3",
+          "text": "Registrei escopo, canal, prazo e limites."
+        },
+        {
+          "id": "c4",
+          "text": "Separei rejeição de identidade profissional."
+        },
+        {
+          "id": "c5",
+          "text": "Tenho caminho para reparar conflitos."
+        }
+      ]
+    },
+    {
+      "id": "frase",
+      "title": "Frase-chave",
+      "type": "display",
+      "display_kind": "quote",
+      "content": "Relações que vendem não pedem agradar sempre; pedem sustentar confiança."
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Protocolo de conversas difíceis",
+      "fields": [
+        {
+          "id": "situacao",
+          "label": "Situação ou conversa",
+          "help_text": "Descreva em uma linha.",
+          "type": "textarea"
+        },
+        {
+          "id": "emocao",
+          "label": "Emoção percebida",
+          "help_text": "Nomeie o que está sentindo.",
+          "type": "textarea"
+        },
+        {
+          "id": "reconhecimento",
+          "label": "Reconhecimento sem promessa",
+          "help_text": "Acolha a situação sem assumir o que não cabe.",
+          "type": "textarea"
+        },
+        {
+          "id": "fato",
+          "label": "Fato objetivo",
+          "help_text": "Registre o que foi combinado ou ocorreu.",
+          "type": "textarea"
+        },
+        {
+          "id": "limite",
+          "label": "Limite ou escopo",
+          "help_text": "Declare o que inclui e o que não inclui.",
+          "type": "textarea"
+        },
+        {
+          "id": "proximo",
+          "label": "Próximo passo",
+          "help_text": "Defina canal, prazo ou encaminhamento.",
+          "type": "textarea"
+        },
+        {
+          "id": "revisao",
+          "label": "Data de revisão",
+          "help_text": "Marque quando avaliar a conversa.",
+          "type": "date"
+        }
+      ],
+      "instructions": "Escreva três scripts de até quatro linhas: resposta a uma rejeição, cobrança de pagamento e recusa de pedido fora do escopo. Inclua reconhecimento, fato objetivo, limite e próximo passo; revise após cinco interações reais."
+    }
+  ],
+  "key_phrase": "Relações que vendem não pedem agradar sempre; pedem sustentar confiança.",
+  "next_chapter": "Relações confiáveis precisam de informação protegida. No próximo capítulo, escolha tecnologia com governança e revisão humana.",
+  "deliverable": "Protocolo de conversas difíceis",
+  "version": 1,
+  "status": "draft",
+  "source": "json_14_20"
+}

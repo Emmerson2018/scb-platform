@@ -1,0 +1,100 @@
+{
+  "id": "capitulo_1",
+  "number": 1,
+  "title": "Mapa de Sinais de Oportunidade",
+  "reading_estimate_minutes": 8,
+  "activity_estimates_minutes": {
+    "reflexao": 5,
+    "mapa": 15,
+    "checklist": 2
+  },
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Que problema recorrente da sua realidade profissional você consegue descrever sem transformá-lo imediatamente em uma oferta?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que limite de competência, privacidade ou autorização precisaria estar visível antes de você apresentar uma solução?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "repeatable_form",
+      "name": "Mapa de Sinais de Oportunidade",
+      "instructions": "Crie um Mapa de Sinais de Oportunidade. Em uma folha, registre cinco situações recorrentes observadas no trabalho ou nos estudos, sem nomes nem dados identificáveis. Para cada uma, escreva: quem enfrenta o problema, qual é a necessidade percebida, que tipo de entrega poderia ajudar, o que ficaria fora do escopo e qual norma ou autorização precisa ser conferida. O entregável é uma página com cinco hipóteses, não um plano de negócio pronto.",
+      "fields": [
+        {
+          "id": "quem",
+          "label": "Quem enfrenta o problema?",
+          "type": "textarea"
+        },
+        {
+          "id": "necessidade",
+          "label": "Qual é a necessidade percebida?",
+          "type": "textarea"
+        },
+        {
+          "id": "entrega",
+          "label": "Que tipo de entrega poderia ajudar?",
+          "type": "textarea"
+        },
+        {
+          "id": "fora_escopo",
+          "label": "O que ficaria fora do escopo?",
+          "type": "textarea"
+        },
+        {
+          "id": "norma_autorizacao",
+          "label": "Qual norma ou autorização precisa ser conferida?",
+          "type": "textarea"
+        }
+      ],
+      "repeat": {
+        "min_items": 5,
+        "item_label": "Situação",
+        "max_items": 5
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Separei oportunidade de promessa clínica ou financeira."
+        },
+        {
+          "id": "c2",
+          "text": "Identifiquei se a ideia pertence à assistência, educação, gestão ou parceria."
+        },
+        {
+          "id": "c3",
+          "text": "Descrevi o público sem expor pessoas atendidas."
+        },
+        {
+          "id": "c4",
+          "text": "Listei limites de competência e pontos a verificar em fontes oficiais."
+        },
+        {
+          "id": "c5",
+          "text": "Considerei como tecnologia poderia apoiar, sem substituir responsabilidade profissional."
+        }
+      ]
+    }
+  ],
+  "deliverable": "Uma página com cinco hipóteses; não é um plano de negócio pronto.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

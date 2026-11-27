@@ -1,0 +1,161 @@
+{
+  "id": "capitulo_12",
+  "number": 12,
+  "title": "Jornada do cliente: antes, durante e depois do atendimento",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo desenvolvido: Renata, enfermeira que oferece orientação domiciliar",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Exemplo didático fictício. Antes da visita, Renata informa escopo, valor, duração, documentos necessários e canal para demandas urgentes. No início, confirma a demanda e esclarece decisões dependentes de avaliação profissional. Durante a visita, realiza apenas atividades para as quais está habilitada e registra o necessário. Ao final, resume orientações e combina retorno somente quando indicado. Não solicita fotos em grupo, não promete resultados e não utiliza o pós-atendimento para venda forçada. Mensagens fora do escopo são encaminhadas ao serviço adequado."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Em qual ponto da sua jornada o cliente mais depende de adivinhação: entrada, execução ou pós-atendimento?",
+          "help_text": "",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que acompanhamento é clinicamente ou operacionalmente indicado, e qual contato você mantém apenas por hábito comercial?",
+          "help_text": "",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Mapa de Jornada de Atendimento",
+      "instructions": "Desenhe um mapa de jornada em uma página, com três etapas: antes, durante e depois. Para cada etapa, registre responsável, mensagem principal, documento necessário, limite ético e próximo passo. Acrescente três scripts curtos: confirmação, encerramento e encaminhamento fora de escopo. Revise com a equipe ou profissional competente e teste em atendimento controlado.",
+      "fields": [
+        {
+          "id": "script_confirmacao",
+          "label": "Script de confirmação",
+          "help_text": "Inclua canal, escopo, duração e próximo passo.",
+          "type": "textarea"
+        },
+        {
+          "id": "script_encerramento",
+          "label": "Script de encerramento",
+          "help_text": "Resuma orientação, retorno indicado e canal de dúvidas.",
+          "type": "textarea"
+        },
+        {
+          "id": "script_fora_escopo",
+          "label": "Script fora de escopo",
+          "help_text": "Encaminhe a demanda sem improvisar atendimento.",
+          "type": "textarea"
+        },
+        {
+          "id": "jornada",
+          "label": "Mapa das três etapas",
+          "type": "table",
+          "columns": [
+            {
+              "id": "etapa",
+              "label": "Etapa",
+              "type": "textarea"
+            },
+            {
+              "id": "responsavel",
+              "label": "Responsável",
+              "type": "textarea"
+            },
+            {
+              "id": "mensagem_documento",
+              "label": "Mensagem e documento",
+              "type": "textarea"
+            },
+            {
+              "id": "limite_proximo_passo",
+              "label": "Limite e próximo passo",
+              "type": "textarea"
+            }
+          ],
+          "rows": [
+            {
+              "id": "antes",
+              "etapa": "Antes"
+            },
+            {
+              "id": "durante",
+              "etapa": "Durante"
+            },
+            {
+              "id": "depois",
+              "etapa": "Depois"
+            }
+          ]
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 12 — Mapa de Jornada de Atendimento",
+        "page": 82,
+        "layout": "tres_scripts_e_tabela_tres_etapas",
+        "footer_notice": "Colete apenas o necessário, proteja dados sensíveis, não prometa disponibilidade permanente e encaminhe urgências ou demandas fora de competência ao serviço apropriado."
+      },
+      "app_extension": {
+        "editable_table": true,
+        "stages": [
+          "antes",
+          "durante",
+          "depois"
+        ],
+        "scripts": [
+          "script_confirmacao",
+          "script_encerramento",
+          "script_fora_escopo"
+        ],
+        "privacy_by_design": true,
+        "allow_patient_identifiers": false,
+        "exportable": true
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "O cliente entende canal, escopo, duração e próximo passo antes de contratar."
+        },
+        {
+          "id": "c2",
+          "text": "Há limite explícito para mensagens, urgências e demandas fora de competência."
+        },
+        {
+          "id": "c3",
+          "text": "O fluxo clínico ou educativo respeita habilitação, licenças e protocolos vigentes."
+        },
+        {
+          "id": "c4",
+          "text": "A documentação registra o necessário e protege a privacidade."
+        },
+        {
+          "id": "c5",
+          "text": "O acompanhamento é indicado e não cria dependência ou venda forçada."
+        },
+        {
+          "id": "c6",
+          "text": "Existe responsável por cada etapa da jornada."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Atendimento excelente é cuidado organizado: próximo na linguagem e rigoroso nos limites.",
+  "next_chapter": "Um fluxo claro apoia escolhas. A seguir, ouça, explique e proponha sem transformar vulnerabilidade em argumento de venda.",
+  "deliverable": "Mapa de jornada antes, durante e depois, com responsáveis, mensagens, documentos, limites, próximos passos e três scripts de comunicação.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

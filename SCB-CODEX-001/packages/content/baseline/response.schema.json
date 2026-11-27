@@ -1,0 +1,2017 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_1"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "items": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "quem": {
+                        "type": "string"
+                      },
+                      "necessidade": {
+                        "type": "string"
+                      },
+                      "entrega": {
+                        "type": "string"
+                      },
+                      "fora_escopo": {
+                        "type": "string"
+                      },
+                      "norma_autorizacao": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_2"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "hipotese": {
+                  "type": "string"
+                },
+                "acao": {
+                  "type": "string"
+                },
+                "data_execucao": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "criterio_revisao": {
+                  "type": "string"
+                },
+                "limite": {
+                  "type": "string"
+                },
+                "assinatura": {
+                  "type": "string"
+                },
+                "data_assinatura": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "review_fields": {
+                  "type": "object",
+                  "properties": {
+                    "data_revisao": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "resultado": {
+                      "type": "string"
+                    },
+                    "decisao": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_3"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "publico_inicial": {
+                  "type": "string"
+                },
+                "problema_observado": {
+                  "type": "string"
+                },
+                "entrega_diferencial": {
+                  "type": "string"
+                },
+                "limite_explicito": {
+                  "type": "string"
+                },
+                "evidencia_confianca": {
+                  "type": "string"
+                },
+                "minha_frase_posicionamento": {
+                  "type": "string"
+                },
+                "teste_revisao": {
+                  "type": "string"
+                },
+                "comprehension_test": {
+                  "type": "object",
+                  "properties": {
+                    "resposta_ouvinte": {
+                      "type": "string"
+                    },
+                    "ajuste": {
+                      "type": "string"
+                    },
+                    "cartao_revisado": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_4"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "items": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "publico": {
+                        "type": "string"
+                      },
+                      "problema": {
+                        "type": "string"
+                      },
+                      "tipo_entrega": {
+                        "type": "string"
+                      },
+                      "frequencia": {
+                        "type": "string"
+                      },
+                      "estrutura_necessaria": {
+                        "type": "string"
+                      },
+                      "competencia_exigida": {
+                        "type": "string"
+                      },
+                      "risco_principal": {
+                        "type": "string"
+                      },
+                      "primeiro_teste_seguro": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "decision_fields": {
+                  "type": "object",
+                  "properties": {
+                    "escolha_provisoria": {
+                      "enum": [
+                        "caminho_1",
+                        "caminho_2",
+                        "caminho_3"
+                      ]
+                    },
+                    "motivo_nao_escolher_outros": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_5"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "hipotese_publico": {
+                  "type": "string"
+                },
+                "objetivo_roteiro": {
+                  "type": "string"
+                },
+                "escopo_incluido": {
+                  "type": "string"
+                },
+                "escopo_excluido": {
+                  "type": "string"
+                },
+                "riscos_encaminhamento": {
+                  "type": "string"
+                },
+                "criterio_avaliacao": {
+                  "type": "string"
+                },
+                "convite_transparente": {
+                  "type": "string"
+                },
+                "evidencia_decisao": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                },
+                "c6": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_6"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "resultado_1": {
+                  "type": "string"
+                },
+                "resultado_2": {
+                  "type": "string"
+                },
+                "resultado_3": {
+                  "type": "string"
+                },
+                "bloco_energia": {
+                  "type": "string"
+                },
+                "material_concluido": {
+                  "type": "string"
+                },
+                "limite_depois": {
+                  "type": "string"
+                },
+                "mensagens_recuperacao": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_7"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "frase_posicionamento": {
+                  "type": "string"
+                },
+                "publico": {
+                  "type": "string"
+                },
+                "problema_delimitado": {
+                  "type": "string"
+                },
+                "tipo_entrega": {
+                  "type": "string"
+                },
+                "limite_essencial": {
+                  "type": "string"
+                },
+                "pontos_contato": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "ponto_contato": {
+                        "type": "string"
+                      },
+                      "sinal_transmitir": {
+                        "type": "string"
+                      },
+                      "conduta_prova": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_8"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "prazo_resposta": {
+                  "type": "string"
+                },
+                "rota_encaminhamento": {
+                  "type": "string"
+                },
+                "etapas_encontro": {
+                  "type": "array",
+                  "maxItems": 5,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "etapa": {
+                        "type": "string"
+                      },
+                      "canal": {
+                        "type": "string"
+                      },
+                      "mensagem_principal": {
+                        "type": "string"
+                      },
+                      "acao_esperada": {
+                        "type": "string"
+                      },
+                      "prazo_resposta": {
+                        "type": "string"
+                      },
+                      "limite_canal": {
+                        "type": "string"
+                      },
+                      "dado_necessario": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_9"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "contexto": {
+                  "type": "string"
+                },
+                "tensao": {
+                  "type": "string"
+                },
+                "tentativa": {
+                  "type": "string"
+                },
+                "virada": {
+                  "type": "string"
+                },
+                "principio": {
+                  "type": "string"
+                },
+                "proximo_passo": {
+                  "type": "string"
+                },
+                "detalhes_removidos": {
+                  "type": "string"
+                },
+                "limites_oferta": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_10"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "publico": {
+                  "type": "string"
+                },
+                "problema": {
+                  "type": "string"
+                },
+                "objetivo_responsavel": {
+                  "type": "string"
+                },
+                "formato_duracao": {
+                  "type": "string"
+                },
+                "entregaveis": {
+                  "type": "string"
+                },
+                "limites": {
+                  "type": "string"
+                },
+                "antes_durante_depois": {
+                  "type": "string"
+                },
+                "chamada_acao": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                },
+                "c6": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_11"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "oferta_escopo": {
+                  "type": "string"
+                },
+                "custo_direto": {
+                  "type": "number"
+                },
+                "despesas_fixas": {
+                  "type": "number"
+                },
+                "tributos_taxas_percentual": {
+                  "type": "number"
+                },
+                "margem_desejada_percentual": {
+                  "type": "number"
+                },
+                "volume_realista": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                },
+                "c6": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_12"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "script_confirmacao": {
+                  "type": "string"
+                },
+                "script_encerramento": {
+                  "type": "string"
+                },
+                "script_fora_escopo": {
+                  "type": "string"
+                },
+                "jornada": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "etapa": {
+                        "type": "string"
+                      },
+                      "responsavel": {
+                        "type": "string"
+                      },
+                      "mensagem_documento": {
+                        "type": "string"
+                      },
+                      "limite_proximo_passo": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "maxItems": 3
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                },
+                "c6": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_13"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "abertura_perguntas": {
+                  "type": "string"
+                },
+                "necessidade_escopo_limites": {
+                  "type": "string"
+                },
+                "proposta_recusa_acompanhamento": {
+                  "type": "string"
+                },
+                "objecoes": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "objecao": {
+                        "type": "string"
+                      },
+                      "resposta_sem_manipulacao": {
+                        "type": "string"
+                      },
+                      "alternativa_encaminhamento": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "maxItems": 3
+                },
+                "frase_recusa": {
+                  "type": "string"
+                },
+                "mensagem_acompanhamento": {
+                  "type": "string"
+                },
+                "registro_minimo": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                },
+                "c6": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_14"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "etapas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "etapa": {
+                        "type": "string"
+                      },
+                      "contato_autorizado": {
+                        "type": "string"
+                      },
+                      "orientacao": {
+                        "type": "string"
+                      },
+                      "criterio_reavaliacao": {
+                        "type": "string"
+                      },
+                      "feedback": {
+                        "type": "string"
+                      },
+                      "informacao_opcional": {
+                        "type": "string"
+                      },
+                      "limite_acompanhamento": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "indicadores": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "indicador": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "maxItems": 3
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_15"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                },
+                "c6": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "oferta_data_versao": {
+                  "type": "string"
+                },
+                "modelos_blocos": {
+                  "type": "string"
+                },
+                "criterio": {
+                  "type": "string"
+                },
+                "etapas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "etapa": {
+                        "type": "string"
+                      },
+                      "responsavel": {
+                        "type": "string"
+                      },
+                      "risco_limite_decisao": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_16"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "periodo": {
+                  "type": "string"
+                },
+                "saldo": {
+                  "type": "number"
+                },
+                "fixas": {
+                  "type": "number"
+                },
+                "cenarios": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "servico": {
+                        "type": "string"
+                      },
+                      "preco": {
+                        "type": "string"
+                      },
+                      "quantidade": {
+                        "type": "string"
+                      },
+                      "custos_taxas": {
+                        "type": "string"
+                      },
+                      "prazo_recebimento": {
+                        "type": "string"
+                      },
+                      "margem": {
+                        "type": "string"
+                      },
+                      "decisao": {
+                        "type": "string"
+                      },
+                      "revisao": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_17"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "situacao": {
+                  "type": "string"
+                },
+                "emocao": {
+                  "type": "string"
+                },
+                "reconhecimento": {
+                  "type": "string"
+                },
+                "fato": {
+                  "type": "string"
+                },
+                "limite": {
+                  "type": "string"
+                },
+                "proximo": {
+                  "type": "string"
+                },
+                "revisao": {
+                  "type": "string",
+                  "format": "date"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_18"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "objetivo": {
+                  "type": "string"
+                },
+                "etapa": {
+                  "type": "string"
+                },
+                "dado": {
+                  "type": "string"
+                },
+                "acesso": {
+                  "type": "string"
+                },
+                "ferramenta": {
+                  "type": "string"
+                },
+                "risco": {
+                  "type": "string"
+                },
+                "contingencia": {
+                  "type": "string"
+                },
+                "decisao": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_19"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                },
+                "c6": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "problema": {
+                  "type": "string"
+                },
+                "oferta": {
+                  "type": "string"
+                },
+                "recursos": {
+                  "type": "string"
+                },
+                "responsaveis": {
+                  "type": "string"
+                },
+                "dados": {
+                  "type": "string"
+                },
+                "riscos": {
+                  "type": "string"
+                },
+                "saida": {
+                  "type": "string"
+                },
+                "passo": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "chapter_id": {
+          "const": "capitulo_20"
+        },
+        "chapter_version": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "reflexao": {
+              "type": "object",
+              "properties": {
+                "r1": {
+                  "type": "string"
+                },
+                "r2": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "checklist": {
+              "type": "object",
+              "properties": {
+                "c1": {
+                  "type": "boolean"
+                },
+                "c2": {
+                  "type": "boolean"
+                },
+                "c3": {
+                  "type": "boolean"
+                },
+                "c4": {
+                  "type": "boolean"
+                },
+                "c5": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "aplique": {
+              "type": "object",
+              "properties": {
+                "problema": {
+                  "type": "string"
+                },
+                "capacidade": {
+                  "type": "string"
+                },
+                "orcamento": {
+                  "type": "number"
+                },
+                "indicadores": {
+                  "type": "string"
+                },
+                "pausa": {
+                  "type": "string"
+                },
+                "revisoes": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "marco": {
+                        "type": "string"
+                      },
+                      "entregavel": {
+                        "type": "string"
+                      },
+                      "evidencia": {
+                        "type": "string"
+                      },
+                      "decisao": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "maxItems": 3
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "chapter_id",
+        "chapter_version",
+        "revision",
+        "answers"
+      ],
+      "$schema": "https://json-schema.org/draft/2020-12/schema"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "capitulo_14",
+  "number": 14,
+  "title": "Fidelização: clientes em promotores",
+  "status": "partial_review",
+  "source_note": "HTML recuperado; perguntas de reflexão ausentes; estrutura dos campos proposta.",
+  "version": 1,
+  "source": "html_original",
+  "deliverable": "Mapa CONFIA de 30 dias",
+  "sections": [
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Mapa CONFIA de 30 dias",
+      "instructions": "Para cada etapa: contato autorizado, orientação, critério de reavaliação, pergunta de feedback, informação opcional e limite de acompanhamento. Acrescente três indicadores.",
+      "fields": [
+        {
+          "id": "etapas",
+          "label": "Etapas CONFIA",
+          "type": "table",
+          "columns": [
+            {
+              "id": "etapa",
+              "label": "Etapa",
+              "type": "textarea"
+            },
+            {
+              "id": "contato_autorizado",
+              "label": "Contato autorizado",
+              "type": "textarea"
+            },
+            {
+              "id": "orientacao",
+              "label": "Orientacao",
+              "type": "textarea"
+            },
+            {
+              "id": "criterio_reavaliacao",
+              "label": "Criterio reavaliacao",
+              "type": "textarea"
+            },
+            {
+              "id": "feedback",
+              "label": "Feedback",
+              "type": "textarea"
+            },
+            {
+              "id": "informacao_opcional",
+              "label": "Informacao opcional",
+              "type": "textarea"
+            },
+            {
+              "id": "limite_acompanhamento",
+              "label": "Limite acompanhamento",
+              "type": "textarea"
+            }
+          ],
+          "design_status": "proposed"
+        },
+        {
+          "id": "indicadores",
+          "label": "Três indicadores",
+          "type": "table",
+          "columns": [
+            {
+              "id": "indicador",
+              "label": "Indicador",
+              "type": "textarea"
+            }
+          ],
+          "rows": [
+            {
+              "id": "1"
+            },
+            {
+              "id": "2"
+            },
+            {
+              "id": "3"
+            }
+          ],
+          "design_status": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "A comunicação tem finalidade, canal e frequência autorizados."
+        },
+        {
+          "id": "c2",
+          "text": "O encerramento explica entrega, limites e próximos passos."
+        }
+      ]
+    }
+  ]
+}

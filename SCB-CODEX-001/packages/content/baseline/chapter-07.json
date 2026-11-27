@@ -1,0 +1,131 @@
+{
+  "id": "capitulo_7",
+  "number": 7,
+  "title": "Quadro de Reputação e Consistência",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Quais três sinais sua presença profissional emite hoje, e quais deles podem criar uma expectativa que você não pretende cumprir?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Se alguém descrevesse seu trabalho sem usar seu cargo, que contribuição concreta você gostaria que essa pessoa mencionasse?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Quadro de Reputação e Consistência",
+      "instructions": "Construa o Quadro de Reputação e Consistência. Escreva uma frase de posicionamento com público, problema, entrega e limite. Depois, selecione cinco pontos de contato — por exemplo, perfil, apresentação, proposta, mensagem inicial e material educativo. Para cada ponto, registre o sinal que deve transmitir e a conduta que comprovará esse sinal. O entregável é uma página com a frase e cinco ajustes concretos, incluindo pelo menos um ajuste fora das redes sociais.",
+      "fields": [
+        {
+          "id": "frase_posicionamento",
+          "label": "Frase de posicionamento",
+          "type": "textarea",
+          "help_text": "Una público, problema, entrega e limite."
+        },
+        {
+          "id": "publico",
+          "label": "Público",
+          "type": "textarea",
+          "help_text": "Defina quem você deseja servir."
+        },
+        {
+          "id": "problema_delimitado",
+          "label": "Problema delimitado",
+          "type": "textarea",
+          "help_text": "Nomeie a dificuldade concreta abordada."
+        },
+        {
+          "id": "tipo_entrega",
+          "label": "Tipo de entrega",
+          "type": "textarea",
+          "help_text": "Indique a entrega autorizada."
+        },
+        {
+          "id": "limite_essencial",
+          "label": "Limite essencial",
+          "type": "textarea",
+          "help_text": "Registre o que não está incluído."
+        }
+      ],
+      "repeatable_group": {
+        "id": "pontos_contato",
+        "label": "Cinco pontos de contato",
+        "count": 5,
+        "independent_entries": true,
+        "fields": [
+          {
+            "id": "ponto_contato",
+            "label": "Ponto de contato",
+            "type": "textarea"
+          },
+          {
+            "id": "sinal_transmitir",
+            "label": "Sinal a transmitir",
+            "type": "textarea"
+          },
+          {
+            "id": "conduta_prova",
+            "label": "Conduta de prova",
+            "type": "textarea"
+          }
+        ]
+      },
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 7 — Quadro de Reputação e Consistência",
+        "page": 51,
+        "layout": "formulario_5_campos_e_tabela_5_linhas",
+        "footer_notice": "Não use dados identificáveis de saúde, não trate dúvida pública como consulta e não prometa resultado clínico."
+      },
+      "app_extension": {
+        "description": "Cinco fichas independentes correspondem às cinco linhas da tabela do e-book.",
+        "at_least_one_off_social_media": true,
+        "note": "A recomendação de pelo menos um ajuste fora das redes sociais já consta na atividade original."
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Minha apresentação informa público, contribuição e limite sem prometer resultado clínico."
+        },
+        {
+          "id": "c2",
+          "text": "Minha reputação é apoiada por comportamentos observáveis, não apenas por adjetivos."
+        },
+        {
+          "id": "c3",
+          "text": "Meus canais não se restringem a uma rede social."
+        },
+        {
+          "id": "c4",
+          "text": "Separei comunicação de marketing de dados sensíveis de saúde."
+        },
+        {
+          "id": "c5",
+          "text": "Conferirei as regras vigentes do Cofen/Coren e da LGPD antes de divulgar o serviço."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Marca pessoal é a reputação que sua consistência torna possível reconhecer.",
+  "next_chapter": "Uma marca clara orienta encontros. No próximo capítulo, conecte presença, atração e relacionamento além das redes sociais.",
+  "deliverable": "Uma página com frase de posicionamento e cinco ajustes concretos em pontos de contato, incluindo ao menos um fora das redes sociais.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

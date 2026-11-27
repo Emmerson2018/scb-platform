@@ -1,0 +1,152 @@
+{
+  "id": "capitulo_6",
+  "number": 6,
+  "title": "Mapa de Execução de Sete Dias",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Qual parte da sua rotina atual transforma uma oportunidade empreendedora em mais uma fonte de improviso?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que limite de horário, energia ou escopo você precisa declarar antes de convidar alguém para a próxima etapa?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Mapa de Execução de Sete Dias",
+      "instructions": "Monte o Mapa de Execução de Sete Dias. Em uma folha, escreva três resultados verificáveis. Para cada um, indique bloco de tempo, energia exigida, material, critério de concluído e limite. Inclua uma janela para mensagens não emergenciais e um período de recuperação protegido. O entregável é uma agenda de uma página, com até três resultados, dois blocos de execução e uma decisão sobre o que ficará para depois.",
+      "fields": [
+        {
+          "id": "resultado_1",
+          "label": "Resultado 1",
+          "help_text": "Escreva um resultado com verbo e evidência.",
+          "type": "textarea"
+        },
+        {
+          "id": "resultado_2",
+          "label": "Resultado 2",
+          "help_text": "Escreva um segundo resultado verificável.",
+          "type": "textarea"
+        },
+        {
+          "id": "resultado_3",
+          "label": "Resultado 3",
+          "help_text": "Use somente se couber na capacidade da semana.",
+          "type": "textarea"
+        },
+        {
+          "id": "bloco_energia",
+          "label": "Bloco e energia",
+          "help_text": "Indique quando executar e o foco exigido.",
+          "type": "textarea"
+        },
+        {
+          "id": "material_concluido",
+          "label": "Material e concluído",
+          "help_text": "Liste o material e a evidência de conclusão.",
+          "type": "textarea"
+        },
+        {
+          "id": "limite_depois",
+          "label": "Limite e depois",
+          "help_text": "Declare o que fica fora ou será reagendado.",
+          "type": "textarea"
+        },
+        {
+          "id": "mensagens_recuperacao",
+          "label": "Mensagens e recuperação",
+          "help_text": "Defina a janela administrativa e o período protegido.",
+          "type": "textarea"
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 6 — Mapa de Execução de Sete Dias",
+        "page": 45,
+        "layout": "formulario_7_campos",
+        "footer_notice": "Informe o prazo de resposta e deixe claro que mensagens não emergenciais não são serviço de urgência; preserve a recuperação e não prometa disponibilidade impossível."
+      },
+      "app_extension": {
+        "description": "Desdobramento interativo dos resultados em até dois blocos de execução, mantendo os sete campos originais do e-book.",
+        "execution_blocks": [
+          {
+            "id": "bloco_1",
+            "fields": [
+              "resultado_relacionado",
+              "dia",
+              "inicio",
+              "duracao_minutos",
+              "energia_exigida",
+              "material",
+              "criterio_conclusao",
+              "limite"
+            ]
+          },
+          {
+            "id": "bloco_2",
+            "fields": [
+              "resultado_relacionado",
+              "dia",
+              "inicio",
+              "duracao_minutos",
+              "energia_exigida",
+              "material",
+              "criterio_conclusao",
+              "limite"
+            ]
+          }
+        ],
+        "weekly_review_fields": [
+          "resultados_concluidos",
+          "o_que_fica_para_depois",
+          "ajustes_proxima_semana"
+        ],
+        "note": "Campos adicionais do aplicativo; não substituem os sete campos originais da ferramenta."
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Defini uma capacidade semanal compatível com plantões, descanso e responsabilidades pessoais."
+        },
+        {
+          "id": "c2",
+          "text": "Transformei intenções em até três resultados observáveis."
+        },
+        {
+          "id": "c3",
+          "text": "Separei entrega, preparação, relacionamento e gestão."
+        },
+        {
+          "id": "c4",
+          "text": "Informei limites e prazo de resposta para canais não emergenciais."
+        },
+        {
+          "id": "c5",
+          "text": "Reservei margem para imprevistos e recuperação."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Alta performance na Enfermagem empreendedora é proteger a capacidade de cumprir, não celebrar a exaustão.",
+  "next_chapter": "Coerência precisa ser percebida. A seguir, veja como a rotina de entrega constrói reputação e marca pessoal.",
+  "deliverable": "Agenda de sete dias com até três resultados verificáveis, dois blocos de execução, limites de comunicação e recuperação protegida.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

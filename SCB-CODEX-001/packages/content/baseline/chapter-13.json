@@ -1,0 +1,170 @@
+{
+  "id": "capitulo_13",
+  "number": 13,
+  "title": "Comunicação e vendas éticas na Enfermagem",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo desenvolvido: um script humanizado",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Exemplo didático fictício — Camila, enfermeira consultora, recebe uma mensagem de um familiar buscando resolver uma situação da mãe. Antes de oferecer seu serviço, pede permissão para fazer perguntas e esclarece que seu canal comercial não substitui atendimento clínico urgente. Ao compreender que a demanda é organizar a comunicação e a rotina entre familiares, explica o escopo educativo e os limites: não avalia pacientes, não prescreve e não substitui a equipe assistencial. Ao ouvir a objeção de preço, pergunta o que ficou distante do orçamento ou pouco claro e oferece uma opção mais curta apenas se ela preservar a qualidade. Não usa medo, descontos artificiais nem pressão. Envia alternativas por escrito e respeita o tempo de decisão. Caso seja solicitada avaliação fora de sua habilitação, recusa e orienta busca profissional competente, sem comissão por encaminhamento."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Em suas conversas, você está tentando provar valor antes de compreender a necessidade?",
+          "help_text": "",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Qual demanda você precisa aprender a recusar ou encaminhar para proteger o cliente e sua responsabilidade profissional?",
+          "help_text": "",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Roteiro de venda consultiva",
+      "instructions": "Monte um roteiro de venda consultiva em seis blocos: abertura com permissão, perguntas essenciais, devolutiva da necessidade, limites e escopo, proposta e fechamento responsável. Acrescente respostas para três objeções reais, uma frase de recusa e uma mensagem de acompanhamento sem pressão. O entregável é um roteiro de uma página mais um formulário mínimo de registro, sem dados desnecessários.",
+      "fields": [
+        {
+          "id": "abertura_perguntas",
+          "label": "Abertura e perguntas essenciais",
+          "help_text": "Permissão, contexto, objetivo, prazo e decisão.",
+          "type": "textarea"
+        },
+        {
+          "id": "necessidade_escopo_limites",
+          "label": "Necessidade, escopo e limites",
+          "help_text": "Devolutiva, inclui, não inclui e resultado de processo.",
+          "type": "textarea"
+        },
+        {
+          "id": "proposta_recusa_acompanhamento",
+          "label": "Proposta, recusa e acompanhamento",
+          "help_text": "Preço, próximos passos, encaminhamento e retorno sem pressão.",
+          "type": "textarea"
+        },
+        {
+          "id": "objecoes",
+          "label": "Três objeções e respostas éticas",
+          "type": "table",
+          "columns": [
+            {
+              "id": "objecao",
+              "label": "Objeção",
+              "type": "textarea"
+            },
+            {
+              "id": "resposta_sem_manipulacao",
+              "label": "Resposta sem manipulação",
+              "type": "textarea"
+            },
+            {
+              "id": "alternativa_encaminhamento",
+              "label": "Alternativa ou encaminhamento",
+              "type": "textarea"
+            }
+          ],
+          "rows": [
+            {
+              "id": "1"
+            },
+            {
+              "id": "2"
+            },
+            {
+              "id": "3"
+            }
+          ]
+        },
+        {
+          "id": "frase_recusa",
+          "label": "Frase de recusa responsável",
+          "help_text": "Recuse o que está fora do escopo ou habilitação.",
+          "type": "textarea"
+        },
+        {
+          "id": "mensagem_acompanhamento",
+          "label": "Mensagem de acompanhamento sem pressão",
+          "help_text": "Respeite decisão, privacidade e eventual autorização de contato.",
+          "type": "textarea"
+        },
+        {
+          "id": "registro_minimo",
+          "label": "Registro mínimo da conversa",
+          "help_text": "Somente informações estritamente necessárias; não registrar dados clínicos sensíveis desnecessários.",
+          "type": "textarea"
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 13 — Roteiro de venda consultiva",
+        "page": 88,
+        "layout": "tres_campos_e_tabela_tres_objecoes",
+        "footer_notice": "Não registre detalhes clínicos desnecessários. Não prometa resultado, não crie urgência artificial e não aceite demandas fora da habilitação; encaminhe sem comissão por paciente."
+      },
+      "app_extension": {
+        "editable_table": true,
+        "objection_rows": 3,
+        "privacy_by_design": true,
+        "allow_patient_identifiers": false,
+        "exportable": true,
+        "six_step_script": [
+          "abertura_com_permissao",
+          "perguntas_essenciais",
+          "devolutiva_da_necessidade",
+          "limites_e_escopo",
+          "proposta",
+          "fechamento_responsavel"
+        ]
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Pedi permissão antes de investigar a necessidade."
+        },
+        {
+          "id": "c2",
+          "text": "Confirmei o que entendi antes de apresentar a oferta."
+        },
+        {
+          "id": "c3",
+          "text": "Expliquei escopo, limites, preço e próximos passos sem promessa clínica."
+        },
+        {
+          "id": "c4",
+          "text": "Tratei objeções com perguntas, não com culpa, medo ou urgência artificial."
+        },
+        {
+          "id": "c5",
+          "text": "Tenho linguagem para recusar e encaminhar sem comissão por paciente."
+        },
+        {
+          "id": "c6",
+          "text": "O acompanhamento respeita a decisão e a privacidade da pessoa."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Vender com ética é tornar a escolha mais clara, não mais difícil de recusar.",
+  "next_chapter": "A confiança continua depois da contratação. No próximo capítulo, organize acompanhamento, saída e indicação sem dependência.",
+  "deliverable": "Roteiro de venda consultiva com seis movimentos, três objeções e respostas éticas, recusa, acompanhamento sem pressão e registro mínimo.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

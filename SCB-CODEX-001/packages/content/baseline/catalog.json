@@ -1,0 +1,3051 @@
+{
+  "schema_version": "2.0.0",
+  "content_version": "1.0.0-draft",
+  "app": {
+    "id": "scb-ebook-interativo",
+    "name": "SCB — Minha Jornada Empreendedora",
+    "publisher": "Start Care Business",
+    "language": "pt-BR",
+    "type": "ebook_companion",
+    "tagline": "Leia para compreender, escreva para decidir e execute para aprender.",
+    "storage": {
+      "strategy": "server_authoritative",
+      "privacy": "Não registrar dados pessoais ou clínicos identificáveis de pacientes.",
+      "authentication_required": true
+    }
+  },
+  "navigation": [
+    "planner",
+    "capitulo_1",
+    "capitulo_2",
+    "capitulo_3",
+    "capitulo_4",
+    "capitulo_5",
+    "capitulo_6",
+    "capitulo_7",
+    "capitulo_8",
+    "capitulo_9",
+    "capitulo_10",
+    "capitulo_11",
+    "capitulo_12",
+    "capitulo_13",
+    "capitulo_14",
+    "capitulo_15",
+    "capitulo_16",
+    "capitulo_17",
+    "capitulo_18",
+    "capitulo_19",
+    "capitulo_20"
+  ],
+  "planner": {
+    "id": "planner",
+    "title": "Meu Planner de Jornada",
+    "purpose": "Planejar a leitura, executar um ritual de estudo e retomar sem culpa.",
+    "fields": [
+      {
+        "id": "objetivo",
+        "label": "Qual é meu objetivo com este e-book?",
+        "type": "textarea"
+      },
+      {
+        "id": "frequencia",
+        "label": "Quantas vezes por semana consigo estudar?",
+        "type": "select",
+        "options": [
+          {
+            "value": 2,
+            "label": "2"
+          },
+          {
+            "value": 3,
+            "label": "3"
+          },
+          {
+            "value": 5,
+            "label": "5"
+          }
+        ],
+        "default": 3
+      },
+      {
+        "id": "dias",
+        "label": "Quais dias pretendo reservar?",
+        "type": "multiselect",
+        "options": [
+          {
+            "value": "Seg",
+            "label": "Seg"
+          },
+          {
+            "value": "Ter",
+            "label": "Ter"
+          },
+          {
+            "value": "Qua",
+            "label": "Qua"
+          },
+          {
+            "value": "Qui",
+            "label": "Qui"
+          },
+          {
+            "value": "Sex",
+            "label": "Sex"
+          },
+          {
+            "value": "Sáb",
+            "label": "Sáb"
+          },
+          {
+            "value": "Dom",
+            "label": "Dom"
+          }
+        ]
+      },
+      {
+        "id": "periodo",
+        "label": "Qual período funciona melhor?",
+        "type": "select",
+        "options": [
+          {
+            "value": "Manhã",
+            "label": "Manhã"
+          },
+          {
+            "value": "Tarde",
+            "label": "Tarde"
+          },
+          {
+            "value": "Noite",
+            "label": "Noite"
+          },
+          {
+            "value": "Flexível, conforme minha escala",
+            "label": "Flexível, conforme minha escala"
+          }
+        ]
+      },
+      {
+        "id": "duracao_sessao_min",
+        "label": "Quanto tempo posso dedicar por sessão?",
+        "type": "select",
+        "options": [
+          {
+            "value": 10,
+            "label": "10"
+          },
+          {
+            "value": 20,
+            "label": "20"
+          },
+          {
+            "value": 30,
+            "label": "30"
+          },
+          {
+            "value": 45,
+            "label": "45"
+          }
+        ]
+      },
+      {
+        "id": "obstaculo",
+        "label": "O que mais pode atrapalhar minha constância?",
+        "type": "select",
+        "options": [
+          {
+            "value": "Cansaço após o trabalho",
+            "label": "Cansaço após o trabalho"
+          },
+          {
+            "value": "Distrações digitais",
+            "label": "Distrações digitais"
+          },
+          {
+            "value": "Falta de tempo",
+            "label": "Falta de tempo"
+          },
+          {
+            "value": "Dificuldade para começar",
+            "label": "Dificuldade para começar"
+          },
+          {
+            "value": "Excesso de tarefas",
+            "label": "Excesso de tarefas"
+          }
+        ]
+      },
+      {
+        "id": "plano_retomada",
+        "label": "Qual será meu plano de retomada?",
+        "type": "select",
+        "options": [
+          {
+            "value": "Reduzir a sessão para 10 minutos",
+            "label": "Reduzir a sessão para 10 minutos"
+          },
+          {
+            "value": "Reorganizar o dia de estudo",
+            "label": "Reorganizar o dia de estudo"
+          },
+          {
+            "value": "Começar com uma única pergunta",
+            "label": "Começar com uma única pergunta"
+          },
+          {
+            "value": "Retomar exatamente de onde parei",
+            "label": "Retomar exatamente de onde parei"
+          }
+        ]
+      }
+    ],
+    "ritual": [
+      {
+        "id": "ritual_1",
+        "text": "Reservei meu tempo de estudo."
+      },
+      {
+        "id": "ritual_2",
+        "text": "Reduzi as distrações e interrupções possíveis."
+      },
+      {
+        "id": "ritual_3",
+        "text": "Defini o que vou ler ou realizar nesta sessão."
+      },
+      {
+        "id": "ritual_4",
+        "text": "Estou pronto para registrar uma descoberta ou decisão."
+      }
+    ],
+    "notes_field": "aprendizados_e_decisoes"
+  },
+  "trails": [
+    {
+      "id": "tr01",
+      "title": "Começar do zero",
+      "chapters": [
+        "capitulo_1",
+        "capitulo_2",
+        "capitulo_3",
+        "capitulo_4",
+        "capitulo_5",
+        "capitulo_10",
+        "capitulo_11",
+        "capitulo_20"
+      ]
+    },
+    {
+      "id": "tr02",
+      "title": "Vender melhor",
+      "chapters": [
+        "capitulo_3",
+        "capitulo_7",
+        "capitulo_8",
+        "capitulo_9",
+        "capitulo_10",
+        "capitulo_11",
+        "capitulo_12",
+        "capitulo_13",
+        "capitulo_14",
+        "capitulo_17",
+        "capitulo_20"
+      ]
+    },
+    {
+      "id": "tr03",
+      "title": "Estruturar a operação",
+      "chapters": [
+        "capitulo_6",
+        "capitulo_11",
+        "capitulo_12",
+        "capitulo_15",
+        "capitulo_16",
+        "capitulo_18",
+        "capitulo_19",
+        "capitulo_20"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "capitulo_1",
+      "number": 1,
+      "title": "Mapa de Sinais de Oportunidade",
+      "reading_estimate_minutes": 8,
+      "activity_estimates_minutes": {
+        "reflexao": 5,
+        "mapa": 15,
+        "checklist": 2
+      },
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Que problema recorrente da sua realidade profissional você consegue descrever sem transformá-lo imediatamente em uma oferta?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que limite de competência, privacidade ou autorização precisaria estar visível antes de você apresentar uma solução?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "repeatable_form",
+          "name": "Mapa de Sinais de Oportunidade",
+          "instructions": "Crie um Mapa de Sinais de Oportunidade. Em uma folha, registre cinco situações recorrentes observadas no trabalho ou nos estudos, sem nomes nem dados identificáveis. Para cada uma, escreva: quem enfrenta o problema, qual é a necessidade percebida, que tipo de entrega poderia ajudar, o que ficaria fora do escopo e qual norma ou autorização precisa ser conferida. O entregável é uma página com cinco hipóteses, não um plano de negócio pronto.",
+          "fields": [
+            {
+              "id": "quem",
+              "label": "Quem enfrenta o problema?",
+              "type": "textarea"
+            },
+            {
+              "id": "necessidade",
+              "label": "Qual é a necessidade percebida?",
+              "type": "textarea"
+            },
+            {
+              "id": "entrega",
+              "label": "Que tipo de entrega poderia ajudar?",
+              "type": "textarea"
+            },
+            {
+              "id": "fora_escopo",
+              "label": "O que ficaria fora do escopo?",
+              "type": "textarea"
+            },
+            {
+              "id": "norma_autorizacao",
+              "label": "Qual norma ou autorização precisa ser conferida?",
+              "type": "textarea"
+            }
+          ],
+          "repeat": {
+            "min_items": 5,
+            "item_label": "Situação",
+            "max_items": 5
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Separei oportunidade de promessa clínica ou financeira."
+            },
+            {
+              "id": "c2",
+              "text": "Identifiquei se a ideia pertence à assistência, educação, gestão ou parceria."
+            },
+            {
+              "id": "c3",
+              "text": "Descrevi o público sem expor pessoas atendidas."
+            },
+            {
+              "id": "c4",
+              "text": "Listei limites de competência e pontos a verificar em fontes oficiais."
+            },
+            {
+              "id": "c5",
+              "text": "Considerei como tecnologia poderia apoiar, sem substituir responsabilidade profissional."
+            }
+          ]
+        }
+      ],
+      "deliverable": "Uma página com cinco hipóteses; não é um plano de negócio pronto.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_2",
+      "number": 2,
+      "title": "Contrato de Primeiro Passo",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Que medo você está tratando como uma ordem definitiva, embora ele possa ser transformado em pergunta ou critério?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Qual compromisso pequeno, com prazo e entregável, provaria que você começou sem comprometer sua segurança profissional?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Contrato de Primeiro Passo",
+          "instructions": "Monte seu Contrato de Primeiro Passo. Escreva quatro linhas: hipótese que deseja investigar, ação permitida e segura, data de execução e critério para revisar a decisão. Inclua uma quinta linha com o limite que não será ultrapassado, como não realizar atendimento, não coletar dado sensível ou não divulgar promessa clínica. O entregável é um compromisso de uma página, assinado por você e revisado ao fim do prazo.",
+          "fields": [
+            {
+              "id": "hipotese",
+              "label": "Hipótese que desejo investigar",
+              "type": "textarea"
+            },
+            {
+              "id": "acao",
+              "label": "Ação permitida e segura",
+              "type": "textarea"
+            },
+            {
+              "id": "data_execucao",
+              "label": "Data de execução",
+              "type": "date"
+            },
+            {
+              "id": "criterio_revisao",
+              "label": "Critério para revisar a decisão",
+              "type": "textarea"
+            },
+            {
+              "id": "limite",
+              "label": "Limite que não será ultrapassado",
+              "type": "textarea"
+            },
+            {
+              "id": "assinatura",
+              "label": "Assinatura (nome digitado)",
+              "type": "text"
+            },
+            {
+              "id": "data_assinatura",
+              "label": "Data da assinatura",
+              "type": "date"
+            }
+          ],
+          "review_fields": [
+            {
+              "id": "data_revisao",
+              "label": "Data da revisão",
+              "type": "date"
+            },
+            {
+              "id": "resultado",
+              "label": "O que aconteceu?",
+              "type": "textarea"
+            },
+            {
+              "id": "decisao",
+              "label": "Qual decisão tomo após a revisão?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Diferenciei cautela de paralisia."
+            },
+            {
+              "id": "c2",
+              "text": "Considerei tempo, energia, contrato de trabalho e descanso."
+            },
+            {
+              "id": "c3",
+              "text": "Declarei minha formação e meu escopo com precisão."
+            },
+            {
+              "id": "c4",
+              "text": "Transformei um medo em pergunta, critério ou ação de baixo risco."
+            },
+            {
+              "id": "c5",
+              "text": "Defini um primeiro passo com prazo e entregável."
+            }
+          ]
+        },
+        {
+          "id": "frase_chave",
+          "title": "Frase-chave",
+          "type": "display",
+          "content": "Mentalidade empreendedora é aprender a agir com responsabilidade antes de sentir certeza completa.",
+          "display_kind": "quote"
+        }
+      ],
+      "deliverable": "Um compromisso de uma página, assinado pelo leitor e revisado ao fim do prazo.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_3",
+      "number": 3,
+      "title": "Cartão de Posicionamento",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Que público se beneficiaria mais de uma primeira oferta sua, considerando sua competência e disponibilidade reais?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "O que as pessoas conseguem repetir sobre você depois de uma conversa: seu cargo, sua lista de cursos ou o problema que você ajuda a organizar?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Cartão de Posicionamento",
+          "instructions": "Preencha os cinco campos, escreva sua frase e peça a alguém que explique para quem você serve. Revise o cartão se a mensagem não ficar clara.",
+          "fields": [
+            {
+              "id": "publico_inicial",
+              "label": "Público inicial",
+              "type": "textarea",
+              "help_text": "Quem enfrenta a necessidade?"
+            },
+            {
+              "id": "problema_observado",
+              "label": "Problema observado",
+              "type": "textarea",
+              "help_text": "Que dificuldade você ajuda a organizar?"
+            },
+            {
+              "id": "entrega_diferencial",
+              "label": "Entrega e diferencial",
+              "type": "textarea",
+              "help_text": "O que acontece, com método e experiência?"
+            },
+            {
+              "id": "limite_explicito",
+              "label": "Limite explícito",
+              "type": "textarea",
+              "help_text": "O que não oferece nem substitui?"
+            },
+            {
+              "id": "evidencia_confianca",
+              "label": "Evidência de confiança",
+              "type": "textarea",
+              "help_text": "O que já pode demonstrar com verdade?"
+            },
+            {
+              "id": "minha_frase_posicionamento",
+              "label": "Minha frase de posicionamento",
+              "help_text": "Eu ajudo ___ a organizar ___ por meio de ___, dentro de ___.",
+              "type": "textarea"
+            },
+            {
+              "id": "teste_revisao",
+              "label": "Teste e revisão",
+              "help_text": "Como a outra pessoa entendeu? O que precisa mudar?",
+              "type": "textarea"
+            }
+          ],
+          "validation": {
+            "max_lines": 5,
+            "note": "Uma linha de conteúdo por componente; não há limitação artificial de caracteres."
+          },
+          "comprehension_test": {
+            "instructions": "Leia seu cartão para alguém, sem apresentar dados identificáveis de pacientes, e peça que a pessoa explique com suas próprias palavras para quem você serve.",
+            "fields": [
+              {
+                "id": "resposta_ouvinte",
+                "label": "Como a pessoa descreveu, com suas próprias palavras, para quem você serve?",
+                "type": "textarea"
+              },
+              {
+                "id": "ajuste",
+                "label": "O que você precisou ajustar no cartão?",
+                "type": "textarea"
+              },
+              {
+                "id": "cartao_revisado",
+                "label": "Cartão de Posicionamento revisado",
+                "type": "textarea"
+              }
+            ]
+          },
+          "safety_note": "Declare formação e habilitação com precisão; não transforme especialidade não comprovada ou promessa clínica em diferencial."
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Escolhi um recorte inicial de público e problema."
+            },
+            {
+              "id": "c2",
+              "text": "Diferenciei minha formação concluída, em andamento e minhas atribuições."
+            },
+            {
+              "id": "c3",
+              "text": "Escrevi o que a oferta não substitui."
+            },
+            {
+              "id": "c4",
+              "text": "Descrevi um diferencial que aparece na experiência, não só na propaganda."
+            },
+            {
+              "id": "c5",
+              "text": "Conferi se minha mensagem é coerente em conversa, material e presença digital."
+            }
+          ]
+        }
+      ],
+      "deliverable": "Cartão de Posicionamento revisado após teste de compreensão.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_4",
+      "number": 4,
+      "title": "Matriz de Caminhos",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Qual oportunidade combina competência, público e capacidade de entrega sem exigir que você ultrapasse seu escopo?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que requisito de autorização, estrutura, contrato ou proteção de dados poderia mudar sua escolha?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "repeatable_form",
+          "name": "Matriz de Caminhos",
+          "instructions": "Registre três opções reais. Para cada uma, sintetize público/problema, entrega, frequência, estrutura e competência, risco principal e primeiro teste seguro. Ao final, indique a escolha provisória e por que as outras duas ficam para depois.",
+          "fields": [
+            {
+              "id": "publico",
+              "label": "Público",
+              "help_text": "Quem seria beneficiado?",
+              "type": "textarea"
+            },
+            {
+              "id": "problema",
+              "label": "Problema",
+              "help_text": "Qual necessidade real foi observada?",
+              "type": "textarea"
+            },
+            {
+              "id": "tipo_entrega",
+              "label": "Tipo de entrega",
+              "help_text": "O que seria entregue?",
+              "type": "textarea"
+            },
+            {
+              "id": "frequencia",
+              "label": "Frequência",
+              "help_text": "Com que frequência seria realizada?",
+              "type": "textarea"
+            },
+            {
+              "id": "estrutura_necessaria",
+              "label": "Estrutura necessária",
+              "help_text": "Que recursos e condições seriam necessários?",
+              "type": "textarea"
+            },
+            {
+              "id": "competencia_exigida",
+              "label": "Competência exigida",
+              "help_text": "Que formação, habilitação ou experiência são necessárias?",
+              "type": "textarea"
+            },
+            {
+              "id": "risco_principal",
+              "label": "Risco principal",
+              "help_text": "Qual risco merece maior atenção?",
+              "type": "textarea"
+            },
+            {
+              "id": "primeiro_teste_seguro",
+              "label": "Primeiro teste seguro",
+              "help_text": "Como investigar a hipótese sem ultrapassar o escopo profissional?",
+              "type": "textarea"
+            }
+          ],
+          "decision_fields": [
+            {
+              "id": "escolha_provisoria",
+              "label": "Escolha provisória — Indique a rota que melhor combina com sua capacidade atual.",
+              "type": "select",
+              "options": [
+                {
+                  "value": "caminho_1",
+                  "label": "Caminho 1"
+                },
+                {
+                  "value": "caminho_2",
+                  "label": "Caminho 2"
+                },
+                {
+                  "value": "caminho_3",
+                  "label": "Caminho 3"
+                }
+              ]
+            },
+            {
+              "id": "motivo_nao_escolher_outros",
+              "label": "Motivo para adiar as outras duas — Registre o limite ou requisito que impede começar por elas agora.",
+              "type": "textarea"
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 4 — Matriz de Caminhos",
+            "page": 33,
+            "layout": "matriz_3_linhas",
+            "columns": [
+              {
+                "id": "opcao",
+                "label": "Opção"
+              },
+              {
+                "id": "publico_problema_entrega",
+                "label": "Público/problema e entrega",
+                "source_fields": [
+                  "publico",
+                  "problema",
+                  "tipo_entrega"
+                ]
+              },
+              {
+                "id": "exigencias_risco_teste",
+                "label": "Exigências, risco e teste",
+                "source_fields": [
+                  "frequencia",
+                  "estrutura_necessaria",
+                  "competencia_exigida",
+                  "risco_principal",
+                  "primeiro_teste_seguro"
+                ]
+              }
+            ],
+            "rows": 3,
+            "decision_first": true,
+            "footer_notice": "Não trate desejo do cliente, tecnologia ou parceria como autorização. Valide escopo, competência, autorização, proteção de dados e continuidade antes do teste."
+          },
+          "repeat": {
+            "min_items": 3,
+            "item_label": "Caminho",
+            "max_items": 3
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Diferenciei assistência, educação, consultoria, gestão e produto digital."
+            },
+            {
+              "id": "c2",
+              "text": "Considerei home care como operação com continuidade e requisitos, não como simples deslocamento."
+            },
+            {
+              "id": "c3",
+              "text": "Identifiquei se o comprador seria pessoa, empresa ou órgão público."
+            },
+            {
+              "id": "c4",
+              "text": "Evitei confundir parceria ou tecnologia com autorização profissional."
+            },
+            {
+              "id": "c5",
+              "text": "Escolhi um caminho inicial proporcional à minha capacidade atual."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Oportunidade boa é a que combina necessidade real, competência comprovável e entrega que pode ser sustentada.",
+      "next_chapter": "Uma possibilidade ainda é hipótese. A seguir, planeje entrevistas e uma entrega educativa para testar o problema com segurança.",
+      "deliverable": "Matriz de Caminhos com três opções e escolha provisória justificada.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_5",
+      "number": 5,
+      "title": "Canvas do Primeiro Teste Seguro",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Qual é a menor entrega completa e segura que poderia testar sua hipótese sem atendimento não autorizado ou improvisado?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que evidência faria você ajustar, pausar ou encerrar a ideia, em vez de insistir apenas porque ela nasceu de uma boa intenção?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Canvas do Primeiro Teste Seguro",
+          "instructions": "Elabore o Canvas do Primeiro Teste Seguro em uma página. Inclua: hipótese, público, objetivo educativo ou empresarial, roteiro de entrevista, escopo incluído, escopo excluído, riscos, forma de encaminhamento, critério de avaliação e decisão após o teste. O entregável deve conter também uma mensagem de convite que deixe claro que a participação não substitui consulta, prescrição, avaliação individual ou atendimento profissional.",
+          "fields": [
+            {
+              "id": "hipotese_publico",
+              "label": "Hipótese e público",
+              "help_text": "Qual problema pretende investigar e com quem?",
+              "type": "textarea"
+            },
+            {
+              "id": "objetivo_roteiro",
+              "label": "Objetivo e roteiro",
+              "help_text": "Quais perguntas abertas farão parte da conversa?",
+              "type": "textarea"
+            },
+            {
+              "id": "escopo_incluido",
+              "label": "Escopo incluído",
+              "help_text": "Qual entrega educativa ou empresarial está prevista?",
+              "type": "textarea"
+            },
+            {
+              "id": "escopo_excluido",
+              "label": "Escopo excluído",
+              "help_text": "O que não será atendido ou avaliado?",
+              "type": "textarea"
+            },
+            {
+              "id": "riscos_encaminhamento",
+              "label": "Riscos e encaminhamento",
+              "help_text": "O que exige interromper e encaminhar?",
+              "type": "textarea"
+            },
+            {
+              "id": "criterio_avaliacao",
+              "label": "Critério de avaliação",
+              "help_text": "Como observar compreensão, formato e capacidade?",
+              "type": "textarea"
+            },
+            {
+              "id": "convite_transparente",
+              "label": "Convite transparente",
+              "help_text": "Escreva uma mensagem sem promessa clínica ou pressão.",
+              "type": "textarea"
+            },
+            {
+              "id": "evidencia_decisao",
+              "label": "Evidência e decisão",
+              "help_text": "Continuar, ajustar, pausar ou encerrar; indique data.",
+              "type": "textarea"
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 5 — Canvas do Primeiro Teste Seguro",
+            "page": 39,
+            "layout": "formulario_8_campos",
+            "footer_notice": "MVP não é licença para atendimento incompleto. Antes de uma oferta regulada, confirme habilitação, registro, estrutura e autorizações aplicáveis."
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Comecei por um problema observável, não por um produto desejado."
+            },
+            {
+              "id": "c2",
+              "text": "Planejei entrevistas sem coletar dados sensíveis desnecessários."
+            },
+            {
+              "id": "c3",
+              "text": "Mantive testes sem atendimento dentro de entrevistas e educação geral."
+            },
+            {
+              "id": "c4",
+              "text": "Desenhei o MVP como entrega mínima completa e segura."
+            },
+            {
+              "id": "c5",
+              "text": "Defini critérios para ajustar, pausar ou continuar."
+            },
+            {
+              "id": "c6",
+              "text": "Listei formalizações, competências e autorizações a conferir antes de qualquer oferta regulada."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Começar pequeno só é estratégico quando o pequeno já é responsável, claro e completo para aquilo que promete.",
+      "next_chapter": "O teste precisa caber na rotina. No próximo capítulo, organize tempo, energia e prioridades sem transformar disciplina em exaustão.",
+      "deliverable": "Canvas do Primeiro Teste Seguro preenchido, com convite transparente e critérios para decisão após o teste.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_6",
+      "number": 6,
+      "title": "Mapa de Execução de Sete Dias",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Qual parte da sua rotina atual transforma uma oportunidade empreendedora em mais uma fonte de improviso?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que limite de horário, energia ou escopo você precisa declarar antes de convidar alguém para a próxima etapa?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Mapa de Execução de Sete Dias",
+          "instructions": "Monte o Mapa de Execução de Sete Dias. Em uma folha, escreva três resultados verificáveis. Para cada um, indique bloco de tempo, energia exigida, material, critério de concluído e limite. Inclua uma janela para mensagens não emergenciais e um período de recuperação protegido. O entregável é uma agenda de uma página, com até três resultados, dois blocos de execução e uma decisão sobre o que ficará para depois.",
+          "fields": [
+            {
+              "id": "resultado_1",
+              "label": "Resultado 1",
+              "help_text": "Escreva um resultado com verbo e evidência.",
+              "type": "textarea"
+            },
+            {
+              "id": "resultado_2",
+              "label": "Resultado 2",
+              "help_text": "Escreva um segundo resultado verificável.",
+              "type": "textarea"
+            },
+            {
+              "id": "resultado_3",
+              "label": "Resultado 3",
+              "help_text": "Use somente se couber na capacidade da semana.",
+              "type": "textarea"
+            },
+            {
+              "id": "bloco_energia",
+              "label": "Bloco e energia",
+              "help_text": "Indique quando executar e o foco exigido.",
+              "type": "textarea"
+            },
+            {
+              "id": "material_concluido",
+              "label": "Material e concluído",
+              "help_text": "Liste o material e a evidência de conclusão.",
+              "type": "textarea"
+            },
+            {
+              "id": "limite_depois",
+              "label": "Limite e depois",
+              "help_text": "Declare o que fica fora ou será reagendado.",
+              "type": "textarea"
+            },
+            {
+              "id": "mensagens_recuperacao",
+              "label": "Mensagens e recuperação",
+              "help_text": "Defina a janela administrativa e o período protegido.",
+              "type": "textarea"
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 6 — Mapa de Execução de Sete Dias",
+            "page": 45,
+            "layout": "formulario_7_campos",
+            "footer_notice": "Informe o prazo de resposta e deixe claro que mensagens não emergenciais não são serviço de urgência; preserve a recuperação e não prometa disponibilidade impossível."
+          },
+          "app_extension": {
+            "description": "Desdobramento interativo dos resultados em até dois blocos de execução, mantendo os sete campos originais do e-book.",
+            "execution_blocks": [
+              {
+                "id": "bloco_1",
+                "fields": [
+                  "resultado_relacionado",
+                  "dia",
+                  "inicio",
+                  "duracao_minutos",
+                  "energia_exigida",
+                  "material",
+                  "criterio_conclusao",
+                  "limite"
+                ]
+              },
+              {
+                "id": "bloco_2",
+                "fields": [
+                  "resultado_relacionado",
+                  "dia",
+                  "inicio",
+                  "duracao_minutos",
+                  "energia_exigida",
+                  "material",
+                  "criterio_conclusao",
+                  "limite"
+                ]
+              }
+            ],
+            "weekly_review_fields": [
+              "resultados_concluidos",
+              "o_que_fica_para_depois",
+              "ajustes_proxima_semana"
+            ],
+            "note": "Campos adicionais do aplicativo; não substituem os sete campos originais da ferramenta."
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Defini uma capacidade semanal compatível com plantões, descanso e responsabilidades pessoais."
+            },
+            {
+              "id": "c2",
+              "text": "Transformei intenções em até três resultados observáveis."
+            },
+            {
+              "id": "c3",
+              "text": "Separei entrega, preparação, relacionamento e gestão."
+            },
+            {
+              "id": "c4",
+              "text": "Informei limites e prazo de resposta para canais não emergenciais."
+            },
+            {
+              "id": "c5",
+              "text": "Reservei margem para imprevistos e recuperação."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Alta performance na Enfermagem empreendedora é proteger a capacidade de cumprir, não celebrar a exaustão.",
+      "next_chapter": "Coerência precisa ser percebida. A seguir, veja como a rotina de entrega constrói reputação e marca pessoal.",
+      "deliverable": "Agenda de sete dias com até três resultados verificáveis, dois blocos de execução, limites de comunicação e recuperação protegida.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_7",
+      "number": 7,
+      "title": "Quadro de Reputação e Consistência",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Quais três sinais sua presença profissional emite hoje, e quais deles podem criar uma expectativa que você não pretende cumprir?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Se alguém descrevesse seu trabalho sem usar seu cargo, que contribuição concreta você gostaria que essa pessoa mencionasse?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Quadro de Reputação e Consistência",
+          "instructions": "Construa o Quadro de Reputação e Consistência. Escreva uma frase de posicionamento com público, problema, entrega e limite. Depois, selecione cinco pontos de contato — por exemplo, perfil, apresentação, proposta, mensagem inicial e material educativo. Para cada ponto, registre o sinal que deve transmitir e a conduta que comprovará esse sinal. O entregável é uma página com a frase e cinco ajustes concretos, incluindo pelo menos um ajuste fora das redes sociais.",
+          "fields": [
+            {
+              "id": "frase_posicionamento",
+              "label": "Frase de posicionamento",
+              "type": "textarea",
+              "help_text": "Una público, problema, entrega e limite."
+            },
+            {
+              "id": "publico",
+              "label": "Público",
+              "type": "textarea",
+              "help_text": "Defina quem você deseja servir."
+            },
+            {
+              "id": "problema_delimitado",
+              "label": "Problema delimitado",
+              "type": "textarea",
+              "help_text": "Nomeie a dificuldade concreta abordada."
+            },
+            {
+              "id": "tipo_entrega",
+              "label": "Tipo de entrega",
+              "type": "textarea",
+              "help_text": "Indique a entrega autorizada."
+            },
+            {
+              "id": "limite_essencial",
+              "label": "Limite essencial",
+              "type": "textarea",
+              "help_text": "Registre o que não está incluído."
+            }
+          ],
+          "repeatable_group": {
+            "id": "pontos_contato",
+            "label": "Cinco pontos de contato",
+            "count": 5,
+            "independent_entries": true,
+            "fields": [
+              {
+                "id": "ponto_contato",
+                "label": "Ponto de contato",
+                "type": "textarea"
+              },
+              {
+                "id": "sinal_transmitir",
+                "label": "Sinal a transmitir",
+                "type": "textarea"
+              },
+              {
+                "id": "conduta_prova",
+                "label": "Conduta de prova",
+                "type": "textarea"
+              }
+            ]
+          },
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 7 — Quadro de Reputação e Consistência",
+            "page": 51,
+            "layout": "formulario_5_campos_e_tabela_5_linhas",
+            "footer_notice": "Não use dados identificáveis de saúde, não trate dúvida pública como consulta e não prometa resultado clínico."
+          },
+          "app_extension": {
+            "description": "Cinco fichas independentes correspondem às cinco linhas da tabela do e-book.",
+            "at_least_one_off_social_media": true,
+            "note": "A recomendação de pelo menos um ajuste fora das redes sociais já consta na atividade original."
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Minha apresentação informa público, contribuição e limite sem prometer resultado clínico."
+            },
+            {
+              "id": "c2",
+              "text": "Minha reputação é apoiada por comportamentos observáveis, não apenas por adjetivos."
+            },
+            {
+              "id": "c3",
+              "text": "Meus canais não se restringem a uma rede social."
+            },
+            {
+              "id": "c4",
+              "text": "Separei comunicação de marketing de dados sensíveis de saúde."
+            },
+            {
+              "id": "c5",
+              "text": "Conferirei as regras vigentes do Cofen/Coren e da LGPD antes de divulgar o serviço."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Marca pessoal é a reputação que sua consistência torna possível reconhecer.",
+      "next_chapter": "Uma marca clara orienta encontros. No próximo capítulo, conecte presença, atração e relacionamento além das redes sociais.",
+      "deliverable": "Uma página com frase de posicionamento e cinco ajustes concretos em pontos de contato, incluindo ao menos um fora das redes sociais.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_8",
+      "number": 8,
+      "title": "Mapa de Encontro Ético",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Em qual etapa do encontro seu público mais perde clareza: ao descobrir, comparar, conversar, decidir ou continuar?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que informação você coleta hoje por hábito, mas não precisa para cumprir a finalidade do seu serviço?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Mapa de Encontro Ético",
+          "instructions": "Desenhe o Mapa de Encontro Ético em uma página. Liste cinco etapas, do primeiro contato ao pós-atividade. Para cada etapa, defina: canal, mensagem principal, ação esperada, prazo de resposta, limite do canal e dado realmente necessário. Inclua uma rota para situações inadequadas ou urgentes, sem oferecer triagem pela sua estrutura. O entregável é um fluxo que outra pessoa conseguiria entender sem consultar suas intenções.",
+          "fields": [
+            {
+              "id": "prazo_resposta",
+              "label": "Prazo de resposta",
+              "type": "textarea",
+              "help_text": "Defina o prazo informado ao público."
+            },
+            {
+              "id": "rota_encaminhamento",
+              "label": "Rota de encaminhamento",
+              "type": "textarea",
+              "help_text": "Indique o que fazer quando o canal ou a oferta não forem adequados."
+            }
+          ],
+          "repeatable_group": {
+            "id": "etapas_encontro",
+            "label": "Cinco etapas do encontro",
+            "count": 5,
+            "independent_entries": true,
+            "fields": [
+              {
+                "id": "etapa",
+                "label": "Etapa",
+                "type": "textarea"
+              },
+              {
+                "id": "canal",
+                "label": "Canal",
+                "type": "textarea"
+              },
+              {
+                "id": "mensagem_principal",
+                "label": "Mensagem principal",
+                "type": "textarea"
+              },
+              {
+                "id": "acao_esperada",
+                "label": "Ação esperada",
+                "type": "textarea"
+              },
+              {
+                "id": "prazo_resposta",
+                "label": "Prazo de resposta da etapa",
+                "type": "textarea"
+              },
+              {
+                "id": "limite_canal",
+                "label": "Limite do canal",
+                "type": "textarea"
+              },
+              {
+                "id": "dado_necessario",
+                "label": "Dado realmente necessário",
+                "type": "textarea"
+              }
+            ]
+          },
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 8 — Mapa de Encontro Ético",
+            "page": 57,
+            "layout": "formulario_2_campos_e_tabela_5_linhas",
+            "table_columns": [
+              "Etapa",
+              "Mensagem e ação",
+              "Limite e dado necessário"
+            ],
+            "footer_notice": "Este mapa organiza marketing; não transforma canal não emergencial em triagem, consulta ou atendimento individual."
+          },
+          "app_extension": {
+            "description": "Cinco fichas editáveis para as cinco linhas do e-book; cada ficha detalha canal, mensagem, ação, prazo, limite e dados necessários.",
+            "privacy_by_design": true,
+            "marketing_consent_separate": true,
+            "urgent_cases": "Orientar a procurar serviço adequado, sem triagem clínica pelo canal de marketing."
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Minha mensagem explica público, problema, formato e limite."
+            },
+            {
+              "id": "c2",
+              "text": "O processo começa com escuta e não com promessa ou pressão."
+            },
+            {
+              "id": "c3",
+              "text": "Canais não emergenciais informam finalidade e prazo de resposta."
+            },
+            {
+              "id": "c4",
+              "text": "Dados sensíveis não entram automaticamente em listas de marketing."
+            },
+            {
+              "id": "c5",
+              "text": "Indicações e parcerias têm responsabilidades, limites e regras de compartilhamento claros."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Marketing em saúde é construir encontros esclarecidos, não converter vulnerabilidade em pressa.",
+      "next_chapter": "A comunicação aproxima pessoas. A seguir, transforme uma ideia em história sem expor pacientes nem inventar resultados.",
+      "deliverable": "Mapa de cinco etapas do primeiro contato ao pós-atividade, com mensagem, ação, prazo, limites, dados necessários e rota de encaminhamento.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_9",
+      "number": 9,
+      "title": "Roteiro de História Sintética",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo desenvolvido: uma história que não usa pacientes",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Aline, personagem fictícia, substitui uma narrativa que poderia sugerir um caso real por uma cena explicitamente fictícia sobre três familiares que precisam organizar perguntas e informações para conversar com uma equipe de saúde. A história destaca comunicação e responsabilidades, sem apresentar diagnóstico, resultados clínicos ou procedimentos."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "A história que você pretende contar ensina algo que poderia ser explicado sem detalhes identificadores?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Seu final oferece um próximo passo seguro ou tenta controlar a emoção do leitor para forçar uma decisão?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Roteiro de História Sintética",
+          "instructions": "Escreva o Roteiro de História Sintética em seis blocos: contexto, tensão, tentativa, virada, princípio e próximo passo. Use personagem e cenário declaradamente fictícios. Não inclua diagnóstico, local específico, data, imagem de paciente, depoimento, resultado clínico ou instrução de procedimento. Produza um texto de 250 a 350 palavras e uma nota de revisão com detalhes removidos por risco de identificação e limites da oferta.",
+          "fields": [
+            {
+              "id": "contexto",
+              "label": "Contexto",
+              "type": "textarea",
+              "help_text": "Situação geral, personagem e ambiente sem identificação."
+            },
+            {
+              "id": "tensao",
+              "label": "Tensão",
+              "type": "textarea",
+              "help_text": "Obstáculo educativo, sem diagnóstico ou dramatização."
+            },
+            {
+              "id": "tentativa",
+              "label": "Tentativa",
+              "type": "textarea",
+              "help_text": "O que a personagem faz ou deixa de fazer."
+            },
+            {
+              "id": "virada",
+              "label": "Virada",
+              "type": "textarea",
+              "help_text": "Informação ou pergunta que muda a compreensão."
+            },
+            {
+              "id": "principio",
+              "label": "Princípio",
+              "type": "textarea",
+              "help_text": "Aprendizado proporcional ao que a situação demonstra."
+            },
+            {
+              "id": "proximo_passo",
+              "label": "Próximo passo",
+              "type": "textarea",
+              "help_text": "Ação segura, delimitada e sem conduta clínica."
+            },
+            {
+              "id": "detalhes_removidos",
+              "label": "Detalhes removidos",
+              "type": "textarea",
+              "help_text": "Dados excluídos por risco de identificação."
+            },
+            {
+              "id": "limites_oferta",
+              "label": "Limites da oferta",
+              "type": "textarea",
+              "help_text": "O que entrega e o que não faz."
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 9 — Roteiro de História Sintética",
+            "page": 63,
+            "layout": "formulario_8_campos",
+            "footer_notice": "Declare a ficção e não use diagnóstico, local específico, data, imagem de paciente, depoimento, resultado clínico ou instrução de procedimento; confirme também os limites da oferta."
+          },
+          "app_extension": {
+            "story_word_count_min": 250,
+            "story_word_count_max": 350,
+            "fiction_disclosure_required": true,
+            "privacy_review_required": true,
+            "avoid_patient_cases": true,
+            "avoid_invented_testimonials": true,
+            "avoid_clinical_promises": true
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Declare quando a situação é fictícia ou composta para fins educativos."
+            },
+            {
+              "id": "c2",
+              "text": "Não usei pacientes reais, relatos anonimizados ou depoimentos inventados."
+            },
+            {
+              "id": "c3",
+              "text": "Removi características identificadoras e dados sensíveis desnecessários."
+            },
+            {
+              "id": "c4",
+              "text": "A emoção não cria urgência, dependência ou promessa clínica."
+            },
+            {
+              "id": "c5",
+              "text": "O próximo passo e os limites da oferta estão explícitos."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Na saúde, a melhor história é a que ilumina o aprendizado sem transformar uma pessoa em prova.",
+      "next_chapter": "A narrativa revela um problema. No próximo capítulo, delimite público, formato, entrega e fronteiras da sua oferta.",
+      "deliverable": "História sintética de 250 a 350 palavras, com seis movimentos narrativos e nota de revisão ética.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_10",
+      "number": 10,
+      "title": "Canvas de Oferta Delimitada",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo desenvolvido: Marina sai da ideia e delimita o serviço",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Marina, personagem fictícia, reformula uma proposta ampla de oficina para cuidadores em uma atividade educativa de duas horas, com materiais e exercício guiado. A entrega ajuda a preparar perguntas, registrar informações e organizar a comunicação com equipes. Exclui diagnóstico, prescrição, avaliação individual, procedimentos e substituição de protocolos; dúvidas específicas são encaminhadas ao serviço responsável. O formulário solicita somente dados de contato e turma, com autorização separada para comunicações futuras. A oferta torna-se explicável e contratável, sem garantir adesão ou retorno financeiro."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Que parte do seu serviço atual ainda depende de o cliente adivinhar o que está incluído?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Qual frase da sua oferta poderia ser interpretada como promessa clínica, autorização indevida ou disponibilidade emergencial?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Canvas de Oferta Delimitada",
+          "instructions": "Preencha os oito campos: público, problema, objetivo, formato e duração, entregáveis, limites, experiência antes/durante/depois e chamada para ação. Peça a alguém de fora que explique o que receberá, o que não receberá e como poderá tirar dúvidas. Corrija ambiguidades antes de divulgar. O entregável é uma página de oferta e a lista de ambiguidades corrigidas.",
+          "fields": [
+            {
+              "id": "publico",
+              "label": "Público",
+              "type": "textarea",
+              "help_text": "Para quem a oferta é adequada?"
+            },
+            {
+              "id": "problema",
+              "label": "Problema",
+              "type": "textarea",
+              "help_text": "Qual dificuldade específica organiza?"
+            },
+            {
+              "id": "objetivo_responsavel",
+              "label": "Objetivo responsável",
+              "type": "textarea",
+              "help_text": "Que aprendizado ou entrega está sob seu controle?"
+            },
+            {
+              "id": "formato_duracao",
+              "label": "Formato e duração",
+              "type": "textarea",
+              "help_text": "Como, onde e em quanto tempo acontecerá?"
+            },
+            {
+              "id": "entregaveis",
+              "label": "Entregáveis",
+              "type": "textarea",
+              "help_text": "Quais materiais e atividades serão recebidos?"
+            },
+            {
+              "id": "limites",
+              "label": "Limites",
+              "type": "textarea",
+              "help_text": "O que não inclui nem substitui?"
+            },
+            {
+              "id": "antes_durante_depois",
+              "label": "Antes, durante e depois",
+              "type": "textarea",
+              "help_text": "Como funcionam confirmação, entrega, canais e encerramento?"
+            },
+            {
+              "id": "chamada_acao",
+              "label": "Chamada para ação",
+              "type": "textarea",
+              "help_text": "Que próximo passo pode ser escolhido sem pressão?"
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 10 — Canvas de Oferta Delimitada",
+            "page": 69,
+            "layout": "formulario_8_campos",
+            "footer_notice": "Não prometa desfecho clínico, habilitação indevida ou disponibilidade emergencial. Verifique regras profissionais, privacidade e exigências do serviço."
+          },
+          "app_extension": {
+            "external_readability_test": true,
+            "offer_one_page": true,
+            "ambiguity_review": true,
+            "clinical_outcome_promises_forbidden": true
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "O público e o problema estão descritos sem generalizações perigosas."
+            },
+            {
+              "id": "c2",
+              "text": "A promessa trata de aprendizagem ou entrega sob meu controle, não de desfecho clínico."
+            },
+            {
+              "id": "c3",
+              "text": "Formato, duração, materiais e critério de conclusão são verificáveis."
+            },
+            {
+              "id": "c4",
+              "text": "Limites excluem diagnóstico, prescrição, procedimentos e substituição de protocolos quando aplicável."
+            },
+            {
+              "id": "c5",
+              "text": "Dados, canais não emergenciais, regras de contato e próximos passos estão claros."
+            },
+            {
+              "id": "c6",
+              "text": "Conferi habilitação, licenças e normas vigentes antes da divulgação e execução."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Uma oferta responsável transforma conhecimento em compromisso claro, sem ultrapassar a fronteira do cuidado seguro.",
+      "next_chapter": "A oferta já pode ser explicada. A seguir, conecte custos, capacidade e margem para formar um preço sem palpite.",
+      "deliverable": "Canvas de Oferta Delimitada em uma página, acompanhado da lista de ambiguidades corrigidas.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_11",
+      "number": 11,
+      "title": "Preço sustentável: custos, capacidade e margem",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo desenvolvido: Paulo, enfermeiro autônomo",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Exemplo didático fictício: preço de referência R$ 300, custo variável direto R$ 90, rateio de despesas fixas R$ 60 e taxas/tributos hipotéticos de 10% do preço (R$ 30). Contribuição após custos variáveis e taxas: R$ 180; resultado após rateio: R$ 120, equivalente a 40% do preço. Esses números não garantem retorno real. Conferir pró-labore, impostos, volume, faltas e deslocamentos."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Qual custo do seu serviço está sendo pago hoje com seu tempo pessoal e ainda não aparece na planilha?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Se sua agenda alcançar apenas metade da capacidade imaginada, o preço e o escopo continuarão sustentáveis?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Calculadora de preço da oferta",
+          "instructions": "Crie uma ficha de decisão de preço para uma oferta. Liste custos diretos, despesas fixas, critério de rateio, itens incluídos ou não no pró-labore, tributos e taxas a confirmar, margem desejada, capacidade conservadora e ponto de equilíbrio. Depois, escreva uma proposta de uma página com escopo, duração, limites e condições. Revise com contador e conforme normas profissionais.",
+          "fields": [
+            {
+              "id": "oferta_escopo",
+              "label": "Oferta e escopo",
+              "help_text": "Registre o que entra e o que fica fora da entrega.",
+              "type": "textarea"
+            },
+            {
+              "id": "custo_direto",
+              "label": "Custo direto por atendimento (R$)",
+              "help_text": "Some materiais, deslocamento específico e recursos variáveis.",
+              "type": "number"
+            },
+            {
+              "id": "despesas_fixas",
+              "label": "Despesas fixas totais do período (R$)",
+              "help_text": "Informe despesas fixas no mesmo período do volume.",
+              "type": "number"
+            },
+            {
+              "id": "rateio_fixo",
+              "label": "Rateio de despesas fixas por atendimento (R$)",
+              "help_text": "Despesas fixas divididas pelo volume realista.",
+              "type": "calculated",
+              "calculation_id": "rateio_fixo",
+              "read_only": true
+            },
+            {
+              "id": "tributos_taxas_percentual",
+              "label": "Tributos e taxas hipotéticos (%)",
+              "help_text": "Confirme as alíquotas com profissional competente.",
+              "type": "number"
+            },
+            {
+              "id": "margem_desejada_percentual",
+              "label": "Margem desejada sobre o preço (%)",
+              "help_text": "Parcela do preço, não markup.",
+              "type": "number"
+            },
+            {
+              "id": "volume_realista",
+              "label": "Volume realista de atendimentos no período",
+              "help_text": "Considere plantões, descanso, faltas e imprevistos.",
+              "type": "integer"
+            },
+            {
+              "id": "preco_calculado",
+              "label": "Preço calculado (R$)",
+              "help_text": "Aplique a fórmula e confira cada parcela.",
+              "type": "calculated",
+              "calculation_id": "preco_calculado",
+              "read_only": true
+            },
+            {
+              "id": "ponto_equilibrio",
+              "label": "Ponto de equilíbrio (atendimentos)",
+              "help_text": "Use a contribuição por atendimento e as despesas fixas do período.",
+              "type": "calculated",
+              "calculation_id": "ponto_equilibrio",
+              "read_only": true
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 11 — Calculadora de preço da oferta",
+            "page": 76,
+            "layout": "calculadora_9_campos",
+            "formula": "preco = (custo_direto + rateio_fixo) / (1 - tributos_taxas_percentual/100 - margem_desejada_percentual/100)",
+            "footer_notice": "Confirme tributos, taxas, pró-labore e estrutura com contador e fontes competentes. Não trate o cálculo como promessa de demanda ou resultado clínico; preserve escopo, competência e qualidade."
+          },
+          "app_extension": {
+            "auto_calculate": true,
+            "rateio_formula": "despesas_fixas / volume_realista",
+            "contribuicao_unitaria_formula": "preco - custo_direto - preco * tributos_taxas_percentual/100",
+            "equilibrio_formula": "ceil(despesas_fixas / contribuicao_unitaria)",
+            "validation": "volume_realista > 0; custos >= 0; taxas >= 0; margem >= 0; taxas + margem < 100; contribuicao_unitaria > 0",
+            "currency": "BRL",
+            "percentages_are_on_sale_price": true,
+            "results_are_simulations": true
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Separei custos diretos, despesas fixas, taxas e tributos a confirmar."
+            },
+            {
+              "id": "c2",
+              "text": "Declarei se pró-labore e custos de estrutura já estão incluídos."
+            },
+            {
+              "id": "c3",
+              "text": "Usei volume realista para calcular o rateio."
+            },
+            {
+              "id": "c4",
+              "text": "Diferenciei markup, margem de contribuição e resultado após rateio."
+            },
+            {
+              "id": "c5",
+              "text": "Relacionei preço, escopo, capacidade e limites éticos."
+            },
+            {
+              "id": "c6",
+              "text": "Escrevi condições transparentes sem urgência artificial ou promessa clínica."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Preço sustentável é o que protege a qualidade antes de proteger a aparência de barato.",
+      "next_chapter": "O preço abre a porta; a entrega confirma o valor. No próximo capítulo, desenhe a jornada antes, durante e depois do serviço.",
+      "deliverable": "Ficha de decisão de preço, simulação de capacidade e ponto de equilíbrio, e proposta de uma página para revisão contábil e profissional.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_12",
+      "number": 12,
+      "title": "Jornada do cliente: antes, durante e depois do atendimento",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo desenvolvido: Renata, enfermeira que oferece orientação domiciliar",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Exemplo didático fictício. Antes da visita, Renata informa escopo, valor, duração, documentos necessários e canal para demandas urgentes. No início, confirma a demanda e esclarece decisões dependentes de avaliação profissional. Durante a visita, realiza apenas atividades para as quais está habilitada e registra o necessário. Ao final, resume orientações e combina retorno somente quando indicado. Não solicita fotos em grupo, não promete resultados e não utiliza o pós-atendimento para venda forçada. Mensagens fora do escopo são encaminhadas ao serviço adequado."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Em qual ponto da sua jornada o cliente mais depende de adivinhação: entrada, execução ou pós-atendimento?",
+              "help_text": "",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que acompanhamento é clinicamente ou operacionalmente indicado, e qual contato você mantém apenas por hábito comercial?",
+              "help_text": "",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Mapa de Jornada de Atendimento",
+          "instructions": "Desenhe um mapa de jornada em uma página, com três etapas: antes, durante e depois. Para cada etapa, registre responsável, mensagem principal, documento necessário, limite ético e próximo passo. Acrescente três scripts curtos: confirmação, encerramento e encaminhamento fora de escopo. Revise com a equipe ou profissional competente e teste em atendimento controlado.",
+          "fields": [
+            {
+              "id": "script_confirmacao",
+              "label": "Script de confirmação",
+              "help_text": "Inclua canal, escopo, duração e próximo passo.",
+              "type": "textarea"
+            },
+            {
+              "id": "script_encerramento",
+              "label": "Script de encerramento",
+              "help_text": "Resuma orientação, retorno indicado e canal de dúvidas.",
+              "type": "textarea"
+            },
+            {
+              "id": "script_fora_escopo",
+              "label": "Script fora de escopo",
+              "help_text": "Encaminhe a demanda sem improvisar atendimento.",
+              "type": "textarea"
+            },
+            {
+              "id": "jornada",
+              "label": "Mapa das três etapas",
+              "type": "table",
+              "columns": [
+                {
+                  "id": "etapa",
+                  "label": "Etapa",
+                  "type": "textarea"
+                },
+                {
+                  "id": "responsavel",
+                  "label": "Responsável",
+                  "type": "textarea"
+                },
+                {
+                  "id": "mensagem_documento",
+                  "label": "Mensagem e documento",
+                  "type": "textarea"
+                },
+                {
+                  "id": "limite_proximo_passo",
+                  "label": "Limite e próximo passo",
+                  "type": "textarea"
+                }
+              ],
+              "rows": [
+                {
+                  "id": "antes",
+                  "etapa": "Antes"
+                },
+                {
+                  "id": "durante",
+                  "etapa": "Durante"
+                },
+                {
+                  "id": "depois",
+                  "etapa": "Depois"
+                }
+              ]
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 12 — Mapa de Jornada de Atendimento",
+            "page": 82,
+            "layout": "tres_scripts_e_tabela_tres_etapas",
+            "footer_notice": "Colete apenas o necessário, proteja dados sensíveis, não prometa disponibilidade permanente e encaminhe urgências ou demandas fora de competência ao serviço apropriado."
+          },
+          "app_extension": {
+            "editable_table": true,
+            "stages": [
+              "antes",
+              "durante",
+              "depois"
+            ],
+            "scripts": [
+              "script_confirmacao",
+              "script_encerramento",
+              "script_fora_escopo"
+            ],
+            "privacy_by_design": true,
+            "allow_patient_identifiers": false,
+            "exportable": true
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "O cliente entende canal, escopo, duração e próximo passo antes de contratar."
+            },
+            {
+              "id": "c2",
+              "text": "Há limite explícito para mensagens, urgências e demandas fora de competência."
+            },
+            {
+              "id": "c3",
+              "text": "O fluxo clínico ou educativo respeita habilitação, licenças e protocolos vigentes."
+            },
+            {
+              "id": "c4",
+              "text": "A documentação registra o necessário e protege a privacidade."
+            },
+            {
+              "id": "c5",
+              "text": "O acompanhamento é indicado e não cria dependência ou venda forçada."
+            },
+            {
+              "id": "c6",
+              "text": "Existe responsável por cada etapa da jornada."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Atendimento excelente é cuidado organizado: próximo na linguagem e rigoroso nos limites.",
+      "next_chapter": "Um fluxo claro apoia escolhas. A seguir, ouça, explique e proponha sem transformar vulnerabilidade em argumento de venda.",
+      "deliverable": "Mapa de jornada antes, durante e depois, com responsáveis, mensagens, documentos, limites, próximos passos e três scripts de comunicação.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_13",
+      "number": 13,
+      "title": "Comunicação e vendas éticas na Enfermagem",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo desenvolvido: um script humanizado",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Exemplo didático fictício — Camila, enfermeira consultora, recebe uma mensagem de um familiar buscando resolver uma situação da mãe. Antes de oferecer seu serviço, pede permissão para fazer perguntas e esclarece que seu canal comercial não substitui atendimento clínico urgente. Ao compreender que a demanda é organizar a comunicação e a rotina entre familiares, explica o escopo educativo e os limites: não avalia pacientes, não prescreve e não substitui a equipe assistencial. Ao ouvir a objeção de preço, pergunta o que ficou distante do orçamento ou pouco claro e oferece uma opção mais curta apenas se ela preservar a qualidade. Não usa medo, descontos artificiais nem pressão. Envia alternativas por escrito e respeita o tempo de decisão. Caso seja solicitada avaliação fora de sua habilitação, recusa e orienta busca profissional competente, sem comissão por encaminhamento."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Em suas conversas, você está tentando provar valor antes de compreender a necessidade?",
+              "help_text": "",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Qual demanda você precisa aprender a recusar ou encaminhar para proteger o cliente e sua responsabilidade profissional?",
+              "help_text": "",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Roteiro de venda consultiva",
+          "instructions": "Monte um roteiro de venda consultiva em seis blocos: abertura com permissão, perguntas essenciais, devolutiva da necessidade, limites e escopo, proposta e fechamento responsável. Acrescente respostas para três objeções reais, uma frase de recusa e uma mensagem de acompanhamento sem pressão. O entregável é um roteiro de uma página mais um formulário mínimo de registro, sem dados desnecessários.",
+          "fields": [
+            {
+              "id": "abertura_perguntas",
+              "label": "Abertura e perguntas essenciais",
+              "help_text": "Permissão, contexto, objetivo, prazo e decisão.",
+              "type": "textarea"
+            },
+            {
+              "id": "necessidade_escopo_limites",
+              "label": "Necessidade, escopo e limites",
+              "help_text": "Devolutiva, inclui, não inclui e resultado de processo.",
+              "type": "textarea"
+            },
+            {
+              "id": "proposta_recusa_acompanhamento",
+              "label": "Proposta, recusa e acompanhamento",
+              "help_text": "Preço, próximos passos, encaminhamento e retorno sem pressão.",
+              "type": "textarea"
+            },
+            {
+              "id": "objecoes",
+              "label": "Três objeções e respostas éticas",
+              "type": "table",
+              "columns": [
+                {
+                  "id": "objecao",
+                  "label": "Objeção",
+                  "type": "textarea"
+                },
+                {
+                  "id": "resposta_sem_manipulacao",
+                  "label": "Resposta sem manipulação",
+                  "type": "textarea"
+                },
+                {
+                  "id": "alternativa_encaminhamento",
+                  "label": "Alternativa ou encaminhamento",
+                  "type": "textarea"
+                }
+              ],
+              "rows": [
+                {
+                  "id": "1"
+                },
+                {
+                  "id": "2"
+                },
+                {
+                  "id": "3"
+                }
+              ]
+            },
+            {
+              "id": "frase_recusa",
+              "label": "Frase de recusa responsável",
+              "help_text": "Recuse o que está fora do escopo ou habilitação.",
+              "type": "textarea"
+            },
+            {
+              "id": "mensagem_acompanhamento",
+              "label": "Mensagem de acompanhamento sem pressão",
+              "help_text": "Respeite decisão, privacidade e eventual autorização de contato.",
+              "type": "textarea"
+            },
+            {
+              "id": "registro_minimo",
+              "label": "Registro mínimo da conversa",
+              "help_text": "Somente informações estritamente necessárias; não registrar dados clínicos sensíveis desnecessários.",
+              "type": "textarea"
+            }
+          ],
+          "ebook_tool": {
+            "title": "Ferramenta do Capítulo 13 — Roteiro de venda consultiva",
+            "page": 88,
+            "layout": "tres_campos_e_tabela_tres_objecoes",
+            "footer_notice": "Não registre detalhes clínicos desnecessários. Não prometa resultado, não crie urgência artificial e não aceite demandas fora da habilitação; encaminhe sem comissão por paciente."
+          },
+          "app_extension": {
+            "editable_table": true,
+            "objection_rows": 3,
+            "privacy_by_design": true,
+            "allow_patient_identifiers": false,
+            "exportable": true,
+            "six_step_script": [
+              "abertura_com_permissao",
+              "perguntas_essenciais",
+              "devolutiva_da_necessidade",
+              "limites_e_escopo",
+              "proposta",
+              "fechamento_responsavel"
+            ]
+          }
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Pedi permissão antes de investigar a necessidade."
+            },
+            {
+              "id": "c2",
+              "text": "Confirmei o que entendi antes de apresentar a oferta."
+            },
+            {
+              "id": "c3",
+              "text": "Expliquei escopo, limites, preço e próximos passos sem promessa clínica."
+            },
+            {
+              "id": "c4",
+              "text": "Tratei objeções com perguntas, não com culpa, medo ou urgência artificial."
+            },
+            {
+              "id": "c5",
+              "text": "Tenho linguagem para recusar e encaminhar sem comissão por paciente."
+            },
+            {
+              "id": "c6",
+              "text": "O acompanhamento respeita a decisão e a privacidade da pessoa."
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Vender com ética é tornar a escolha mais clara, não mais difícil de recusar.",
+      "next_chapter": "A confiança continua depois da contratação. No próximo capítulo, organize acompanhamento, saída e indicação sem dependência.",
+      "deliverable": "Roteiro de venda consultiva com seis movimentos, três objeções e respostas éticas, recusa, acompanhamento sem pressão e registro mínimo.",
+      "version": 1,
+      "status": "draft",
+      "source": "json_1_13"
+    },
+    {
+      "id": "capitulo_14",
+      "number": 14,
+      "title": "Fidelização: clientes em promotores",
+      "status": "partial_review",
+      "source_note": "HTML recuperado; perguntas de reflexão ausentes; estrutura dos campos proposta.",
+      "version": 1,
+      "source": "html_original",
+      "deliverable": "Mapa CONFIA de 30 dias",
+      "sections": [
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Mapa CONFIA de 30 dias",
+          "instructions": "Para cada etapa: contato autorizado, orientação, critério de reavaliação, pergunta de feedback, informação opcional e limite de acompanhamento. Acrescente três indicadores.",
+          "fields": [
+            {
+              "id": "etapas",
+              "label": "Etapas CONFIA",
+              "type": "table",
+              "columns": [
+                {
+                  "id": "etapa",
+                  "label": "Etapa",
+                  "type": "textarea"
+                },
+                {
+                  "id": "contato_autorizado",
+                  "label": "Contato autorizado",
+                  "type": "textarea"
+                },
+                {
+                  "id": "orientacao",
+                  "label": "Orientacao",
+                  "type": "textarea"
+                },
+                {
+                  "id": "criterio_reavaliacao",
+                  "label": "Criterio reavaliacao",
+                  "type": "textarea"
+                },
+                {
+                  "id": "feedback",
+                  "label": "Feedback",
+                  "type": "textarea"
+                },
+                {
+                  "id": "informacao_opcional",
+                  "label": "Informacao opcional",
+                  "type": "textarea"
+                },
+                {
+                  "id": "limite_acompanhamento",
+                  "label": "Limite acompanhamento",
+                  "type": "textarea"
+                }
+              ],
+              "design_status": "proposed"
+            },
+            {
+              "id": "indicadores",
+              "label": "Três indicadores",
+              "type": "table",
+              "columns": [
+                {
+                  "id": "indicador",
+                  "label": "Indicador",
+                  "type": "textarea"
+                }
+              ],
+              "rows": [
+                {
+                  "id": "1"
+                },
+                {
+                  "id": "2"
+                },
+                {
+                  "id": "3"
+                }
+              ],
+              "design_status": "proposed"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "A comunicação tem finalidade, canal e frequência autorizados."
+            },
+            {
+              "id": "c2",
+              "text": "O encerramento explica entrega, limites e próximos passos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitulo_15",
+      "number": 15,
+      "title": "Processos e organização operacional",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Sofia, enfermeira fictícia responsável por pequeno serviço de orientação e atendimentos dentro de sua habilitação, mapeia o fluxo da entrada autorizada ao encerramento, padroniza confirmação, registro e mensagem final, reserva tempo para documentação e acompanha falhas e retrabalho. Distingue apoio administrativo de julgamento clínico e mantém sob sua responsabilidade as decisões profissionais."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Qual etapa do seu serviço depende hoje exclusivamente da sua memória e se torna frágil quando a agenda aperta?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que tarefa pode ser organizada ou delegada com segurança, e qual decisão deve permanecer sob responsabilidade profissional?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Mapeei o fluxo desde a entrada até o encerramento."
+            },
+            {
+              "id": "c2",
+              "text": "Reservei capacidade para registro, administração, descanso e imprevistos."
+            },
+            {
+              "id": "c3",
+              "text": "Tenho modelos revisados para comunicação e documentação essencial."
+            },
+            {
+              "id": "c4",
+              "text": "Coleto e compartilho somente dados necessários, com acesso adequado."
+            },
+            {
+              "id": "c5",
+              "text": "Acompanho poucos indicadores ligados a decisões reais."
+            },
+            {
+              "id": "c6",
+              "text": "Diferenciei organização, delegação, supervisão e atribuições privativas."
+            }
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "display",
+          "display_kind": "quote",
+          "content": "Processo não substitui o cuidado; ele cria espaço para que o cuidado aconteça com consistência."
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Kit operacional mínimo",
+          "fields": [
+            {
+              "id": "oferta_data_versao",
+              "label": "Oferta, data e versão",
+              "help_text": "Nomeie a oferta e registre a data e a versão do desenho.",
+              "type": "textarea"
+            },
+            {
+              "id": "modelos_blocos",
+              "label": "Modelos e blocos necessários",
+              "help_text": "Liste documentos e tempo reservado para registro.",
+              "type": "textarea"
+            },
+            {
+              "id": "criterio",
+              "label": "Critério de verificação",
+              "help_text": "Defina como saberá se a mudança funcionou.",
+              "type": "textarea"
+            },
+            {
+              "id": "etapas",
+              "label": "Etapas e responsabilidades",
+              "help_text": "Preencha etapa, responsável e risco, limite ou decisão.",
+              "type": "table",
+              "columns": [
+                {
+                  "id": "etapa",
+                  "label": "Etapa",
+                  "type": "textarea"
+                },
+                {
+                  "id": "responsavel",
+                  "label": "Responsavel",
+                  "type": "textarea"
+                },
+                {
+                  "id": "risco_limite_decisao",
+                  "label": "Risco, limite ou decisão",
+                  "type": "textarea"
+                }
+              ],
+              "design_status": "proposed"
+            }
+          ],
+          "instructions": "Produza um kit operacional mínimo para uma oferta: mapa do processo em uma página, quatro modelos de documento, agenda com blocos de registro, painel com quatro indicadores e matriz de responsabilidades. Teste em ciclo curto e registre uma melhoria específica."
+        }
+      ],
+      "key_phrase": "Processo não substitui o cuidado; ele cria espaço para que o cuidado aconteça com consistência.",
+      "next_chapter": "A operação organiza a entrega. No próximo capítulo, acompanhe o que permanece depois de faturamento, custos e reinvestimento.",
+      "deliverable": "Kit operacional mínimo",
+      "version": 1,
+      "status": "draft",
+      "source": "json_14_20"
+    },
+    {
+      "id": "capitulo_16",
+      "number": 16,
+      "title": "Finanças, custos e decisões",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Exemplo fictício: serviço de orientação administrativa cobra R$ 300, tem R$ 90 de custos diretos e R$ 30 de taxas e tributos hipotéticos, resultando em margem de contribuição de R$ 180. Com despesas fixas de R$ 3.600, o ponto de equilíbrio didático é de 20 vendas. O exemplo diferencia faturamento, resultado e caixa; números reais exigem validação contábil."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Qual entrada você chama de lucro sem ter descontado todos os custos e despesas correspondentes?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que decisão concreta seria diferente se você soubesse exatamente quanto está disponível hoje, e não apenas quanto vendeu?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Separei contas pessoais e empresariais."
+            },
+            {
+              "id": "c2",
+              "text": "Listei custos variáveis e despesas fixas."
+            },
+            {
+              "id": "c3",
+              "text": "Diferenciei faturamento, resultado e caixa."
+            },
+            {
+              "id": "c4",
+              "text": "Incluí o pró-labore uma única vez."
+            },
+            {
+              "id": "c5",
+              "text": "Defini indicadores e data de revisão."
+            }
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "display",
+          "display_kind": "quote",
+          "content": "Dinheiro bem cuidado transforma esforço em continuidade."
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Painel financeiro de 30 dias",
+          "fields": [
+            {
+              "id": "periodo",
+              "label": "Período e data",
+              "help_text": "Defina os próximos 30 dias e a data do painel.",
+              "type": "textarea"
+            },
+            {
+              "id": "saldo",
+              "label": "Saldo inicial",
+              "help_text": "Registre o valor disponível no início do período.",
+              "type": "currency"
+            },
+            {
+              "id": "fixas",
+              "label": "Despesas fixas previstas",
+              "help_text": "Liste o total estimado da estrutura no período.",
+              "type": "currency"
+            },
+            {
+              "id": "cenarios",
+              "label": "Serviços ou cenários",
+              "help_text": "Preço, quantidade, custos/taxas, prazo de recebimento, margem, decisão e revisão.",
+              "type": "table",
+              "columns": [
+                {
+                  "id": "servico",
+                  "label": "Servico",
+                  "type": "textarea"
+                },
+                {
+                  "id": "preco",
+                  "label": "Preco",
+                  "type": "textarea"
+                },
+                {
+                  "id": "quantidade",
+                  "label": "Quantidade",
+                  "type": "textarea"
+                },
+                {
+                  "id": "custos_taxas",
+                  "label": "Custos e taxas",
+                  "type": "textarea"
+                },
+                {
+                  "id": "prazo_recebimento",
+                  "label": "Prazo de recebimento",
+                  "type": "textarea"
+                },
+                {
+                  "id": "margem",
+                  "label": "Margem",
+                  "type": "textarea"
+                },
+                {
+                  "id": "decisao",
+                  "label": "Decisao",
+                  "type": "textarea"
+                },
+                {
+                  "id": "revisao",
+                  "label": "Revisao",
+                  "type": "textarea"
+                }
+              ],
+              "design_status": "proposed"
+            }
+          ],
+          "instructions": "Crie um painel financeiro de uma página para os próximos 30 dias. Registre serviço, preço, quantidade prevista, custo variável, taxas e tributos estimados, prazo de recebimento, despesas fixas e saldo inicial. Calcule margem de contribuição e decisões para cenários de vendas abaixo do esperado, recebimento atrasado e ocupação acima da capacidade."
+        }
+      ],
+      "key_phrase": "Dinheiro bem cuidado transforma esforço em continuidade.",
+      "next_chapter": "Os números também despertam emoções. A seguir, preserve relações e limites quando a pressão tenta comandar a conversa.",
+      "deliverable": "Painel financeiro de 30 dias",
+      "version": 1,
+      "status": "draft",
+      "source": "json_14_20"
+    },
+    {
+      "id": "capitulo_17",
+      "number": 17,
+      "title": "Conversas difíceis e limites profissionais",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Marina, enfermeira fictícia, oferece oficina educativa para cuidadores familiares adultos. Uma pessoa pede avaliação clínica individual por mensagem e desconto. Marina acolhe a preocupação, explica o escopo da oficina, não improvisa resposta clínica e orienta procurar atendimento habilitado."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Em qual conversa você costuma dizer “sim” para evitar desconforto e depois se ressentir?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que limite, se comunicado antes da venda, tornaria sua relação mais segura para os dois lados?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Identifiquei emoções antes de responder."
+            },
+            {
+              "id": "c2",
+              "text": "Escutei sem fazer promessas indevidas."
+            },
+            {
+              "id": "c3",
+              "text": "Registrei escopo, canal, prazo e limites."
+            },
+            {
+              "id": "c4",
+              "text": "Separei rejeição de identidade profissional."
+            },
+            {
+              "id": "c5",
+              "text": "Tenho caminho para reparar conflitos."
+            }
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "display",
+          "display_kind": "quote",
+          "content": "Relações que vendem não pedem agradar sempre; pedem sustentar confiança."
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Protocolo de conversas difíceis",
+          "fields": [
+            {
+              "id": "situacao",
+              "label": "Situação ou conversa",
+              "help_text": "Descreva em uma linha.",
+              "type": "textarea"
+            },
+            {
+              "id": "emocao",
+              "label": "Emoção percebida",
+              "help_text": "Nomeie o que está sentindo.",
+              "type": "textarea"
+            },
+            {
+              "id": "reconhecimento",
+              "label": "Reconhecimento sem promessa",
+              "help_text": "Acolha a situação sem assumir o que não cabe.",
+              "type": "textarea"
+            },
+            {
+              "id": "fato",
+              "label": "Fato objetivo",
+              "help_text": "Registre o que foi combinado ou ocorreu.",
+              "type": "textarea"
+            },
+            {
+              "id": "limite",
+              "label": "Limite ou escopo",
+              "help_text": "Declare o que inclui e o que não inclui.",
+              "type": "textarea"
+            },
+            {
+              "id": "proximo",
+              "label": "Próximo passo",
+              "help_text": "Defina canal, prazo ou encaminhamento.",
+              "type": "textarea"
+            },
+            {
+              "id": "revisao",
+              "label": "Data de revisão",
+              "help_text": "Marque quando avaliar a conversa.",
+              "type": "date"
+            }
+          ],
+          "instructions": "Escreva três scripts de até quatro linhas: resposta a uma rejeição, cobrança de pagamento e recusa de pedido fora do escopo. Inclua reconhecimento, fato objetivo, limite e próximo passo; revise após cinco interações reais."
+        }
+      ],
+      "key_phrase": "Relações que vendem não pedem agradar sempre; pedem sustentar confiança.",
+      "next_chapter": "Relações confiáveis precisam de informação protegida. No próximo capítulo, escolha tecnologia com governança e revisão humana.",
+      "deliverable": "Protocolo de conversas difíceis",
+      "version": 1,
+      "status": "draft",
+      "source": "json_14_20"
+    },
+    {
+      "id": "capitulo_18",
+      "number": 18,
+      "title": "Tecnologia, IA e segurança de dados",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Uma pequena empresa de educação em saúde organiza inscrições e materiais, minimiza a coleta de dados, define acessos por função e evita inserir relatos clínicos identificáveis em ferramenta pública de IA. Testa o fluxo, monitora erros e prevê interrupção em caso de incidente."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Qual problema operacional você está tentando resolver antes de escolher uma ferramenta?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Que dado poderia deixar de ser coletado sem prejudicar a finalidade do serviço?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Defini o problema antes da ferramenta."
+            },
+            {
+              "id": "c2",
+              "text": "Coleto apenas dados necessários."
+            },
+            {
+              "id": "c3",
+              "text": "Restringi acessos e protejo backups."
+            },
+            {
+              "id": "c4",
+              "text": "Não uso dados de pacientes em IA não homologada."
+            },
+            {
+              "id": "c5",
+              "text": "Prevejo revisão humana e contingência."
+            }
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "display",
+          "display_kind": "quote",
+          "content": "Inovar é ampliar capacidade sem diminuir responsabilidade."
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Mapa de Fluxo e Segurança Tecnológica",
+          "fields": [
+            {
+              "id": "objetivo",
+              "label": "Objetivo do teste",
+              "help_text": "Problema que a solução deve reduzir.",
+              "type": "textarea"
+            },
+            {
+              "id": "etapa",
+              "label": "Etapa do fluxo",
+              "help_text": "Entrada, triagem, agenda, entrega, registro, retorno ou encerramento.",
+              "type": "textarea"
+            },
+            {
+              "id": "dado",
+              "label": "Dado utilizado",
+              "help_text": "Registre apenas o necessário.",
+              "type": "textarea"
+            },
+            {
+              "id": "acesso",
+              "label": "Pessoa/perfil com acesso",
+              "help_text": "Indique função e nível de acesso.",
+              "type": "textarea"
+            },
+            {
+              "id": "ferramenta",
+              "label": "Ferramenta",
+              "help_text": "Nome ou tipo da solução avaliada.",
+              "type": "textarea"
+            },
+            {
+              "id": "risco",
+              "label": "Risco e sinais de pausa",
+              "help_text": "Risco principal e dois sinais de interrupção.",
+              "type": "textarea"
+            },
+            {
+              "id": "contingencia",
+              "label": "Plano de contingência",
+              "help_text": "O que fazer em queda, erro, incidente ou indisponibilidade.",
+              "type": "textarea"
+            },
+            {
+              "id": "decisao",
+              "label": "Decisão, responsável e revisão",
+              "help_text": "Adotar, ajustar ou abandonar; responsável e data.",
+              "type": "textarea"
+            }
+          ],
+          "instructions": "Escolha um fluxo e mapeie etapa, dado utilizado, pessoa com acesso, ferramenta, risco e contingência. Teste por 14 dias com critério de sucesso e dois sinais de pausa; registre decisão de adotar, ajustar ou abandonar."
+        }
+      ],
+      "key_phrase": "Inovar é ampliar capacidade sem diminuir responsabilidade.",
+      "next_chapter": "Uma operação consistente pode ampliar alcance. A seguir, avalie alianças, B2B e B2G com critérios formais.",
+      "deliverable": "Mapa de Fluxo e Segurança Tecnológica",
+      "version": 1,
+      "status": "draft",
+      "source": "json_14_20"
+    },
+    {
+      "id": "capitulo_19",
+      "number": 19,
+      "title": "Alianças e parcerias responsáveis",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Marina, personagem fictícia, recebe proposta de clínica para consultoria de processos e comissão por paciente encaminhado. Separa o contrato B2B da comissão, que recusa por conflito. Discute escopo, responsabilidades, dados, qualidade, fiscalização, publicidade e critérios de saída antes de pilotar."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Você está buscando uma aliança para resolver uma lacuna real ou para emprestar prestígio a uma oferta ainda imatura?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Se a relação terminasse amanhã, contrato e processos protegeriam clientes, dados e responsabilidades?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Defini a lacuna que a parceria resolve."
+            },
+            {
+              "id": "c2",
+              "text": "Verifiquei capacidade, habilitação, conflitos e limites de atuação."
+            },
+            {
+              "id": "c3",
+              "text": "Separei remuneração de comissão por encaminhamento de pacientes."
+            },
+            {
+              "id": "c4",
+              "text": "Formalizei papéis, dados, qualidade, publicidade e saída."
+            },
+            {
+              "id": "c5",
+              "text": "Registrei responsabilidades aplicáveis a B2G, teleenfermagem, atos privativos e forma de organização."
+            },
+            {
+              "id": "c6",
+              "text": "Testarei demanda e capacidade antes de expandir."
+            }
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "display",
+          "display_kind": "quote",
+          "content": "Crescer com aliados é dividir capacidade, nunca terceirizar responsabilidade."
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Cartão de Decisão de Parceria",
+          "fields": [
+            {
+              "id": "problema",
+              "label": "Problema comum",
+              "help_text": "Qual lacuna concreta a aliança resolve?",
+              "type": "textarea"
+            },
+            {
+              "id": "oferta",
+              "label": "Oferta e limites",
+              "help_text": "O que será entregue e o que fica fora?",
+              "type": "textarea"
+            },
+            {
+              "id": "recursos",
+              "label": "Recursos de cada parte",
+              "help_text": "Equipe, canal, espaço, tecnologia ou público.",
+              "type": "textarea"
+            },
+            {
+              "id": "responsaveis",
+              "label": "Responsáveis e habilitações",
+              "help_text": "Quem contrata, executa, supervisiona e responde?",
+              "type": "textarea"
+            },
+            {
+              "id": "dados",
+              "label": "Dados, remuneração e publicidade",
+              "help_text": "Acessos, tratamento, pagamento e comunicação permitidos.",
+              "type": "textarea"
+            },
+            {
+              "id": "riscos",
+              "label": "Riscos e dependências",
+              "help_text": "Conflitos, concentração de canal, incidentes e concorrência.",
+              "type": "textarea"
+            },
+            {
+              "id": "saida",
+              "label": "Critérios de saída",
+              "help_text": "Suspensão, encerramento e destino de dados e materiais.",
+              "type": "textarea"
+            },
+            {
+              "id": "passo",
+              "label": "Próximo passo",
+              "help_text": "Esclarecer, pilotar, formalizar ou recusar.",
+              "type": "textarea"
+            }
+          ],
+          "instructions": "Escolha uma oportunidade de aliança e produza cartão de decisão: problema comum, oferta e limites, recursos de cada parte, riscos e critérios de saída. Faça pauta sobre habilitação, teleenfermagem, dados, remuneração, publicidade, fiscalização e forma de organização; não assine sem revisão adequada."
+        }
+      ],
+      "key_phrase": "Crescer com aliados é dividir capacidade, nunca terceirizar responsabilidade.",
+      "next_chapter": "Alianças ampliam capacidade, não transferem responsabilidade. No próximo capítulo, transforme aprendizado em um plano de 90 dias.",
+      "deliverable": "Cartão de Decisão de Parceria",
+      "version": 1,
+      "status": "draft",
+      "source": "json_14_20"
+    },
+    {
+      "id": "capitulo_20",
+      "number": 20,
+      "title": "Compromisso de 90 dias",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "display",
+          "display_kind": "example",
+          "content": "Marina, personagem fictícia, trabalha em plantões e desenvolve oficina educativa de duas horas para cuidadores familiares adultos. Nos primeiros 30 dias revisa roteiro e escopo; nos 30 seguintes faz entrega controlada e registra dúvidas; nos últimos 30 decide ajustes e sinais de pausa, sem prometer faturamento."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "questions",
+          "fields": [
+            {
+              "id": "r1",
+              "label": "Que parte da sua identidade profissional você deseja levar para o negócio, e que comportamento precisa deixar para trás?",
+              "type": "textarea"
+            },
+            {
+              "id": "r2",
+              "label": "Qual sinal faria você pausar uma iniciativa para proteger qualidade, segurança ou integridade?",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            {
+              "id": "c1",
+              "text": "Minha oferta expressa identidade, propósito e limites."
+            },
+            {
+              "id": "c2",
+              "text": "Tenho entregáveis para 30, 60 e 90 dias."
+            },
+            {
+              "id": "c3",
+              "text": "Defini indicadores de aprendizagem, não só de vaidade."
+            },
+            {
+              "id": "c4",
+              "text": "Sei quando pausar por capacidade, risco ou irregularidade."
+            },
+            {
+              "id": "c5",
+              "text": "Planejei cuidado, caixa, qualidade e impacto juntos."
+            }
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "display",
+          "display_kind": "quote",
+          "content": "O novo enfermeiro muda a história quando transforma propósito em prática responsável."
+        },
+        {
+          "id": "aplique",
+          "title": "Aplique na prática",
+          "type": "form",
+          "name": "Compromisso de 90 dias",
+          "fields": [
+            {
+              "id": "problema",
+              "label": "Problema, público e oferta",
+              "help_text": "Nomeie o problema, para quem e qual entrega cabe no escopo.",
+              "type": "textarea"
+            },
+            {
+              "id": "capacidade",
+              "label": "Capacidade semanal",
+              "help_text": "Horas realistas para executar e revisar.",
+              "type": "textarea"
+            },
+            {
+              "id": "orcamento",
+              "label": "Orçamento disponível",
+              "help_text": "Valor reservado para o ciclo, sem receita garantida.",
+              "type": "currency"
+            },
+            {
+              "id": "indicadores",
+              "label": "Indicadores e responsáveis",
+              "help_text": "Dois aprendizados observáveis e quem responde por cada ação.",
+              "type": "textarea"
+            },
+            {
+              "id": "pausa",
+              "label": "Critérios de pausa",
+              "help_text": "Risco, falta de capacidade, irregularidade ou encaminhamento.",
+              "type": "textarea"
+            },
+            {
+              "id": "revisoes",
+              "label": "Revisões 30, 60 e 90 dias",
+              "help_text": "Entregável, evidência e decisão para cada marco.",
+              "type": "table",
+              "columns": [
+                {
+                  "id": "marco",
+                  "label": "Marco",
+                  "type": "textarea"
+                },
+                {
+                  "id": "entregavel",
+                  "label": "Entregavel",
+                  "type": "textarea"
+                },
+                {
+                  "id": "evidencia",
+                  "label": "Evidencia",
+                  "type": "textarea"
+                },
+                {
+                  "id": "decisao",
+                  "label": "Decisao",
+                  "type": "textarea"
+                }
+              ],
+              "design_status": "proposed",
+              "rows": [
+                {
+                  "id": "30",
+                  "marco": "30"
+                },
+                {
+                  "id": "60",
+                  "marco": "60"
+                },
+                {
+                  "id": "90",
+                  "marco": "90"
+                }
+              ]
+            }
+          ],
+          "instructions": "Escreva compromisso de 90 dias em uma página: problema, público, oferta dentro do escopo, capacidade semanal, três entregáveis mensais, dois indicadores de aprendizagem, orçamento, responsáveis e critérios de pausa. Revise nos dias 30, 60 e 90; decida continuar, ajustar, formar aliança ou pausar/encerrar."
+        }
+      ],
+      "key_phrase": "O novo enfermeiro muda a história quando transforma propósito em prática responsável.",
+      "next_chapter": "O próximo capítulo da sua jornada começa no plano. Teste, registre e revise com responsabilidade, preservando cuidado, competência e autonomia.",
+      "deliverable": "Compromisso de 90 dias",
+      "version": 1,
+      "status": "draft",
+      "source": "json_14_20"
+    }
+  ],
+  "progress_policy": {
+    "reflection": 20,
+    "practice": 60,
+    "checklist": 20,
+    "missing_dimension": "unavailable_until_approved",
+    "reading_separate": true,
+    "sessions_separate": true
+  },
+  "ui_behavior": {
+    "forms": "Campos editáveis com respostas independentes.",
+    "repeatable_forms": "Cada situação possui seus próprios valores, ainda que as perguntas sejam iguais.",
+    "checklists": "Itens marcados individualmente.",
+    "progress": "Distinguir conclusão de leitura, atividades e sessões do planner.",
+    "export": [
+      "JSON",
+      "impressao_PDF"
+    ],
+    "reminder": "Não há notificações automáticas nesta especificação."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_valid": true,
+  "draft_fixtures_valid": 20,
+  "negative_tests_passed": [
+    "checklist_not_boolean",
+    "repeat_limit",
+    "calculated_field_write"
+  ],
+  "chapters": 20,
+  "checklist_items": 104,
+  "reflection_questions": 38,
+  "limitations": "Structural tests only; no application or pedagogical validation."
+}

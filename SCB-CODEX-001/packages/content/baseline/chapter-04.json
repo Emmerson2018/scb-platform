@@ -1,0 +1,180 @@
+{
+  "id": "capitulo_4",
+  "number": 4,
+  "title": "Matriz de Caminhos",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Qual oportunidade combina competência, público e capacidade de entrega sem exigir que você ultrapasse seu escopo?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que requisito de autorização, estrutura, contrato ou proteção de dados poderia mudar sua escolha?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "repeatable_form",
+      "name": "Matriz de Caminhos",
+      "instructions": "Registre três opções reais. Para cada uma, sintetize público/problema, entrega, frequência, estrutura e competência, risco principal e primeiro teste seguro. Ao final, indique a escolha provisória e por que as outras duas ficam para depois.",
+      "fields": [
+        {
+          "id": "publico",
+          "label": "Público",
+          "help_text": "Quem seria beneficiado?",
+          "type": "textarea"
+        },
+        {
+          "id": "problema",
+          "label": "Problema",
+          "help_text": "Qual necessidade real foi observada?",
+          "type": "textarea"
+        },
+        {
+          "id": "tipo_entrega",
+          "label": "Tipo de entrega",
+          "help_text": "O que seria entregue?",
+          "type": "textarea"
+        },
+        {
+          "id": "frequencia",
+          "label": "Frequência",
+          "help_text": "Com que frequência seria realizada?",
+          "type": "textarea"
+        },
+        {
+          "id": "estrutura_necessaria",
+          "label": "Estrutura necessária",
+          "help_text": "Que recursos e condições seriam necessários?",
+          "type": "textarea"
+        },
+        {
+          "id": "competencia_exigida",
+          "label": "Competência exigida",
+          "help_text": "Que formação, habilitação ou experiência são necessárias?",
+          "type": "textarea"
+        },
+        {
+          "id": "risco_principal",
+          "label": "Risco principal",
+          "help_text": "Qual risco merece maior atenção?",
+          "type": "textarea"
+        },
+        {
+          "id": "primeiro_teste_seguro",
+          "label": "Primeiro teste seguro",
+          "help_text": "Como investigar a hipótese sem ultrapassar o escopo profissional?",
+          "type": "textarea"
+        }
+      ],
+      "decision_fields": [
+        {
+          "id": "escolha_provisoria",
+          "label": "Escolha provisória — Indique a rota que melhor combina com sua capacidade atual.",
+          "type": "select",
+          "options": [
+            {
+              "value": "caminho_1",
+              "label": "Caminho 1"
+            },
+            {
+              "value": "caminho_2",
+              "label": "Caminho 2"
+            },
+            {
+              "value": "caminho_3",
+              "label": "Caminho 3"
+            }
+          ]
+        },
+        {
+          "id": "motivo_nao_escolher_outros",
+          "label": "Motivo para adiar as outras duas — Registre o limite ou requisito que impede começar por elas agora.",
+          "type": "textarea"
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 4 — Matriz de Caminhos",
+        "page": 33,
+        "layout": "matriz_3_linhas",
+        "columns": [
+          {
+            "id": "opcao",
+            "label": "Opção"
+          },
+          {
+            "id": "publico_problema_entrega",
+            "label": "Público/problema e entrega",
+            "source_fields": [
+              "publico",
+              "problema",
+              "tipo_entrega"
+            ]
+          },
+          {
+            "id": "exigencias_risco_teste",
+            "label": "Exigências, risco e teste",
+            "source_fields": [
+              "frequencia",
+              "estrutura_necessaria",
+              "competencia_exigida",
+              "risco_principal",
+              "primeiro_teste_seguro"
+            ]
+          }
+        ],
+        "rows": 3,
+        "decision_first": true,
+        "footer_notice": "Não trate desejo do cliente, tecnologia ou parceria como autorização. Valide escopo, competência, autorização, proteção de dados e continuidade antes do teste."
+      },
+      "repeat": {
+        "min_items": 3,
+        "item_label": "Caminho",
+        "max_items": 3
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Diferenciei assistência, educação, consultoria, gestão e produto digital."
+        },
+        {
+          "id": "c2",
+          "text": "Considerei home care como operação com continuidade e requisitos, não como simples deslocamento."
+        },
+        {
+          "id": "c3",
+          "text": "Identifiquei se o comprador seria pessoa, empresa ou órgão público."
+        },
+        {
+          "id": "c4",
+          "text": "Evitei confundir parceria ou tecnologia com autorização profissional."
+        },
+        {
+          "id": "c5",
+          "text": "Escolhi um caminho inicial proporcional à minha capacidade atual."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Oportunidade boa é a que combina necessidade real, competência comprovável e entrega que pode ser sustentada.",
+  "next_chapter": "Uma possibilidade ainda é hipótese. A seguir, planeje entrevistas e uma entrega educativa para testar o problema com segurança.",
+  "deliverable": "Matriz de Caminhos com três opções e escolha provisória justificada.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

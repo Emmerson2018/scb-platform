@@ -1,0 +1,132 @@
+{
+  "id": "capitulo_3",
+  "number": 3,
+  "title": "Cartão de Posicionamento",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Que público se beneficiaria mais de uma primeira oferta sua, considerando sua competência e disponibilidade reais?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "O que as pessoas conseguem repetir sobre você depois de uma conversa: seu cargo, sua lista de cursos ou o problema que você ajuda a organizar?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Cartão de Posicionamento",
+      "instructions": "Preencha os cinco campos, escreva sua frase e peça a alguém que explique para quem você serve. Revise o cartão se a mensagem não ficar clara.",
+      "fields": [
+        {
+          "id": "publico_inicial",
+          "label": "Público inicial",
+          "type": "textarea",
+          "help_text": "Quem enfrenta a necessidade?"
+        },
+        {
+          "id": "problema_observado",
+          "label": "Problema observado",
+          "type": "textarea",
+          "help_text": "Que dificuldade você ajuda a organizar?"
+        },
+        {
+          "id": "entrega_diferencial",
+          "label": "Entrega e diferencial",
+          "type": "textarea",
+          "help_text": "O que acontece, com método e experiência?"
+        },
+        {
+          "id": "limite_explicito",
+          "label": "Limite explícito",
+          "type": "textarea",
+          "help_text": "O que não oferece nem substitui?"
+        },
+        {
+          "id": "evidencia_confianca",
+          "label": "Evidência de confiança",
+          "type": "textarea",
+          "help_text": "O que já pode demonstrar com verdade?"
+        },
+        {
+          "id": "minha_frase_posicionamento",
+          "label": "Minha frase de posicionamento",
+          "help_text": "Eu ajudo ___ a organizar ___ por meio de ___, dentro de ___.",
+          "type": "textarea"
+        },
+        {
+          "id": "teste_revisao",
+          "label": "Teste e revisão",
+          "help_text": "Como a outra pessoa entendeu? O que precisa mudar?",
+          "type": "textarea"
+        }
+      ],
+      "validation": {
+        "max_lines": 5,
+        "note": "Uma linha de conteúdo por componente; não há limitação artificial de caracteres."
+      },
+      "comprehension_test": {
+        "instructions": "Leia seu cartão para alguém, sem apresentar dados identificáveis de pacientes, e peça que a pessoa explique com suas próprias palavras para quem você serve.",
+        "fields": [
+          {
+            "id": "resposta_ouvinte",
+            "label": "Como a pessoa descreveu, com suas próprias palavras, para quem você serve?",
+            "type": "textarea"
+          },
+          {
+            "id": "ajuste",
+            "label": "O que você precisou ajustar no cartão?",
+            "type": "textarea"
+          },
+          {
+            "id": "cartao_revisado",
+            "label": "Cartão de Posicionamento revisado",
+            "type": "textarea"
+          }
+        ]
+      },
+      "safety_note": "Declare formação e habilitação com precisão; não transforme especialidade não comprovada ou promessa clínica em diferencial."
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Escolhi um recorte inicial de público e problema."
+        },
+        {
+          "id": "c2",
+          "text": "Diferenciei minha formação concluída, em andamento e minhas atribuições."
+        },
+        {
+          "id": "c3",
+          "text": "Escrevi o que a oferta não substitui."
+        },
+        {
+          "id": "c4",
+          "text": "Descrevi um diferencial que aparece na experiência, não só na propaganda."
+        },
+        {
+          "id": "c5",
+          "text": "Conferi se minha mensagem é coerente em conversa, material e presença digital."
+        }
+      ]
+    }
+  ],
+  "deliverable": "Cartão de Posicionamento revisado após teste de compreensão.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

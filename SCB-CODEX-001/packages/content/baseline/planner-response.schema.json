@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "answers": {
+      "type": "object",
+      "properties": {
+        "objetivo": {
+          "type": "string"
+        },
+        "frequencia": {
+          "enum": [
+            2,
+            3,
+            5
+          ]
+        },
+        "dias": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "Seg",
+              "Ter",
+              "Qua",
+              "Qui",
+              "Sex",
+              "Sáb",
+              "Dom"
+            ]
+          }
+        },
+        "periodo": {
+          "enum": [
+            "Manhã",
+            "Tarde",
+            "Noite",
+            "Flexível, conforme minha escala"
+          ]
+        },
+        "duracao_sessao_min": {
+          "enum": [
+            10,
+            20,
+            30,
+            45
+          ]
+        },
+        "obstaculo": {
+          "enum": [
+            "Cansaço após o trabalho",
+            "Distrações digitais",
+            "Falta de tempo",
+            "Dificuldade para começar",
+            "Excesso de tarefas"
+          ]
+        },
+        "plano_retomada": {
+          "enum": [
+            "Reduzir a sessão para 10 minutos",
+            "Reorganizar o dia de estudo",
+            "Começar com uma única pergunta",
+            "Retomar exatamente de onde parei"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "ritual_checks": {
+      "type": "object",
+      "properties": {
+        "ritual_1": {
+          "type": "boolean"
+        },
+        "ritual_2": {
+          "type": "boolean"
+        },
+        "ritual_3": {
+          "type": "boolean"
+        },
+        "ritual_4": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,377 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scb.example/catalog.schema.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "content_version",
+    "app",
+    "navigation",
+    "planner",
+    "trails",
+    "chapters",
+    "progress_policy"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "content_version": {
+      "type": "string"
+    },
+    "app": {
+      "type": "object",
+      "required": [
+        "storage"
+      ],
+      "properties": {
+        "storage": {
+          "type": "object",
+          "required": [
+            "strategy"
+          ],
+          "properties": {
+            "strategy": {
+              "const": "server_authoritative"
+            }
+          }
+        }
+      }
+    },
+    "navigation": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "planner": {
+      "type": "object",
+      "required": [
+        "fields",
+        "ritual"
+      ],
+      "properties": {
+        "fields": {
+          "$ref": "#/$defs/fields"
+        }
+      }
+    },
+    "trails": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "chapters"
+        ],
+        "properties": {
+          "chapters": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "$ref": "#/$defs/chapter"
+      }
+    },
+    "progress_policy": {
+      "type": "object",
+      "required": [
+        "reflection",
+        "practice",
+        "checklist"
+      ],
+      "properties": {
+        "reflection": {
+          "const": 20
+        },
+        "practice": {
+          "const": 60
+        },
+        "checklist": {
+          "const": 20
+        }
+      }
+    }
+  },
+  "$defs": {
+    "field": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "calculated",
+            "currency",
+            "date",
+            "integer",
+            "multiselect",
+            "number",
+            "select",
+            "table",
+            "text",
+            "textarea"
+          ]
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "value",
+              "label"
+            ]
+          }
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "type"
+            ]
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "table"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "columns"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "select",
+                  "multiselect"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "options"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "calculated"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "calculation_id",
+              "read_only"
+            ]
+          }
+        }
+      ]
+    },
+    "fields": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/field"
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "questions",
+            "form",
+            "repeatable_form",
+            "checklist",
+            "display"
+          ]
+        },
+        "fields": {
+          "$ref": "#/$defs/fields"
+        },
+        "review_fields": {
+          "$ref": "#/$defs/fields"
+        },
+        "decision_fields": {
+          "$ref": "#/$defs/fields"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "repeat": {
+          "type": "object",
+          "required": [
+            "min_items",
+            "max_items",
+            "item_label"
+          ],
+          "properties": {
+            "min_items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "max_items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "questions",
+                  "form",
+                  "repeatable_form"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "fields"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "checklist"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "items"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "display"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "content"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "repeatable_form"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "repeat"
+            ]
+          }
+        }
+      ]
+    },
+    "chapter": {
+      "type": "object",
+      "required": [
+        "id",
+        "number",
+        "title",
+        "version",
+        "status",
+        "sections",
+        "deliverable"
+      ],
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "partial_review"
+          ]
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/section"
+          }
+        }
+      }
+    }
+  }
+}

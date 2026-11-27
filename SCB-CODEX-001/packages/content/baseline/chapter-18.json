@@ -1,0 +1,129 @@
+{
+  "id": "capitulo_18",
+  "number": 18,
+  "title": "Tecnologia, IA e segurança de dados",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo concreto desenvolvido",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Uma pequena empresa de educação em saúde organiza inscrições e materiais, minimiza a coleta de dados, define acessos por função e evita inserir relatos clínicos identificáveis em ferramenta pública de IA. Testa o fluxo, monitora erros e prevê interrupção em caso de incidente."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Qual problema operacional você está tentando resolver antes de escolher uma ferramenta?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que dado poderia deixar de ser coletado sem prejudicar a finalidade do serviço?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Defini o problema antes da ferramenta."
+        },
+        {
+          "id": "c2",
+          "text": "Coleto apenas dados necessários."
+        },
+        {
+          "id": "c3",
+          "text": "Restringi acessos e protejo backups."
+        },
+        {
+          "id": "c4",
+          "text": "Não uso dados de pacientes em IA não homologada."
+        },
+        {
+          "id": "c5",
+          "text": "Prevejo revisão humana e contingência."
+        }
+      ]
+    },
+    {
+      "id": "frase",
+      "title": "Frase-chave",
+      "type": "display",
+      "display_kind": "quote",
+      "content": "Inovar é ampliar capacidade sem diminuir responsabilidade."
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Mapa de Fluxo e Segurança Tecnológica",
+      "fields": [
+        {
+          "id": "objetivo",
+          "label": "Objetivo do teste",
+          "help_text": "Problema que a solução deve reduzir.",
+          "type": "textarea"
+        },
+        {
+          "id": "etapa",
+          "label": "Etapa do fluxo",
+          "help_text": "Entrada, triagem, agenda, entrega, registro, retorno ou encerramento.",
+          "type": "textarea"
+        },
+        {
+          "id": "dado",
+          "label": "Dado utilizado",
+          "help_text": "Registre apenas o necessário.",
+          "type": "textarea"
+        },
+        {
+          "id": "acesso",
+          "label": "Pessoa/perfil com acesso",
+          "help_text": "Indique função e nível de acesso.",
+          "type": "textarea"
+        },
+        {
+          "id": "ferramenta",
+          "label": "Ferramenta",
+          "help_text": "Nome ou tipo da solução avaliada.",
+          "type": "textarea"
+        },
+        {
+          "id": "risco",
+          "label": "Risco e sinais de pausa",
+          "help_text": "Risco principal e dois sinais de interrupção.",
+          "type": "textarea"
+        },
+        {
+          "id": "contingencia",
+          "label": "Plano de contingência",
+          "help_text": "O que fazer em queda, erro, incidente ou indisponibilidade.",
+          "type": "textarea"
+        },
+        {
+          "id": "decisao",
+          "label": "Decisão, responsável e revisão",
+          "help_text": "Adotar, ajustar ou abandonar; responsável e data.",
+          "type": "textarea"
+        }
+      ],
+      "instructions": "Escolha um fluxo e mapeie etapa, dado utilizado, pessoa com acesso, ferramenta, risco e contingência. Teste por 14 dias com critério de sucesso e dois sinais de pausa; registre decisão de adotar, ajustar ou abandonar."
+    }
+  ],
+  "key_phrase": "Inovar é ampliar capacidade sem diminuir responsabilidade.",
+  "next_chapter": "Uma operação consistente pode ampliar alcance. A seguir, avalie alianças, B2B e B2G com critérios formais.",
+  "deliverable": "Mapa de Fluxo e Segurança Tecnológica",
+  "version": 1,
+  "status": "draft",
+  "source": "json_14_20"
+}

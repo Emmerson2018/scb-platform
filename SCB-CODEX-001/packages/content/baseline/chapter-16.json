@@ -1,0 +1,148 @@
+{
+  "id": "capitulo_16",
+  "number": 16,
+  "title": "Finanças, custos e decisões",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo concreto desenvolvido",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Exemplo fictício: serviço de orientação administrativa cobra R$ 300, tem R$ 90 de custos diretos e R$ 30 de taxas e tributos hipotéticos, resultando em margem de contribuição de R$ 180. Com despesas fixas de R$ 3.600, o ponto de equilíbrio didático é de 20 vendas. O exemplo diferencia faturamento, resultado e caixa; números reais exigem validação contábil."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Qual entrada você chama de lucro sem ter descontado todos os custos e despesas correspondentes?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que decisão concreta seria diferente se você soubesse exatamente quanto está disponível hoje, e não apenas quanto vendeu?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Separei contas pessoais e empresariais."
+        },
+        {
+          "id": "c2",
+          "text": "Listei custos variáveis e despesas fixas."
+        },
+        {
+          "id": "c3",
+          "text": "Diferenciei faturamento, resultado e caixa."
+        },
+        {
+          "id": "c4",
+          "text": "Incluí o pró-labore uma única vez."
+        },
+        {
+          "id": "c5",
+          "text": "Defini indicadores e data de revisão."
+        }
+      ]
+    },
+    {
+      "id": "frase",
+      "title": "Frase-chave",
+      "type": "display",
+      "display_kind": "quote",
+      "content": "Dinheiro bem cuidado transforma esforço em continuidade."
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Painel financeiro de 30 dias",
+      "fields": [
+        {
+          "id": "periodo",
+          "label": "Período e data",
+          "help_text": "Defina os próximos 30 dias e a data do painel.",
+          "type": "textarea"
+        },
+        {
+          "id": "saldo",
+          "label": "Saldo inicial",
+          "help_text": "Registre o valor disponível no início do período.",
+          "type": "currency"
+        },
+        {
+          "id": "fixas",
+          "label": "Despesas fixas previstas",
+          "help_text": "Liste o total estimado da estrutura no período.",
+          "type": "currency"
+        },
+        {
+          "id": "cenarios",
+          "label": "Serviços ou cenários",
+          "help_text": "Preço, quantidade, custos/taxas, prazo de recebimento, margem, decisão e revisão.",
+          "type": "table",
+          "columns": [
+            {
+              "id": "servico",
+              "label": "Servico",
+              "type": "textarea"
+            },
+            {
+              "id": "preco",
+              "label": "Preco",
+              "type": "textarea"
+            },
+            {
+              "id": "quantidade",
+              "label": "Quantidade",
+              "type": "textarea"
+            },
+            {
+              "id": "custos_taxas",
+              "label": "Custos e taxas",
+              "type": "textarea"
+            },
+            {
+              "id": "prazo_recebimento",
+              "label": "Prazo de recebimento",
+              "type": "textarea"
+            },
+            {
+              "id": "margem",
+              "label": "Margem",
+              "type": "textarea"
+            },
+            {
+              "id": "decisao",
+              "label": "Decisao",
+              "type": "textarea"
+            },
+            {
+              "id": "revisao",
+              "label": "Revisao",
+              "type": "textarea"
+            }
+          ],
+          "design_status": "proposed"
+        }
+      ],
+      "instructions": "Crie um painel financeiro de uma página para os próximos 30 dias. Registre serviço, preço, quantidade prevista, custo variável, taxas e tributos estimados, prazo de recebimento, despesas fixas e saldo inicial. Calcule margem de contribuição e decisões para cenários de vendas abaixo do esperado, recebimento atrasado e ocupação acima da capacidade."
+    }
+  ],
+  "key_phrase": "Dinheiro bem cuidado transforma esforço em continuidade.",
+  "next_chapter": "Os números também despertam emoções. A seguir, preserve relações e limites quando a pressão tenta comandar a conversa.",
+  "deliverable": "Painel financeiro de 30 dias",
+  "version": 1,
+  "status": "draft",
+  "source": "json_14_20"
+}

@@ -1,0 +1,1 @@
+Leia AGENTS.md e progress/STATUS.md, confira git status e relatórios. Compare estado real com último gate. Preserve alterações humanas. Retome somente a fase autorizada, execute verificações pendentes e registre divergências. Não reinicie nem reescreva o projeto sem necessidade.

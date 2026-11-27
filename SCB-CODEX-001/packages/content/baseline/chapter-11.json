@@ -1,0 +1,155 @@
+{
+  "id": "capitulo_11",
+  "number": 11,
+  "title": "Preço sustentável: custos, capacidade e margem",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo desenvolvido: Paulo, enfermeiro autônomo",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Exemplo didático fictício: preço de referência R$ 300, custo variável direto R$ 90, rateio de despesas fixas R$ 60 e taxas/tributos hipotéticos de 10% do preço (R$ 30). Contribuição após custos variáveis e taxas: R$ 180; resultado após rateio: R$ 120, equivalente a 40% do preço. Esses números não garantem retorno real. Conferir pró-labore, impostos, volume, faltas e deslocamentos."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Qual custo do seu serviço está sendo pago hoje com seu tempo pessoal e ainda não aparece na planilha?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Se sua agenda alcançar apenas metade da capacidade imaginada, o preço e o escopo continuarão sustentáveis?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Calculadora de preço da oferta",
+      "instructions": "Crie uma ficha de decisão de preço para uma oferta. Liste custos diretos, despesas fixas, critério de rateio, itens incluídos ou não no pró-labore, tributos e taxas a confirmar, margem desejada, capacidade conservadora e ponto de equilíbrio. Depois, escreva uma proposta de uma página com escopo, duração, limites e condições. Revise com contador e conforme normas profissionais.",
+      "fields": [
+        {
+          "id": "oferta_escopo",
+          "label": "Oferta e escopo",
+          "help_text": "Registre o que entra e o que fica fora da entrega.",
+          "type": "textarea"
+        },
+        {
+          "id": "custo_direto",
+          "label": "Custo direto por atendimento (R$)",
+          "help_text": "Some materiais, deslocamento específico e recursos variáveis.",
+          "type": "number"
+        },
+        {
+          "id": "despesas_fixas",
+          "label": "Despesas fixas totais do período (R$)",
+          "help_text": "Informe despesas fixas no mesmo período do volume.",
+          "type": "number"
+        },
+        {
+          "id": "rateio_fixo",
+          "label": "Rateio de despesas fixas por atendimento (R$)",
+          "help_text": "Despesas fixas divididas pelo volume realista.",
+          "type": "calculated",
+          "calculation_id": "rateio_fixo",
+          "read_only": true
+        },
+        {
+          "id": "tributos_taxas_percentual",
+          "label": "Tributos e taxas hipotéticos (%)",
+          "help_text": "Confirme as alíquotas com profissional competente.",
+          "type": "number"
+        },
+        {
+          "id": "margem_desejada_percentual",
+          "label": "Margem desejada sobre o preço (%)",
+          "help_text": "Parcela do preço, não markup.",
+          "type": "number"
+        },
+        {
+          "id": "volume_realista",
+          "label": "Volume realista de atendimentos no período",
+          "help_text": "Considere plantões, descanso, faltas e imprevistos.",
+          "type": "integer"
+        },
+        {
+          "id": "preco_calculado",
+          "label": "Preço calculado (R$)",
+          "help_text": "Aplique a fórmula e confira cada parcela.",
+          "type": "calculated",
+          "calculation_id": "preco_calculado",
+          "read_only": true
+        },
+        {
+          "id": "ponto_equilibrio",
+          "label": "Ponto de equilíbrio (atendimentos)",
+          "help_text": "Use a contribuição por atendimento e as despesas fixas do período.",
+          "type": "calculated",
+          "calculation_id": "ponto_equilibrio",
+          "read_only": true
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 11 — Calculadora de preço da oferta",
+        "page": 76,
+        "layout": "calculadora_9_campos",
+        "formula": "preco = (custo_direto + rateio_fixo) / (1 - tributos_taxas_percentual/100 - margem_desejada_percentual/100)",
+        "footer_notice": "Confirme tributos, taxas, pró-labore e estrutura com contador e fontes competentes. Não trate o cálculo como promessa de demanda ou resultado clínico; preserve escopo, competência e qualidade."
+      },
+      "app_extension": {
+        "auto_calculate": true,
+        "rateio_formula": "despesas_fixas / volume_realista",
+        "contribuicao_unitaria_formula": "preco - custo_direto - preco * tributos_taxas_percentual/100",
+        "equilibrio_formula": "ceil(despesas_fixas / contribuicao_unitaria)",
+        "validation": "volume_realista > 0; custos >= 0; taxas >= 0; margem >= 0; taxas + margem < 100; contribuicao_unitaria > 0",
+        "currency": "BRL",
+        "percentages_are_on_sale_price": true,
+        "results_are_simulations": true
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Separei custos diretos, despesas fixas, taxas e tributos a confirmar."
+        },
+        {
+          "id": "c2",
+          "text": "Declarei se pró-labore e custos de estrutura já estão incluídos."
+        },
+        {
+          "id": "c3",
+          "text": "Usei volume realista para calcular o rateio."
+        },
+        {
+          "id": "c4",
+          "text": "Diferenciei markup, margem de contribuição e resultado após rateio."
+        },
+        {
+          "id": "c5",
+          "text": "Relacionei preço, escopo, capacidade e limites éticos."
+        },
+        {
+          "id": "c6",
+          "text": "Escrevi condições transparentes sem urgência artificial ou promessa clínica."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Preço sustentável é o que protege a qualidade antes de proteger a aparência de barato.",
+  "next_chapter": "O preço abre a porta; a entrega confirma o valor. No próximo capítulo, desenhe a jornada antes, durante e depois do serviço.",
+  "deliverable": "Ficha de decisão de preço, simulação de capacidade e ponto de equilíbrio, e proposta de uma página para revisão contábil e profissional.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

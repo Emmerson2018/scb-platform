@@ -1,0 +1,124 @@
+{
+  "id": "capitulo_2",
+  "number": 2,
+  "title": "Contrato de Primeiro Passo",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Que medo você está tratando como uma ordem definitiva, embora ele possa ser transformado em pergunta ou critério?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Qual compromisso pequeno, com prazo e entregável, provaria que você começou sem comprometer sua segurança profissional?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Contrato de Primeiro Passo",
+      "instructions": "Monte seu Contrato de Primeiro Passo. Escreva quatro linhas: hipótese que deseja investigar, ação permitida e segura, data de execução e critério para revisar a decisão. Inclua uma quinta linha com o limite que não será ultrapassado, como não realizar atendimento, não coletar dado sensível ou não divulgar promessa clínica. O entregável é um compromisso de uma página, assinado por você e revisado ao fim do prazo.",
+      "fields": [
+        {
+          "id": "hipotese",
+          "label": "Hipótese que desejo investigar",
+          "type": "textarea"
+        },
+        {
+          "id": "acao",
+          "label": "Ação permitida e segura",
+          "type": "textarea"
+        },
+        {
+          "id": "data_execucao",
+          "label": "Data de execução",
+          "type": "date"
+        },
+        {
+          "id": "criterio_revisao",
+          "label": "Critério para revisar a decisão",
+          "type": "textarea"
+        },
+        {
+          "id": "limite",
+          "label": "Limite que não será ultrapassado",
+          "type": "textarea"
+        },
+        {
+          "id": "assinatura",
+          "label": "Assinatura (nome digitado)",
+          "type": "text"
+        },
+        {
+          "id": "data_assinatura",
+          "label": "Data da assinatura",
+          "type": "date"
+        }
+      ],
+      "review_fields": [
+        {
+          "id": "data_revisao",
+          "label": "Data da revisão",
+          "type": "date"
+        },
+        {
+          "id": "resultado",
+          "label": "O que aconteceu?",
+          "type": "textarea"
+        },
+        {
+          "id": "decisao",
+          "label": "Qual decisão tomo após a revisão?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Diferenciei cautela de paralisia."
+        },
+        {
+          "id": "c2",
+          "text": "Considerei tempo, energia, contrato de trabalho e descanso."
+        },
+        {
+          "id": "c3",
+          "text": "Declarei minha formação e meu escopo com precisão."
+        },
+        {
+          "id": "c4",
+          "text": "Transformei um medo em pergunta, critério ou ação de baixo risco."
+        },
+        {
+          "id": "c5",
+          "text": "Defini um primeiro passo com prazo e entregável."
+        }
+      ]
+    },
+    {
+      "id": "frase_chave",
+      "title": "Frase-chave",
+      "type": "display",
+      "content": "Mentalidade empreendedora é aprender a agir com responsabilidade antes de sentir certeza completa.",
+      "display_kind": "quote"
+    }
+  ],
+  "deliverable": "Um compromisso de uma página, assinado pelo leitor e revisado ao fim do prazo.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

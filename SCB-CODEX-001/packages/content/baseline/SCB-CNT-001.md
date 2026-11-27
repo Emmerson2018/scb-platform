@@ -1,0 +1,29 @@
+# SCB-CNT-001 — Content Schema and Dynamic Form Specification
+**Versão 2.0.0 | 26/11/2026 | Minuta técnica para homologação**
+
+## 1. Finalidade e decisões
+Catálogo gratuito complementar ao e-book, com 20 capítulos, três trilhas e planner no MVP. React Native/Expo para Android, iOS e Web; NestJS/TypeScript e PostgreSQL relacional + JSONB. Backend é a fonte oficial; IA fora do MVP. Fontes: dois JSONs 1.1 fornecidos e HTML original. Não reproduzir teoria integral.
+
+## 2. Contrato de conteúdo
+`catalog.json` é o catálogo consolidado; os arquivos chapter-XX são cópias individuais para revisão. `schema_version` identifica o contrato; `content_version` identifica o catálogo; `version` identifica a revisão do capítulo. Publicações devem ser imutáveis e aprovadas. Identificadores de campos são locais à seção; caminho completo identifica a resposta. `questions`, `form`, `repeatable_form`, `checklist` e `display` são os tipos de seção. Campos de seleção têm opções value/label; tabelas têm colunas tipadas e, quando disponíveis, linhas predefinidas. Campos calculados são somente leitura. Metadados originais de ferramentas e extensões foram preservados; não são código executável.
+
+## 3. Capítulo 14 e lacunas
+O HTML fornece título, entregável Mapa CONFIA de 30 dias, instrução e dois itens de checklist. Foram recuperados literalmente; tabela de etapas e três indicadores são desdobramentos técnicos propostos. Não há perguntas de reflexão na fonte recuperada nem nomes das etapas CONFIA. Capítulo marcado partial_review. Não publicar como completo antes de aprovação. Colunas das tabelas dos capítulos 15, 16 e 20 foram propostas com base nas instruções; revisar tipos, cardinalidade e campos faltantes. A atividade do capítulo 17 pede três scripts, mas o formulário original descreve um protocolo; requer definição de repetição. Capítulo 18 pede teste de 14 dias, mas não define registros diários. Extensões do capítulo 6 e demais metadados complementares não são ainda contratos de resposta executáveis. Não se presumiu obrigatoriedade dos campos.
+
+## 4. Motor de formulários
+Interpretar somente componentes autorizados: text, textarea, date, select, multiselect, number, integer, currency, table e calculated. Renderizar grupos repetíveis com identidade estável; linhas fixas devem manter seus identificadores. Exibir instruções e avisos antes dos campos. Seção display não recebe respostas. Campos review_fields, decision_fields, comprehension_test e repeatable_group são grupos de resposta distintos. Não executar expressões recebidas do servidor; cálculos por funções registradas. Metadados de apresentação permanecem no catálogo nesta versão, sem um UI Schema independente.
+
+## 5. Persistência e API proposta
+Tabelas users, chapters, chapter_versions (schema JSONB), trails, trail_chapters, user_responses (answers JSONB, revision), user_planner, study_sessions, reading_progress e audit_events. FK para versão do capítulo; unicidade por usuário e versão conforme política de migração a definir. API sugerida: GET /catalog, GET /chapters/:id, GET /me/responses/:chapterId, PUT /me/responses/:chapterId, GET/PUT /me/planner. Identidade derivada da sessão; revisão otimista e HTTP 409 em conflito; salvar rascunhos parciais; validar no servidor. Não confiar em progresso ou cálculo enviado pelo cliente. HTTPS, autorização por recurso, backups, exclusão de conta e logs sem conteúdo pessoal. Não registrar dados identificáveis de pacientes.
+
+## 6. Progresso
+Atividades: 20% reflexão + 60% prática + 20% checklist. Proposta de operacionalização: cada dimensão é a fração de componentes obrigatórios válidos; grupos fixos contam todas as posições previstas; checklist conta itens marcados. Campos calculados e exibição não contam. Revisões futuras devem ter regra própria. Capítulo 14: progresso ponderado indisponível enquanto reflexão não for aprovada; não redistribuir pesos silenciosamente. Média por capítulo para trilha e geral, indicando cobertura e indisponibilidade enquanto houver capítulo sem regra. Leitura e sessões são indicadores separados; constância = sessões concluídas / sessões planejadas no período, sem divisão por zero. Critérios de obrigatoriedade, sessões e conclusão precisam de aprovação. Progresso não certifica competência nem segurança clínica.
+
+## 7. Cálculos
+Capítulo 11: rateio = despesas fixas / volume; preço = (custo direto + rateio)/(1-(taxas+margem)/100); contribuição = preço - custo direto - preço*taxas/100; equilíbrio = teto(despesas fixas/contribuição). Volume inteiro positivo, custos e percentuais não negativos, soma dos percentuais inferior a 100 e contribuição positiva para equilíbrio. Usar decimal e definir arredondamento; validar no backend. Fórmula de preço é proposta técnica a homologar. Capítulo 16: regras financeiras e cenários ainda requerem especificação. Valores são simulações, não orientação contábil.
+
+## 8. Validação e limites
+JSON Schema Draft 2020-12. catalog.schema.json valida estrutura principal, tipos, opções e presença de colunas; permite metadados adicionais. response.schema.json valida rascunhos por capítulo, rejeita campos desconhecidos e calculados, aceita respostas incompletas; datas exigem format checker. planner-response.schema.json valida respostas do planner, não sessões. Validação de conclusão, unicidade de IDs em linhas, limites semânticos, referências, fórmulas e regras de negócio deve complementar o schema. Fixtures vazias são exemplos de rascunho, não entregáveis concluídos. Não há implementação NestJS, migração SQL ou testes de interface nesta entrega.
+
+## 9. Homologação
+Validar fidelidade pedagógica dos 20 capítulos; aprovar capítulo 14, tabelas e extensões; definir campos obrigatórios e revisões; testar rascunhos, concorrência, autorização, cálculos, progresso e acessibilidade nas três plataformas. Atualizar SCB-VIS-001 com planner e indicadores separados. Próximo artefato: SCB-SRS-001.

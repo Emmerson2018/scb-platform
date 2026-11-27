@@ -1,0 +1,154 @@
+{
+  "id": "capitulo_20",
+  "number": 20,
+  "title": "Compromisso de 90 dias",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo concreto desenvolvido",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Marina, personagem fictícia, trabalha em plantões e desenvolve oficina educativa de duas horas para cuidadores familiares adultos. Nos primeiros 30 dias revisa roteiro e escopo; nos 30 seguintes faz entrega controlada e registra dúvidas; nos últimos 30 decide ajustes e sinais de pausa, sem prometer faturamento."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Que parte da sua identidade profissional você deseja levar para o negócio, e que comportamento precisa deixar para trás?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Qual sinal faria você pausar uma iniciativa para proteger qualidade, segurança ou integridade?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Minha oferta expressa identidade, propósito e limites."
+        },
+        {
+          "id": "c2",
+          "text": "Tenho entregáveis para 30, 60 e 90 dias."
+        },
+        {
+          "id": "c3",
+          "text": "Defini indicadores de aprendizagem, não só de vaidade."
+        },
+        {
+          "id": "c4",
+          "text": "Sei quando pausar por capacidade, risco ou irregularidade."
+        },
+        {
+          "id": "c5",
+          "text": "Planejei cuidado, caixa, qualidade e impacto juntos."
+        }
+      ]
+    },
+    {
+      "id": "frase",
+      "title": "Frase-chave",
+      "type": "display",
+      "display_kind": "quote",
+      "content": "O novo enfermeiro muda a história quando transforma propósito em prática responsável."
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Compromisso de 90 dias",
+      "fields": [
+        {
+          "id": "problema",
+          "label": "Problema, público e oferta",
+          "help_text": "Nomeie o problema, para quem e qual entrega cabe no escopo.",
+          "type": "textarea"
+        },
+        {
+          "id": "capacidade",
+          "label": "Capacidade semanal",
+          "help_text": "Horas realistas para executar e revisar.",
+          "type": "textarea"
+        },
+        {
+          "id": "orcamento",
+          "label": "Orçamento disponível",
+          "help_text": "Valor reservado para o ciclo, sem receita garantida.",
+          "type": "currency"
+        },
+        {
+          "id": "indicadores",
+          "label": "Indicadores e responsáveis",
+          "help_text": "Dois aprendizados observáveis e quem responde por cada ação.",
+          "type": "textarea"
+        },
+        {
+          "id": "pausa",
+          "label": "Critérios de pausa",
+          "help_text": "Risco, falta de capacidade, irregularidade ou encaminhamento.",
+          "type": "textarea"
+        },
+        {
+          "id": "revisoes",
+          "label": "Revisões 30, 60 e 90 dias",
+          "help_text": "Entregável, evidência e decisão para cada marco.",
+          "type": "table",
+          "columns": [
+            {
+              "id": "marco",
+              "label": "Marco",
+              "type": "textarea"
+            },
+            {
+              "id": "entregavel",
+              "label": "Entregavel",
+              "type": "textarea"
+            },
+            {
+              "id": "evidencia",
+              "label": "Evidencia",
+              "type": "textarea"
+            },
+            {
+              "id": "decisao",
+              "label": "Decisao",
+              "type": "textarea"
+            }
+          ],
+          "design_status": "proposed",
+          "rows": [
+            {
+              "id": "30",
+              "marco": "30"
+            },
+            {
+              "id": "60",
+              "marco": "60"
+            },
+            {
+              "id": "90",
+              "marco": "90"
+            }
+          ]
+        }
+      ],
+      "instructions": "Escreva compromisso de 90 dias em uma página: problema, público, oferta dentro do escopo, capacidade semanal, três entregáveis mensais, dois indicadores de aprendizagem, orçamento, responsáveis e critérios de pausa. Revise nos dias 30, 60 e 90; decida continuar, ajustar, formar aliança ou pausar/encerrar."
+    }
+  ],
+  "key_phrase": "O novo enfermeiro muda a história quando transforma propósito em prática responsável.",
+  "next_chapter": "O próximo capítulo da sua jornada começa no plano. Teste, registre e revise com responsabilidade, preservando cuidado, competência e autonomia.",
+  "deliverable": "Compromisso de 90 dias",
+  "version": 1,
+  "status": "draft",
+  "source": "json_14_20"
+}

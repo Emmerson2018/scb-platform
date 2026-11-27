@@ -1,0 +1,139 @@
+{
+  "id": "capitulo_8",
+  "number": 8,
+  "title": "Mapa de Encontro Ético",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Em qual etapa do encontro seu público mais perde clareza: ao descobrir, comparar, conversar, decidir ou continuar?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que informação você coleta hoje por hábito, mas não precisa para cumprir a finalidade do seu serviço?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Mapa de Encontro Ético",
+      "instructions": "Desenhe o Mapa de Encontro Ético em uma página. Liste cinco etapas, do primeiro contato ao pós-atividade. Para cada etapa, defina: canal, mensagem principal, ação esperada, prazo de resposta, limite do canal e dado realmente necessário. Inclua uma rota para situações inadequadas ou urgentes, sem oferecer triagem pela sua estrutura. O entregável é um fluxo que outra pessoa conseguiria entender sem consultar suas intenções.",
+      "fields": [
+        {
+          "id": "prazo_resposta",
+          "label": "Prazo de resposta",
+          "type": "textarea",
+          "help_text": "Defina o prazo informado ao público."
+        },
+        {
+          "id": "rota_encaminhamento",
+          "label": "Rota de encaminhamento",
+          "type": "textarea",
+          "help_text": "Indique o que fazer quando o canal ou a oferta não forem adequados."
+        }
+      ],
+      "repeatable_group": {
+        "id": "etapas_encontro",
+        "label": "Cinco etapas do encontro",
+        "count": 5,
+        "independent_entries": true,
+        "fields": [
+          {
+            "id": "etapa",
+            "label": "Etapa",
+            "type": "textarea"
+          },
+          {
+            "id": "canal",
+            "label": "Canal",
+            "type": "textarea"
+          },
+          {
+            "id": "mensagem_principal",
+            "label": "Mensagem principal",
+            "type": "textarea"
+          },
+          {
+            "id": "acao_esperada",
+            "label": "Ação esperada",
+            "type": "textarea"
+          },
+          {
+            "id": "prazo_resposta",
+            "label": "Prazo de resposta da etapa",
+            "type": "textarea"
+          },
+          {
+            "id": "limite_canal",
+            "label": "Limite do canal",
+            "type": "textarea"
+          },
+          {
+            "id": "dado_necessario",
+            "label": "Dado realmente necessário",
+            "type": "textarea"
+          }
+        ]
+      },
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 8 — Mapa de Encontro Ético",
+        "page": 57,
+        "layout": "formulario_2_campos_e_tabela_5_linhas",
+        "table_columns": [
+          "Etapa",
+          "Mensagem e ação",
+          "Limite e dado necessário"
+        ],
+        "footer_notice": "Este mapa organiza marketing; não transforma canal não emergencial em triagem, consulta ou atendimento individual."
+      },
+      "app_extension": {
+        "description": "Cinco fichas editáveis para as cinco linhas do e-book; cada ficha detalha canal, mensagem, ação, prazo, limite e dados necessários.",
+        "privacy_by_design": true,
+        "marketing_consent_separate": true,
+        "urgent_cases": "Orientar a procurar serviço adequado, sem triagem clínica pelo canal de marketing."
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Minha mensagem explica público, problema, formato e limite."
+        },
+        {
+          "id": "c2",
+          "text": "O processo começa com escuta e não com promessa ou pressão."
+        },
+        {
+          "id": "c3",
+          "text": "Canais não emergenciais informam finalidade e prazo de resposta."
+        },
+        {
+          "id": "c4",
+          "text": "Dados sensíveis não entram automaticamente em listas de marketing."
+        },
+        {
+          "id": "c5",
+          "text": "Indicações e parcerias têm responsabilidades, limites e regras de compartilhamento claros."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Marketing em saúde é construir encontros esclarecidos, não converter vulnerabilidade em pressa.",
+  "next_chapter": "A comunicação aproxima pessoas. A seguir, transforme uma ideia em história sem expor pacientes nem inventar resultados.",
+  "deliverable": "Mapa de cinco etapas do primeiro contato ao pós-atividade, com mensagem, ação, prazo, limites, dados necessários e rota de encaminhamento.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "capitulo_9",
+  "number": 9,
+  "title": "Roteiro de História Sintética",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo desenvolvido: uma história que não usa pacientes",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Aline, personagem fictícia, substitui uma narrativa que poderia sugerir um caso real por uma cena explicitamente fictícia sobre três familiares que precisam organizar perguntas e informações para conversar com uma equipe de saúde. A história destaca comunicação e responsabilidades, sem apresentar diagnóstico, resultados clínicos ou procedimentos."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "A história que você pretende contar ensina algo que poderia ser explicado sem detalhes identificadores?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Seu final oferece um próximo passo seguro ou tenta controlar a emoção do leitor para forçar uma decisão?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Roteiro de História Sintética",
+      "instructions": "Escreva o Roteiro de História Sintética em seis blocos: contexto, tensão, tentativa, virada, princípio e próximo passo. Use personagem e cenário declaradamente fictícios. Não inclua diagnóstico, local específico, data, imagem de paciente, depoimento, resultado clínico ou instrução de procedimento. Produza um texto de 250 a 350 palavras e uma nota de revisão com detalhes removidos por risco de identificação e limites da oferta.",
+      "fields": [
+        {
+          "id": "contexto",
+          "label": "Contexto",
+          "type": "textarea",
+          "help_text": "Situação geral, personagem e ambiente sem identificação."
+        },
+        {
+          "id": "tensao",
+          "label": "Tensão",
+          "type": "textarea",
+          "help_text": "Obstáculo educativo, sem diagnóstico ou dramatização."
+        },
+        {
+          "id": "tentativa",
+          "label": "Tentativa",
+          "type": "textarea",
+          "help_text": "O que a personagem faz ou deixa de fazer."
+        },
+        {
+          "id": "virada",
+          "label": "Virada",
+          "type": "textarea",
+          "help_text": "Informação ou pergunta que muda a compreensão."
+        },
+        {
+          "id": "principio",
+          "label": "Princípio",
+          "type": "textarea",
+          "help_text": "Aprendizado proporcional ao que a situação demonstra."
+        },
+        {
+          "id": "proximo_passo",
+          "label": "Próximo passo",
+          "type": "textarea",
+          "help_text": "Ação segura, delimitada e sem conduta clínica."
+        },
+        {
+          "id": "detalhes_removidos",
+          "label": "Detalhes removidos",
+          "type": "textarea",
+          "help_text": "Dados excluídos por risco de identificação."
+        },
+        {
+          "id": "limites_oferta",
+          "label": "Limites da oferta",
+          "type": "textarea",
+          "help_text": "O que entrega e o que não faz."
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 9 — Roteiro de História Sintética",
+        "page": 63,
+        "layout": "formulario_8_campos",
+        "footer_notice": "Declare a ficção e não use diagnóstico, local específico, data, imagem de paciente, depoimento, resultado clínico ou instrução de procedimento; confirme também os limites da oferta."
+      },
+      "app_extension": {
+        "story_word_count_min": 250,
+        "story_word_count_max": 350,
+        "fiction_disclosure_required": true,
+        "privacy_review_required": true,
+        "avoid_patient_cases": true,
+        "avoid_invented_testimonials": true,
+        "avoid_clinical_promises": true
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Declare quando a situação é fictícia ou composta para fins educativos."
+        },
+        {
+          "id": "c2",
+          "text": "Não usei pacientes reais, relatos anonimizados ou depoimentos inventados."
+        },
+        {
+          "id": "c3",
+          "text": "Removi características identificadoras e dados sensíveis desnecessários."
+        },
+        {
+          "id": "c4",
+          "text": "A emoção não cria urgência, dependência ou promessa clínica."
+        },
+        {
+          "id": "c5",
+          "text": "O próximo passo e os limites da oferta estão explícitos."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Na saúde, a melhor história é a que ilumina o aprendizado sem transformar uma pessoa em prova.",
+  "next_chapter": "A narrativa revela um problema. No próximo capítulo, delimite público, formato, entrega e fronteiras da sua oferta.",
+  "deliverable": "História sintética de 250 a 350 palavras, com seis movimentos narrativos e nota de revisão ética.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

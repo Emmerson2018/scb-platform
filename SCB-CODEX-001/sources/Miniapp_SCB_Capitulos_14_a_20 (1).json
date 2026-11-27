@@ -1,0 +1,1245 @@
+{
+  "schema_version": "1.1",
+  "app": {
+    "id": "scb-ebook-interativo",
+    "name": "SCB — Minha Jornada Empreendedora",
+    "publisher": "Start Care Business",
+    "language": "pt-BR",
+    "type": "ebook_companion",
+    "tagline": "Leia para compreender, escreva para decidir e execute para aprender.",
+    "storage": {
+      "strategy": "local",
+      "privacy": "Não registrar dados pessoais ou clínicos identificáveis de pacientes."
+    }
+  },
+  "navigation": [
+    "planner",
+    "capitulo_1",
+    "capitulo_2",
+    "capitulo_3",
+    "capitulo_4",
+    "capitulo_5",
+    "capitulo_6",
+    "capitulo_7",
+    "capitulo_8",
+    "capitulo_9",
+    "capitulo_10",
+    "capitulo_11",
+    "capitulo_12",
+    "capitulo_13",
+    "capitulo_15",
+    "capitulo_16",
+    "capitulo_17",
+    "capitulo_18",
+    "capitulo_19",
+    "capitulo_20"
+  ],
+  "planner": {
+    "id": "planner",
+    "title": "Meu Planner de Jornada",
+    "purpose": "Planejar a leitura, executar um ritual de estudo e retomar sem culpa.",
+    "fields": [
+      {
+        "id": "objetivo",
+        "label": "Qual é meu objetivo com este e-book?",
+        "type": "textarea"
+      },
+      {
+        "id": "frequencia",
+        "label": "Quantas vezes por semana consigo estudar?",
+        "type": "select",
+        "options": [
+          2,
+          3,
+          5
+        ],
+        "default": 3
+      },
+      {
+        "id": "dias",
+        "label": "Quais dias pretendo reservar?",
+        "type": "multiselect",
+        "options": [
+          "Seg",
+          "Ter",
+          "Qua",
+          "Qui",
+          "Sex",
+          "Sáb",
+          "Dom"
+        ]
+      },
+      {
+        "id": "periodo",
+        "label": "Qual período funciona melhor?",
+        "type": "select",
+        "options": [
+          "Manhã",
+          "Tarde",
+          "Noite",
+          "Flexível, conforme minha escala"
+        ]
+      },
+      {
+        "id": "duracao_sessao_min",
+        "label": "Quanto tempo posso dedicar por sessão?",
+        "type": "select",
+        "options": [
+          10,
+          20,
+          30,
+          45
+        ]
+      },
+      {
+        "id": "obstaculo",
+        "label": "O que mais pode atrapalhar minha constância?",
+        "type": "select",
+        "options": [
+          "Cansaço após o trabalho",
+          "Distrações digitais",
+          "Falta de tempo",
+          "Dificuldade para começar",
+          "Excesso de tarefas"
+        ]
+      },
+      {
+        "id": "plano_retomada",
+        "label": "Qual será meu plano de retomada?",
+        "type": "select",
+        "options": [
+          "Reduzir a sessão para 10 minutos",
+          "Reorganizar o dia de estudo",
+          "Começar com uma única pergunta",
+          "Retomar exatamente de onde parei"
+        ]
+      }
+    ],
+    "ritual": [
+      "Reservei meu tempo de estudo.",
+      "Reduzi as distrações e interrupções possíveis.",
+      "Defini o que vou ler ou realizar nesta sessão.",
+      "Estou pronto para registrar uma descoberta ou decisão."
+    ],
+    "progress": {
+      "reading_completed_by_chapter": {},
+      "sessions_completed": 0,
+      "activities_completed_by_chapter": {},
+      "last_chapter_opened": 1
+    },
+    "notes_field": "aprendizados_e_decisoes"
+  },
+  "chapters": [
+    {
+      "id": "capitulo_14",
+      "number": 14,
+      "title": "Conteúdo pendente de confirmação",
+      "status": "pendente",
+      "source_note": "Capítulo 14 não disponível na base estruturada; conteúdo não inventado."
+    },
+    {
+      "id": "capitulo_15",
+      "number": 15,
+      "title": "Processos e organização operacional",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "example",
+          "text": "Sofia, enfermeira fictícia responsável por pequeno serviço de orientação e atendimentos dentro de sua habilitação, mapeia o fluxo da entrada autorizada ao encerramento, padroniza confirmação, registro e mensagem final, reserva tempo para documentação e acompanha falhas e retrabalho. Distingue apoio administrativo de julgamento clínico e mantém sob sua responsabilidade as decisões profissionais."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "reflection",
+          "questions": [
+            "Qual etapa do seu serviço depende hoje exclusivamente da sua memória e se torna frágil quando a agenda aperta?",
+            "Que tarefa pode ser organizada ou delegada com segurança, e qual decisão deve permanecer sob responsabilidade profissional?"
+          ]
+        },
+        {
+          "id": "pratica",
+          "title": "Aplique na prática",
+          "type": "activity",
+          "text": "Produza um kit operacional mínimo para uma oferta: mapa do processo em uma página, quatro modelos de documento, agenda com blocos de registro, painel com quatro indicadores e matriz de responsabilidades. Teste em ciclo curto e registre uma melhoria específica."
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            "Mapeei o fluxo desde a entrada até o encerramento.",
+            "Reservei capacidade para registro, administração, descanso e imprevistos.",
+            "Tenho modelos revisados para comunicação e documentação essencial.",
+            "Coleto e compartilho somente dados necessários, com acesso adequado.",
+            "Acompanho poucos indicadores ligados a decisões reais.",
+            "Diferenciei organização, delegação, supervisão e atribuições privativas."
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "quote",
+          "text": "Processo não substitui o cuidado; ele cria espaço para que o cuidado aconteça com consistência."
+        },
+        {
+          "id": "ferramenta",
+          "title": "Ferramenta do capítulo",
+          "type": "form",
+          "name": "Kit operacional mínimo",
+          "fields": [
+            {
+              "id": "oferta_data_versao",
+              "label": "Oferta, data e versão",
+              "help_text": "Nomeie a oferta e registre a data e a versão do desenho.",
+              "type": "textarea"
+            },
+            {
+              "id": "modelos_blocos",
+              "label": "Modelos e blocos necessários",
+              "help_text": "Liste documentos e tempo reservado para registro.",
+              "type": "textarea"
+            },
+            {
+              "id": "criterio",
+              "label": "Critério de verificação",
+              "help_text": "Defina como saberá se a mudança funcionou.",
+              "type": "textarea"
+            },
+            {
+              "id": "etapas",
+              "label": "Etapas e responsabilidades",
+              "help_text": "Preencha etapa, responsável e risco, limite ou decisão.",
+              "type": "table"
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Processo não substitui o cuidado; ele cria espaço para que o cuidado aconteça com consistência.",
+      "next_chapter": "A operação organiza a entrega. No próximo capítulo, acompanhe o que permanece depois de faturamento, custos e reinvestimento.",
+      "deliverable": "Kit operacional mínimo"
+    },
+    {
+      "id": "capitulo_16",
+      "number": 16,
+      "title": "Finanças, custos e decisões",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "example",
+          "text": "Exemplo fictício: serviço de orientação administrativa cobra R$ 300, tem R$ 90 de custos diretos e R$ 30 de taxas e tributos hipotéticos, resultando em margem de contribuição de R$ 180. Com despesas fixas de R$ 3.600, o ponto de equilíbrio didático é de 20 vendas. O exemplo diferencia faturamento, resultado e caixa; números reais exigem validação contábil."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "reflection",
+          "questions": [
+            "Qual entrada você chama de lucro sem ter descontado todos os custos e despesas correspondentes?",
+            "Que decisão concreta seria diferente se você soubesse exatamente quanto está disponível hoje, e não apenas quanto vendeu?"
+          ]
+        },
+        {
+          "id": "pratica",
+          "title": "Aplique na prática",
+          "type": "activity",
+          "text": "Crie um painel financeiro de uma página para os próximos 30 dias. Registre serviço, preço, quantidade prevista, custo variável, taxas e tributos estimados, prazo de recebimento, despesas fixas e saldo inicial. Calcule margem de contribuição e decisões para cenários de vendas abaixo do esperado, recebimento atrasado e ocupação acima da capacidade."
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            "Separei contas pessoais e empresariais.",
+            "Listei custos variáveis e despesas fixas.",
+            "Diferenciei faturamento, resultado e caixa.",
+            "Incluí o pró-labore uma única vez.",
+            "Defini indicadores e data de revisão."
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "quote",
+          "text": "Dinheiro bem cuidado transforma esforço em continuidade."
+        },
+        {
+          "id": "ferramenta",
+          "title": "Ferramenta do capítulo",
+          "type": "form",
+          "name": "Painel financeiro de 30 dias",
+          "fields": [
+            {
+              "id": "periodo",
+              "label": "Período e data",
+              "help_text": "Defina os próximos 30 dias e a data do painel.",
+              "type": "textarea"
+            },
+            {
+              "id": "saldo",
+              "label": "Saldo inicial",
+              "help_text": "Registre o valor disponível no início do período.",
+              "type": "currency"
+            },
+            {
+              "id": "fixas",
+              "label": "Despesas fixas previstas",
+              "help_text": "Liste o total estimado da estrutura no período.",
+              "type": "currency"
+            },
+            {
+              "id": "cenarios",
+              "label": "Serviços ou cenários",
+              "help_text": "Preço, quantidade, custos/taxas, prazo de recebimento, margem, decisão e revisão.",
+              "type": "table"
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Dinheiro bem cuidado transforma esforço em continuidade.",
+      "next_chapter": "Os números também despertam emoções. A seguir, preserve relações e limites quando a pressão tenta comandar a conversa.",
+      "deliverable": "Painel financeiro de 30 dias"
+    },
+    {
+      "id": "capitulo_17",
+      "number": 17,
+      "title": "Conversas difíceis e limites profissionais",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "example",
+          "text": "Marina, enfermeira fictícia, oferece oficina educativa para cuidadores familiares adultos. Uma pessoa pede avaliação clínica individual por mensagem e desconto. Marina acolhe a preocupação, explica o escopo da oficina, não improvisa resposta clínica e orienta procurar atendimento habilitado."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "reflection",
+          "questions": [
+            "Em qual conversa você costuma dizer “sim” para evitar desconforto e depois se ressentir?",
+            "Que limite, se comunicado antes da venda, tornaria sua relação mais segura para os dois lados?"
+          ]
+        },
+        {
+          "id": "pratica",
+          "title": "Aplique na prática",
+          "type": "activity",
+          "text": "Escreva três scripts de até quatro linhas: resposta a uma rejeição, cobrança de pagamento e recusa de pedido fora do escopo. Inclua reconhecimento, fato objetivo, limite e próximo passo; revise após cinco interações reais."
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            "Identifiquei emoções antes de responder.",
+            "Escutei sem fazer promessas indevidas.",
+            "Registrei escopo, canal, prazo e limites.",
+            "Separei rejeição de identidade profissional.",
+            "Tenho caminho para reparar conflitos."
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "quote",
+          "text": "Relações que vendem não pedem agradar sempre; pedem sustentar confiança."
+        },
+        {
+          "id": "ferramenta",
+          "title": "Ferramenta do capítulo",
+          "type": "form",
+          "name": "Protocolo de conversas difíceis",
+          "fields": [
+            {
+              "id": "situacao",
+              "label": "Situação ou conversa",
+              "help_text": "Descreva em uma linha.",
+              "type": "textarea"
+            },
+            {
+              "id": "emocao",
+              "label": "Emoção percebida",
+              "help_text": "Nomeie o que está sentindo.",
+              "type": "textarea"
+            },
+            {
+              "id": "reconhecimento",
+              "label": "Reconhecimento sem promessa",
+              "help_text": "Acolha a situação sem assumir o que não cabe.",
+              "type": "textarea"
+            },
+            {
+              "id": "fato",
+              "label": "Fato objetivo",
+              "help_text": "Registre o que foi combinado ou ocorreu.",
+              "type": "textarea"
+            },
+            {
+              "id": "limite",
+              "label": "Limite ou escopo",
+              "help_text": "Declare o que inclui e o que não inclui.",
+              "type": "textarea"
+            },
+            {
+              "id": "proximo",
+              "label": "Próximo passo",
+              "help_text": "Defina canal, prazo ou encaminhamento.",
+              "type": "textarea"
+            },
+            {
+              "id": "revisao",
+              "label": "Data de revisão",
+              "help_text": "Marque quando avaliar a conversa.",
+              "type": "date"
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Relações que vendem não pedem agradar sempre; pedem sustentar confiança.",
+      "next_chapter": "Relações confiáveis precisam de informação protegida. No próximo capítulo, escolha tecnologia com governança e revisão humana.",
+      "deliverable": "Protocolo de conversas difíceis"
+    },
+    {
+      "id": "capitulo_18",
+      "number": 18,
+      "title": "Tecnologia, IA e segurança de dados",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "example",
+          "text": "Uma pequena empresa de educação em saúde organiza inscrições e materiais, minimiza a coleta de dados, define acessos por função e evita inserir relatos clínicos identificáveis em ferramenta pública de IA. Testa o fluxo, monitora erros e prevê interrupção em caso de incidente."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "reflection",
+          "questions": [
+            "Qual problema operacional você está tentando resolver antes de escolher uma ferramenta?",
+            "Que dado poderia deixar de ser coletado sem prejudicar a finalidade do serviço?"
+          ]
+        },
+        {
+          "id": "pratica",
+          "title": "Aplique na prática",
+          "type": "activity",
+          "text": "Escolha um fluxo e mapeie etapa, dado utilizado, pessoa com acesso, ferramenta, risco e contingência. Teste por 14 dias com critério de sucesso e dois sinais de pausa; registre decisão de adotar, ajustar ou abandonar."
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            "Defini o problema antes da ferramenta.",
+            "Coleto apenas dados necessários.",
+            "Restringi acessos e protejo backups.",
+            "Não uso dados de pacientes em IA não homologada.",
+            "Prevejo revisão humana e contingência."
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "quote",
+          "text": "Inovar é ampliar capacidade sem diminuir responsabilidade."
+        },
+        {
+          "id": "ferramenta",
+          "title": "Ferramenta do capítulo",
+          "type": "form",
+          "name": "Mapa de Fluxo e Segurança Tecnológica",
+          "fields": [
+            {
+              "id": "objetivo",
+              "label": "Objetivo do teste",
+              "help_text": "Problema que a solução deve reduzir.",
+              "type": "textarea"
+            },
+            {
+              "id": "etapa",
+              "label": "Etapa do fluxo",
+              "help_text": "Entrada, triagem, agenda, entrega, registro, retorno ou encerramento.",
+              "type": "textarea"
+            },
+            {
+              "id": "dado",
+              "label": "Dado utilizado",
+              "help_text": "Registre apenas o necessário.",
+              "type": "textarea"
+            },
+            {
+              "id": "acesso",
+              "label": "Pessoa/perfil com acesso",
+              "help_text": "Indique função e nível de acesso.",
+              "type": "textarea"
+            },
+            {
+              "id": "ferramenta",
+              "label": "Ferramenta",
+              "help_text": "Nome ou tipo da solução avaliada.",
+              "type": "textarea"
+            },
+            {
+              "id": "risco",
+              "label": "Risco e sinais de pausa",
+              "help_text": "Risco principal e dois sinais de interrupção.",
+              "type": "textarea"
+            },
+            {
+              "id": "contingencia",
+              "label": "Plano de contingência",
+              "help_text": "O que fazer em queda, erro, incidente ou indisponibilidade.",
+              "type": "textarea"
+            },
+            {
+              "id": "decisao",
+              "label": "Decisão, responsável e revisão",
+              "help_text": "Adotar, ajustar ou abandonar; responsável e data.",
+              "type": "textarea"
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Inovar é ampliar capacidade sem diminuir responsabilidade.",
+      "next_chapter": "Uma operação consistente pode ampliar alcance. A seguir, avalie alianças, B2B e B2G com critérios formais.",
+      "deliverable": "Mapa de Fluxo e Segurança Tecnológica"
+    },
+    {
+      "id": "capitulo_19",
+      "number": 19,
+      "title": "Alianças e parcerias responsáveis",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "example",
+          "text": "Marina, personagem fictícia, recebe proposta de clínica para consultoria de processos e comissão por paciente encaminhado. Separa o contrato B2B da comissão, que recusa por conflito. Discute escopo, responsabilidades, dados, qualidade, fiscalização, publicidade e critérios de saída antes de pilotar."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "reflection",
+          "questions": [
+            "Você está buscando uma aliança para resolver uma lacuna real ou para emprestar prestígio a uma oferta ainda imatura?",
+            "Se a relação terminasse amanhã, contrato e processos protegeriam clientes, dados e responsabilidades?"
+          ]
+        },
+        {
+          "id": "pratica",
+          "title": "Aplique na prática",
+          "type": "activity",
+          "text": "Escolha uma oportunidade de aliança e produza cartão de decisão: problema comum, oferta e limites, recursos de cada parte, riscos e critérios de saída. Faça pauta sobre habilitação, teleenfermagem, dados, remuneração, publicidade, fiscalização e forma de organização; não assine sem revisão adequada."
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            "Defini a lacuna que a parceria resolve.",
+            "Verifiquei capacidade, habilitação, conflitos e limites de atuação.",
+            "Separei remuneração de comissão por encaminhamento de pacientes.",
+            "Formalizei papéis, dados, qualidade, publicidade e saída.",
+            "Registrei responsabilidades aplicáveis a B2G, teleenfermagem, atos privativos e forma de organização.",
+            "Testarei demanda e capacidade antes de expandir."
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "quote",
+          "text": "Crescer com aliados é dividir capacidade, nunca terceirizar responsabilidade."
+        },
+        {
+          "id": "ferramenta",
+          "title": "Ferramenta do capítulo",
+          "type": "form",
+          "name": "Cartão de Decisão de Parceria",
+          "fields": [
+            {
+              "id": "problema",
+              "label": "Problema comum",
+              "help_text": "Qual lacuna concreta a aliança resolve?",
+              "type": "textarea"
+            },
+            {
+              "id": "oferta",
+              "label": "Oferta e limites",
+              "help_text": "O que será entregue e o que fica fora?",
+              "type": "textarea"
+            },
+            {
+              "id": "recursos",
+              "label": "Recursos de cada parte",
+              "help_text": "Equipe, canal, espaço, tecnologia ou público.",
+              "type": "textarea"
+            },
+            {
+              "id": "responsaveis",
+              "label": "Responsáveis e habilitações",
+              "help_text": "Quem contrata, executa, supervisiona e responde?",
+              "type": "textarea"
+            },
+            {
+              "id": "dados",
+              "label": "Dados, remuneração e publicidade",
+              "help_text": "Acessos, tratamento, pagamento e comunicação permitidos.",
+              "type": "textarea"
+            },
+            {
+              "id": "riscos",
+              "label": "Riscos e dependências",
+              "help_text": "Conflitos, concentração de canal, incidentes e concorrência.",
+              "type": "textarea"
+            },
+            {
+              "id": "saida",
+              "label": "Critérios de saída",
+              "help_text": "Suspensão, encerramento e destino de dados e materiais.",
+              "type": "textarea"
+            },
+            {
+              "id": "passo",
+              "label": "Próximo passo",
+              "help_text": "Esclarecer, pilotar, formalizar ou recusar.",
+              "type": "textarea"
+            }
+          ]
+        }
+      ],
+      "key_phrase": "Crescer com aliados é dividir capacidade, nunca terceirizar responsabilidade.",
+      "next_chapter": "Alianças ampliam capacidade, não transferem responsabilidade. No próximo capítulo, transforme aprendizado em um plano de 90 dias.",
+      "deliverable": "Cartão de Decisão de Parceria"
+    },
+    {
+      "id": "capitulo_20",
+      "number": 20,
+      "title": "Compromisso de 90 dias",
+      "reading_estimate_minutes": null,
+      "sections": [
+        {
+          "id": "exemplo",
+          "title": "Exemplo concreto desenvolvido",
+          "type": "example",
+          "text": "Marina, personagem fictícia, trabalha em plantões e desenvolve oficina educativa de duas horas para cuidadores familiares adultos. Nos primeiros 30 dias revisa roteiro e escopo; nos 30 seguintes faz entrega controlada e registra dúvidas; nos últimos 30 decide ajustes e sinais de pausa, sem prometer faturamento."
+        },
+        {
+          "id": "reflexao",
+          "title": "Reflexão",
+          "type": "reflection",
+          "questions": [
+            "Que parte da sua identidade profissional você deseja levar para o negócio, e que comportamento precisa deixar para trás?",
+            "Qual sinal faria você pausar uma iniciativa para proteger qualidade, segurança ou integridade?"
+          ]
+        },
+        {
+          "id": "pratica",
+          "title": "Aplique na prática",
+          "type": "activity",
+          "text": "Escreva compromisso de 90 dias em uma página: problema, público, oferta dentro do escopo, capacidade semanal, três entregáveis mensais, dois indicadores de aprendizagem, orçamento, responsáveis e critérios de pausa. Revise nos dias 30, 60 e 90; decida continuar, ajustar, formar aliança ou pausar/encerrar."
+        },
+        {
+          "id": "checklist",
+          "title": "Checklist",
+          "type": "checklist",
+          "items": [
+            "Minha oferta expressa identidade, propósito e limites.",
+            "Tenho entregáveis para 30, 60 e 90 dias.",
+            "Defini indicadores de aprendizagem, não só de vaidade.",
+            "Sei quando pausar por capacidade, risco ou irregularidade.",
+            "Planejei cuidado, caixa, qualidade e impacto juntos."
+          ]
+        },
+        {
+          "id": "frase",
+          "title": "Frase-chave",
+          "type": "quote",
+          "text": "O novo enfermeiro muda a história quando transforma propósito em prática responsável."
+        },
+        {
+          "id": "ferramenta",
+          "title": "Ferramenta do capítulo",
+          "type": "form",
+          "name": "Compromisso de 90 dias",
+          "fields": [
+            {
+              "id": "problema",
+              "label": "Problema, público e oferta",
+              "help_text": "Nomeie o problema, para quem e qual entrega cabe no escopo.",
+              "type": "textarea"
+            },
+            {
+              "id": "capacidade",
+              "label": "Capacidade semanal",
+              "help_text": "Horas realistas para executar e revisar.",
+              "type": "textarea"
+            },
+            {
+              "id": "orcamento",
+              "label": "Orçamento disponível",
+              "help_text": "Valor reservado para o ciclo, sem receita garantida.",
+              "type": "currency"
+            },
+            {
+              "id": "indicadores",
+              "label": "Indicadores e responsáveis",
+              "help_text": "Dois aprendizados observáveis e quem responde por cada ação.",
+              "type": "textarea"
+            },
+            {
+              "id": "pausa",
+              "label": "Critérios de pausa",
+              "help_text": "Risco, falta de capacidade, irregularidade ou encaminhamento.",
+              "type": "textarea"
+            },
+            {
+              "id": "revisoes",
+              "label": "Revisões 30, 60 e 90 dias",
+              "help_text": "Entregável, evidência e decisão para cada marco.",
+              "type": "table"
+            }
+          ]
+        }
+      ],
+      "key_phrase": "O novo enfermeiro muda a história quando transforma propósito em prática responsável.",
+      "next_chapter": "O próximo capítulo da sua jornada começa no plano. Teste, registre e revise com responsabilidade, preservando cuidado, competência e autonomia.",
+      "deliverable": "Compromisso de 90 dias"
+    }
+  ],
+  "ui_behavior": {
+    "forms": "Campos editáveis com respostas independentes.",
+    "repeatable_forms": "Cada situação possui seus próprios valores, ainda que as perguntas sejam iguais.",
+    "checklists": "Itens marcados individualmente.",
+    "progress": "Distinguir conclusão de leitura, atividades e sessões do planner.",
+    "export": [
+      "JSON",
+      "impressao_PDF"
+    ],
+    "reminder": "Não há notificações automáticas nesta especificação."
+  },
+  "user_data_template": {
+    "planner": {
+      "answers": {},
+      "ritual_checks": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sessions": []
+    },
+    "capitulo_1": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "situacoes": [
+        {
+          "quem": "",
+          "necessidade": "",
+          "entrega": "",
+          "fora_escopo": "",
+          "norma_autorizacao": ""
+        },
+        {
+          "quem": "",
+          "necessidade": "",
+          "entrega": "",
+          "fora_escopo": "",
+          "norma_autorizacao": ""
+        },
+        {
+          "quem": "",
+          "necessidade": "",
+          "entrega": "",
+          "fora_escopo": "",
+          "norma_autorizacao": ""
+        },
+        {
+          "quem": "",
+          "necessidade": "",
+          "entrega": "",
+          "fora_escopo": "",
+          "norma_autorizacao": ""
+        },
+        {
+          "quem": "",
+          "necessidade": "",
+          "entrega": "",
+          "fora_escopo": "",
+          "norma_autorizacao": ""
+        }
+      ],
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_2": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "contrato": {},
+      "revisao": {},
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_3": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "cartao": {
+        "publico_inicial": "",
+        "problema_observado": "",
+        "limite_explicito": "",
+        "evidencia_confianca": "",
+        "entrega_diferencial": "",
+        "minha_frase_posicionamento": "",
+        "teste_revisao": ""
+      },
+      "teste_compreensao": {
+        "resposta_ouvinte": "",
+        "ajuste": "",
+        "cartao_revisado": ""
+      },
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_4": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "caminhos": [
+        {
+          "publico": "",
+          "problema": "",
+          "tipo_entrega": "",
+          "frequencia": "",
+          "estrutura_necessaria": "",
+          "competencia_exigida": "",
+          "risco_principal": "",
+          "primeiro_teste_seguro": ""
+        },
+        {
+          "publico": "",
+          "problema": "",
+          "tipo_entrega": "",
+          "frequencia": "",
+          "estrutura_necessaria": "",
+          "competencia_exigida": "",
+          "risco_principal": "",
+          "primeiro_teste_seguro": ""
+        },
+        {
+          "publico": "",
+          "problema": "",
+          "tipo_entrega": "",
+          "frequencia": "",
+          "estrutura_necessaria": "",
+          "competencia_exigida": "",
+          "risco_principal": "",
+          "primeiro_teste_seguro": ""
+        }
+      ],
+      "decisao": {
+        "escolha_provisoria": "",
+        "motivo_nao_escolher_outros": ""
+      },
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_5": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "canvas": {
+        "hipotese_publico": "",
+        "objetivo_roteiro": "",
+        "escopo_incluido": "",
+        "escopo_excluido": "",
+        "riscos_encaminhamento": "",
+        "criterio_avaliacao": "",
+        "convite_transparente": "",
+        "evidencia_decisao": ""
+      },
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false,
+        "c6": false
+      }
+    },
+    "capitulo_6": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "mapa": {
+        "resultado_1": "",
+        "resultado_2": "",
+        "resultado_3": "",
+        "bloco_energia": "",
+        "material_concluido": "",
+        "limite_depois": "",
+        "mensagens_recuperacao": ""
+      },
+      "blocos_execucao": [
+        {
+          "resultado_relacionado": "",
+          "dia": "",
+          "inicio": "",
+          "duracao_minutos": null,
+          "energia_exigida": "",
+          "material": "",
+          "criterio_conclusao": "",
+          "limite": ""
+        },
+        {
+          "resultado_relacionado": "",
+          "dia": "",
+          "inicio": "",
+          "duracao_minutos": null,
+          "energia_exigida": "",
+          "material": "",
+          "criterio_conclusao": "",
+          "limite": ""
+        }
+      ],
+      "revisao_semanal": {
+        "resultados_concluidos": "",
+        "o_que_fica_para_depois": "",
+        "ajustes_proxima_semana": ""
+      },
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_7": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "quadro": {
+        "frase_posicionamento": "",
+        "publico": "",
+        "problema_delimitado": "",
+        "tipo_entrega": "",
+        "limite_essencial": ""
+      },
+      "pontos_contato": [
+        {
+          "id": 1,
+          "ponto_contato": "",
+          "sinal_transmitir": "",
+          "conduta_prova": ""
+        },
+        {
+          "id": 2,
+          "ponto_contato": "",
+          "sinal_transmitir": "",
+          "conduta_prova": ""
+        },
+        {
+          "id": 3,
+          "ponto_contato": "",
+          "sinal_transmitir": "",
+          "conduta_prova": ""
+        },
+        {
+          "id": 4,
+          "ponto_contato": "",
+          "sinal_transmitir": "",
+          "conduta_prova": ""
+        },
+        {
+          "id": 5,
+          "ponto_contato": "",
+          "sinal_transmitir": "",
+          "conduta_prova": ""
+        }
+      ],
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_8": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "mapa": {
+        "prazo_resposta": "",
+        "rota_encaminhamento": ""
+      },
+      "etapas_encontro": [
+        {
+          "id": 1,
+          "etapa": "",
+          "canal": "",
+          "mensagem_principal": "",
+          "acao_esperada": "",
+          "prazo_resposta": "",
+          "limite_canal": "",
+          "dado_necessario": ""
+        },
+        {
+          "id": 2,
+          "etapa": "",
+          "canal": "",
+          "mensagem_principal": "",
+          "acao_esperada": "",
+          "prazo_resposta": "",
+          "limite_canal": "",
+          "dado_necessario": ""
+        },
+        {
+          "id": 3,
+          "etapa": "",
+          "canal": "",
+          "mensagem_principal": "",
+          "acao_esperada": "",
+          "prazo_resposta": "",
+          "limite_canal": "",
+          "dado_necessario": ""
+        },
+        {
+          "id": 4,
+          "etapa": "",
+          "canal": "",
+          "mensagem_principal": "",
+          "acao_esperada": "",
+          "prazo_resposta": "",
+          "limite_canal": "",
+          "dado_necessario": ""
+        },
+        {
+          "id": 5,
+          "etapa": "",
+          "canal": "",
+          "mensagem_principal": "",
+          "acao_esperada": "",
+          "prazo_resposta": "",
+          "limite_canal": "",
+          "dado_necessario": ""
+        }
+      ],
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_9": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "roteiro": {
+        "contexto": "",
+        "tensao": "",
+        "tentativa": "",
+        "virada": "",
+        "principio": "",
+        "proximo_passo": "",
+        "detalhes_removidos": "",
+        "limites_oferta": ""
+      },
+      "historia_final": "",
+      "contagem_palavras": 0,
+      "revisao_etica": "",
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false
+      }
+    },
+    "capitulo_10": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "canvas": {
+        "publico": "",
+        "problema": "",
+        "objetivo_responsavel": "",
+        "formato_duracao": "",
+        "entregaveis": "",
+        "limites": "",
+        "antes_durante_depois": "",
+        "chamada_acao": ""
+      },
+      "teste_compreensao_externo": "",
+      "ambiguidades_corrigidas": [],
+      "pagina_oferta_final": "",
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false,
+        "c6": false
+      }
+    },
+    "capitulo_11": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "calculadora": {
+        "oferta_escopo": "",
+        "custo_direto": null,
+        "despesas_fixas": null,
+        "rateio_fixo": null,
+        "tributos_taxas_percentual": null,
+        "margem_desejada_percentual": null,
+        "volume_realista": null,
+        "preco_calculado": null,
+        "ponto_equilibrio": null
+      },
+      "premissas_e_prolabore": "",
+      "proposta_uma_pagina": "",
+      "revisao_contabil_profissional": "",
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false,
+        "c6": false
+      }
+    },
+    "capitulo_12": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "scripts": {
+        "script_confirmacao": "",
+        "script_encerramento": "",
+        "script_fora_escopo": ""
+      },
+      "jornada": {
+        "antes": {
+          "responsavel": "",
+          "mensagem_documento": "",
+          "limite_proximo_passo": ""
+        },
+        "durante": {
+          "responsavel": "",
+          "mensagem_documento": "",
+          "limite_proximo_passo": ""
+        },
+        "depois": {
+          "responsavel": "",
+          "mensagem_documento": "",
+          "limite_proximo_passo": ""
+        }
+      },
+      "revisao_e_teste": "",
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false,
+        "c6": false
+      }
+    },
+    "capitulo_13": {
+      "reading_completed": false,
+      "reflexao": {
+        "r1": "",
+        "r2": ""
+      },
+      "roteiro": {
+        "abertura_perguntas": "",
+        "necessidade_escopo_limites": "",
+        "proposta_recusa_acompanhamento": "",
+        "frase_recusa": "",
+        "mensagem_acompanhamento": "",
+        "registro_minimo": ""
+      },
+      "objecoes": [
+        {
+          "id": 1,
+          "objecao": "",
+          "resposta_sem_manipulacao": "",
+          "alternativa_encaminhamento": ""
+        },
+        {
+          "id": 2,
+          "objecao": "",
+          "resposta_sem_manipulacao": "",
+          "alternativa_encaminhamento": ""
+        },
+        {
+          "id": 3,
+          "objecao": "",
+          "resposta_sem_manipulacao": "",
+          "alternativa_encaminhamento": ""
+        }
+      ],
+      "checklist": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "c4": false,
+        "c5": false,
+        "c6": false
+      }
+    }
+  },
+  "source_note": "Capítulo 14 pendente; capítulos 15 a 20 baseados nas imagens fornecidas."
+}

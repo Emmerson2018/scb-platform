@@ -1,0 +1,127 @@
+{
+  "id": "capitulo_15",
+  "number": 15,
+  "title": "Processos e organização operacional",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo concreto desenvolvido",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Sofia, enfermeira fictícia responsável por pequeno serviço de orientação e atendimentos dentro de sua habilitação, mapeia o fluxo da entrada autorizada ao encerramento, padroniza confirmação, registro e mensagem final, reserva tempo para documentação e acompanha falhas e retrabalho. Distingue apoio administrativo de julgamento clínico e mantém sob sua responsabilidade as decisões profissionais."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Qual etapa do seu serviço depende hoje exclusivamente da sua memória e se torna frágil quando a agenda aperta?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que tarefa pode ser organizada ou delegada com segurança, e qual decisão deve permanecer sob responsabilidade profissional?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Mapeei o fluxo desde a entrada até o encerramento."
+        },
+        {
+          "id": "c2",
+          "text": "Reservei capacidade para registro, administração, descanso e imprevistos."
+        },
+        {
+          "id": "c3",
+          "text": "Tenho modelos revisados para comunicação e documentação essencial."
+        },
+        {
+          "id": "c4",
+          "text": "Coleto e compartilho somente dados necessários, com acesso adequado."
+        },
+        {
+          "id": "c5",
+          "text": "Acompanho poucos indicadores ligados a decisões reais."
+        },
+        {
+          "id": "c6",
+          "text": "Diferenciei organização, delegação, supervisão e atribuições privativas."
+        }
+      ]
+    },
+    {
+      "id": "frase",
+      "title": "Frase-chave",
+      "type": "display",
+      "display_kind": "quote",
+      "content": "Processo não substitui o cuidado; ele cria espaço para que o cuidado aconteça com consistência."
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Kit operacional mínimo",
+      "fields": [
+        {
+          "id": "oferta_data_versao",
+          "label": "Oferta, data e versão",
+          "help_text": "Nomeie a oferta e registre a data e a versão do desenho.",
+          "type": "textarea"
+        },
+        {
+          "id": "modelos_blocos",
+          "label": "Modelos e blocos necessários",
+          "help_text": "Liste documentos e tempo reservado para registro.",
+          "type": "textarea"
+        },
+        {
+          "id": "criterio",
+          "label": "Critério de verificação",
+          "help_text": "Defina como saberá se a mudança funcionou.",
+          "type": "textarea"
+        },
+        {
+          "id": "etapas",
+          "label": "Etapas e responsabilidades",
+          "help_text": "Preencha etapa, responsável e risco, limite ou decisão.",
+          "type": "table",
+          "columns": [
+            {
+              "id": "etapa",
+              "label": "Etapa",
+              "type": "textarea"
+            },
+            {
+              "id": "responsavel",
+              "label": "Responsavel",
+              "type": "textarea"
+            },
+            {
+              "id": "risco_limite_decisao",
+              "label": "Risco, limite ou decisão",
+              "type": "textarea"
+            }
+          ],
+          "design_status": "proposed"
+        }
+      ],
+      "instructions": "Produza um kit operacional mínimo para uma oferta: mapa do processo em uma página, quatro modelos de documento, agenda com blocos de registro, painel com quatro indicadores e matriz de responsabilidades. Teste em ciclo curto e registre uma melhoria específica."
+    }
+  ],
+  "key_phrase": "Processo não substitui o cuidado; ele cria espaço para que o cuidado aconteça com consistência.",
+  "next_chapter": "A operação organiza a entrega. No próximo capítulo, acompanhe o que permanece depois de faturamento, custos e reinvestimento.",
+  "deliverable": "Kit operacional mínimo",
+  "version": 1,
+  "status": "draft",
+  "source": "json_14_20"
+}

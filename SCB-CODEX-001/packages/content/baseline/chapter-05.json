@@ -1,0 +1,125 @@
+{
+  "id": "capitulo_5",
+  "number": 5,
+  "title": "Canvas do Primeiro Teste Seguro",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Qual é a menor entrega completa e segura que poderia testar sua hipótese sem atendimento não autorizado ou improvisado?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Que evidência faria você ajustar, pausar ou encerrar a ideia, em vez de insistir apenas porque ela nasceu de uma boa intenção?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Canvas do Primeiro Teste Seguro",
+      "instructions": "Elabore o Canvas do Primeiro Teste Seguro em uma página. Inclua: hipótese, público, objetivo educativo ou empresarial, roteiro de entrevista, escopo incluído, escopo excluído, riscos, forma de encaminhamento, critério de avaliação e decisão após o teste. O entregável deve conter também uma mensagem de convite que deixe claro que a participação não substitui consulta, prescrição, avaliação individual ou atendimento profissional.",
+      "fields": [
+        {
+          "id": "hipotese_publico",
+          "label": "Hipótese e público",
+          "help_text": "Qual problema pretende investigar e com quem?",
+          "type": "textarea"
+        },
+        {
+          "id": "objetivo_roteiro",
+          "label": "Objetivo e roteiro",
+          "help_text": "Quais perguntas abertas farão parte da conversa?",
+          "type": "textarea"
+        },
+        {
+          "id": "escopo_incluido",
+          "label": "Escopo incluído",
+          "help_text": "Qual entrega educativa ou empresarial está prevista?",
+          "type": "textarea"
+        },
+        {
+          "id": "escopo_excluido",
+          "label": "Escopo excluído",
+          "help_text": "O que não será atendido ou avaliado?",
+          "type": "textarea"
+        },
+        {
+          "id": "riscos_encaminhamento",
+          "label": "Riscos e encaminhamento",
+          "help_text": "O que exige interromper e encaminhar?",
+          "type": "textarea"
+        },
+        {
+          "id": "criterio_avaliacao",
+          "label": "Critério de avaliação",
+          "help_text": "Como observar compreensão, formato e capacidade?",
+          "type": "textarea"
+        },
+        {
+          "id": "convite_transparente",
+          "label": "Convite transparente",
+          "help_text": "Escreva uma mensagem sem promessa clínica ou pressão.",
+          "type": "textarea"
+        },
+        {
+          "id": "evidencia_decisao",
+          "label": "Evidência e decisão",
+          "help_text": "Continuar, ajustar, pausar ou encerrar; indique data.",
+          "type": "textarea"
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 5 — Canvas do Primeiro Teste Seguro",
+        "page": 39,
+        "layout": "formulario_8_campos",
+        "footer_notice": "MVP não é licença para atendimento incompleto. Antes de uma oferta regulada, confirme habilitação, registro, estrutura e autorizações aplicáveis."
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Comecei por um problema observável, não por um produto desejado."
+        },
+        {
+          "id": "c2",
+          "text": "Planejei entrevistas sem coletar dados sensíveis desnecessários."
+        },
+        {
+          "id": "c3",
+          "text": "Mantive testes sem atendimento dentro de entrevistas e educação geral."
+        },
+        {
+          "id": "c4",
+          "text": "Desenhei o MVP como entrega mínima completa e segura."
+        },
+        {
+          "id": "c5",
+          "text": "Defini critérios para ajustar, pausar ou continuar."
+        },
+        {
+          "id": "c6",
+          "text": "Listei formalizações, competências e autorizações a conferir antes de qualquer oferta regulada."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Começar pequeno só é estratégico quando o pequeno já é responsável, claro e completo para aquilo que promete.",
+  "next_chapter": "O teste precisa caber na rotina. No próximo capítulo, organize tempo, energia e prioridades sem transformar disciplina em exaustão.",
+  "deliverable": "Canvas do Primeiro Teste Seguro preenchido, com convite transparente e critérios para decisão após o teste.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}

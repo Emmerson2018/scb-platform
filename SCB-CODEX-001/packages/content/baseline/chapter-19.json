@@ -1,0 +1,133 @@
+{
+  "id": "capitulo_19",
+  "number": 19,
+  "title": "Alianças e parcerias responsáveis",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo concreto desenvolvido",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Marina, personagem fictícia, recebe proposta de clínica para consultoria de processos e comissão por paciente encaminhado. Separa o contrato B2B da comissão, que recusa por conflito. Discute escopo, responsabilidades, dados, qualidade, fiscalização, publicidade e critérios de saída antes de pilotar."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Você está buscando uma aliança para resolver uma lacuna real ou para emprestar prestígio a uma oferta ainda imatura?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Se a relação terminasse amanhã, contrato e processos protegeriam clientes, dados e responsabilidades?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "Defini a lacuna que a parceria resolve."
+        },
+        {
+          "id": "c2",
+          "text": "Verifiquei capacidade, habilitação, conflitos e limites de atuação."
+        },
+        {
+          "id": "c3",
+          "text": "Separei remuneração de comissão por encaminhamento de pacientes."
+        },
+        {
+          "id": "c4",
+          "text": "Formalizei papéis, dados, qualidade, publicidade e saída."
+        },
+        {
+          "id": "c5",
+          "text": "Registrei responsabilidades aplicáveis a B2G, teleenfermagem, atos privativos e forma de organização."
+        },
+        {
+          "id": "c6",
+          "text": "Testarei demanda e capacidade antes de expandir."
+        }
+      ]
+    },
+    {
+      "id": "frase",
+      "title": "Frase-chave",
+      "type": "display",
+      "display_kind": "quote",
+      "content": "Crescer com aliados é dividir capacidade, nunca terceirizar responsabilidade."
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Cartão de Decisão de Parceria",
+      "fields": [
+        {
+          "id": "problema",
+          "label": "Problema comum",
+          "help_text": "Qual lacuna concreta a aliança resolve?",
+          "type": "textarea"
+        },
+        {
+          "id": "oferta",
+          "label": "Oferta e limites",
+          "help_text": "O que será entregue e o que fica fora?",
+          "type": "textarea"
+        },
+        {
+          "id": "recursos",
+          "label": "Recursos de cada parte",
+          "help_text": "Equipe, canal, espaço, tecnologia ou público.",
+          "type": "textarea"
+        },
+        {
+          "id": "responsaveis",
+          "label": "Responsáveis e habilitações",
+          "help_text": "Quem contrata, executa, supervisiona e responde?",
+          "type": "textarea"
+        },
+        {
+          "id": "dados",
+          "label": "Dados, remuneração e publicidade",
+          "help_text": "Acessos, tratamento, pagamento e comunicação permitidos.",
+          "type": "textarea"
+        },
+        {
+          "id": "riscos",
+          "label": "Riscos e dependências",
+          "help_text": "Conflitos, concentração de canal, incidentes e concorrência.",
+          "type": "textarea"
+        },
+        {
+          "id": "saida",
+          "label": "Critérios de saída",
+          "help_text": "Suspensão, encerramento e destino de dados e materiais.",
+          "type": "textarea"
+        },
+        {
+          "id": "passo",
+          "label": "Próximo passo",
+          "help_text": "Esclarecer, pilotar, formalizar ou recusar.",
+          "type": "textarea"
+        }
+      ],
+      "instructions": "Escolha uma oportunidade de aliança e produza cartão de decisão: problema comum, oferta e limites, recursos de cada parte, riscos e critérios de saída. Faça pauta sobre habilitação, teleenfermagem, dados, remuneração, publicidade, fiscalização e forma de organização; não assine sem revisão adequada."
+    }
+  ],
+  "key_phrase": "Crescer com aliados é dividir capacidade, nunca terceirizar responsabilidade.",
+  "next_chapter": "Alianças ampliam capacidade, não transferem responsabilidade. No próximo capítulo, transforme aprendizado em um plano de 90 dias.",
+  "deliverable": "Cartão de Decisão de Parceria",
+  "version": 1,
+  "status": "draft",
+  "source": "json_14_20"
+}

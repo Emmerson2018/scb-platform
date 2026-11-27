@@ -1,0 +1,1 @@
+Validação executada na montagem: três schemas Draft 2020-12 válidos; catálogo válido; 20 fixtures de rascunho válidas. Não foram executados testes de aplicação, build, integração ou homologação pedagógica.

@@ -1,0 +1,138 @@
+{
+  "id": "capitulo_10",
+  "number": 10,
+  "title": "Canvas de Oferta Delimitada",
+  "reading_estimate_minutes": null,
+  "sections": [
+    {
+      "id": "exemplo",
+      "title": "Exemplo desenvolvido: Marina sai da ideia e delimita o serviço",
+      "type": "display",
+      "display_kind": "example",
+      "content": "Marina, personagem fictícia, reformula uma proposta ampla de oficina para cuidadores em uma atividade educativa de duas horas, com materiais e exercício guiado. A entrega ajuda a preparar perguntas, registrar informações e organizar a comunicação com equipes. Exclui diagnóstico, prescrição, avaliação individual, procedimentos e substituição de protocolos; dúvidas específicas são encaminhadas ao serviço responsável. O formulário solicita somente dados de contato e turma, com autorização separada para comunicações futuras. A oferta torna-se explicável e contratável, sem garantir adesão ou retorno financeiro."
+    },
+    {
+      "id": "reflexao",
+      "title": "Reflexão",
+      "type": "questions",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Que parte do seu serviço atual ainda depende de o cliente adivinhar o que está incluído?",
+          "type": "textarea"
+        },
+        {
+          "id": "r2",
+          "label": "Qual frase da sua oferta poderia ser interpretada como promessa clínica, autorização indevida ou disponibilidade emergencial?",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "aplique",
+      "title": "Aplique na prática",
+      "type": "form",
+      "name": "Canvas de Oferta Delimitada",
+      "instructions": "Preencha os oito campos: público, problema, objetivo, formato e duração, entregáveis, limites, experiência antes/durante/depois e chamada para ação. Peça a alguém de fora que explique o que receberá, o que não receberá e como poderá tirar dúvidas. Corrija ambiguidades antes de divulgar. O entregável é uma página de oferta e a lista de ambiguidades corrigidas.",
+      "fields": [
+        {
+          "id": "publico",
+          "label": "Público",
+          "type": "textarea",
+          "help_text": "Para quem a oferta é adequada?"
+        },
+        {
+          "id": "problema",
+          "label": "Problema",
+          "type": "textarea",
+          "help_text": "Qual dificuldade específica organiza?"
+        },
+        {
+          "id": "objetivo_responsavel",
+          "label": "Objetivo responsável",
+          "type": "textarea",
+          "help_text": "Que aprendizado ou entrega está sob seu controle?"
+        },
+        {
+          "id": "formato_duracao",
+          "label": "Formato e duração",
+          "type": "textarea",
+          "help_text": "Como, onde e em quanto tempo acontecerá?"
+        },
+        {
+          "id": "entregaveis",
+          "label": "Entregáveis",
+          "type": "textarea",
+          "help_text": "Quais materiais e atividades serão recebidos?"
+        },
+        {
+          "id": "limites",
+          "label": "Limites",
+          "type": "textarea",
+          "help_text": "O que não inclui nem substitui?"
+        },
+        {
+          "id": "antes_durante_depois",
+          "label": "Antes, durante e depois",
+          "type": "textarea",
+          "help_text": "Como funcionam confirmação, entrega, canais e encerramento?"
+        },
+        {
+          "id": "chamada_acao",
+          "label": "Chamada para ação",
+          "type": "textarea",
+          "help_text": "Que próximo passo pode ser escolhido sem pressão?"
+        }
+      ],
+      "ebook_tool": {
+        "title": "Ferramenta do Capítulo 10 — Canvas de Oferta Delimitada",
+        "page": 69,
+        "layout": "formulario_8_campos",
+        "footer_notice": "Não prometa desfecho clínico, habilitação indevida ou disponibilidade emergencial. Verifique regras profissionais, privacidade e exigências do serviço."
+      },
+      "app_extension": {
+        "external_readability_test": true,
+        "offer_one_page": true,
+        "ambiguity_review": true,
+        "clinical_outcome_promises_forbidden": true
+      }
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist",
+      "type": "checklist",
+      "items": [
+        {
+          "id": "c1",
+          "text": "O público e o problema estão descritos sem generalizações perigosas."
+        },
+        {
+          "id": "c2",
+          "text": "A promessa trata de aprendizagem ou entrega sob meu controle, não de desfecho clínico."
+        },
+        {
+          "id": "c3",
+          "text": "Formato, duração, materiais e critério de conclusão são verificáveis."
+        },
+        {
+          "id": "c4",
+          "text": "Limites excluem diagnóstico, prescrição, procedimentos e substituição de protocolos quando aplicável."
+        },
+        {
+          "id": "c5",
+          "text": "Dados, canais não emergenciais, regras de contato e próximos passos estão claros."
+        },
+        {
+          "id": "c6",
+          "text": "Conferi habilitação, licenças e normas vigentes antes da divulgação e execução."
+        }
+      ]
+    }
+  ],
+  "key_phrase": "Uma oferta responsável transforma conhecimento em compromisso claro, sem ultrapassar a fronteira do cuidado seguro.",
+  "next_chapter": "A oferta já pode ser explicada. A seguir, conecte custos, capacidade e margem para formar um preço sem palpite.",
+  "deliverable": "Canvas de Oferta Delimitada em uma página, acompanhado da lista de ambiguidades corrigidas.",
+  "version": 1,
+  "status": "draft",
+  "source": "json_1_13"
+}
